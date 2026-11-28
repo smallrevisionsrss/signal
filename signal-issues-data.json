@@ -1,5 +1,201 @@
 [
   {
+    "dateLabel": "November 28, 2026",
+    "hero": {
+      "headline": "Alain Cavalier, a Filmmaker of Objects From Bathroom Limescale to Artisans' Tools",
+      "dek": "Robin Vaz sets Alain Cavalier beside Hitchcock, Ozu and Bresson as a filmmaker of objects, a bent that grew as he left industrial filmmaking and is already visible in Ce répondeur ne prend plus de messages (1978). Vaz follows a long take in Cavalier's apartment that lingers on bathroom pipes, limescale and trinkets, the tools he films before the faces in 24 Portraits of women artisans, and a montage of a painting, a butterfly and a flower in La Rencontre (1996). Drawing on Rancière's reading of Flaubert, he finds an eye in which the tragic and the trivial sit together, and reads the work as a defence against oblivion.",
+      "byline": "By Robin Vaz · Critikat",
+      "category": "photo-film",
+      "image": "https://www.critikat.com/wp-content/uploads/2026/10/Le-Paradis-Cavalier-scaled.jpg",
+      "url": "https://www.critikat.com/panorama/analyse/alain-cavalier-le-minuscule-et-limmensite/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Hartlepool Built Owton Manor and Rift House to Max Lock's 1948 Plan and Never Raised a Tower Block",
+          "source": "Municipal Dreams",
+          "date": "Nov 24",
+          "url": "https://municipaldreams.wordpress.com/2026/11/24/the-hartlepools-part-iii/",
+          "image": "https://municipaldreams.wordpress.com/wp-content/uploads/2026/10/albion-street_large.jpg"
+        },
+        {
+          "headline": "Alexander Lubovenko and Ilya Ruderman on Handing Font Engineering to AI",
+          "source": "type.today",
+          "byline": "Adelina Shaidullina",
+          "date": "Nov 19",
+          "url": "https://type.today/en/journal/alexander-lubovenko"
+        },
+        {
+          "headline": "Seattle's Shoreline Alley Traces the 1851 Waterline in Brick, Limestone and Charred Cedar",
+          "source": "Landscape Architecture Magazine",
+          "byline": "Zach Mortice",
+          "date": "Nov 11",
+          "url": "https://landscapearchitecturemagazine.org/shoreline-alley-details"
+        },
+        {
+          "headline": "Four Pieces at Bhavnagar's Pattani Archives Trace a Local Cabinetmaker Through Colonial Furniture Types",
+          "source": "Design History Society",
+          "byline": "Aashka Kamdar and Shevang Berani",
+          "date": "Nov 19",
+          "url": "https://www.designhistorysociety.org/blog/view/crafting-furniture-in-the-global-south-material-culture-and-colonial-design-furniture-at-pattani-archives"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Tapestry Weaver Teaches in Taos and Finds Extruded Adobe at the Harwood",
+          "source": "Rebecca Mezoff",
+          "byline": "Rebecca Mezoff",
+          "date": "Nov 27",
+          "url": "https://rebeccamezoff.com/blog/2026/11/27/snowflakes-taos-and-extruded-adobe-weaving-in-new-mexico"
+        },
+        {
+          "headline": "Liz Harvey Had Four Hundred Strangers Stitch Endangered Plants Onto a Dress",
+          "source": "Fiber Art Now",
+          "byline": "Cami Smith",
+          "evergreen": true,
+          "url": "https://www.fiberartnow.net/blog/liz-harvey-stitches-past-present-and-future/",
+          "image": "https://fiber-art-now.s3.us-west-2.amazonaws.com/wp-content/uploads/2026/11/23095443/Harvey_the-lost-ones-with-Cherie-Hill-in-San-Francisco-1-scaled.webp"
+        },
+        {
+          "headline": "A Cape Cod Writer Makes a Bayberry Candle From a 1968 Eastham Booklet",
+          "source": "Provincetown Independent",
+          "byline": "Tara Chhabra",
+          "date": "Nov 25",
+          "url": "https://provincetownindependent.org/home/2026/11/25/making-light-from-the-landscape/"
+        },
+        {
+          "headline": "A Designer Archives Two Hundred Matchbooks From Gay Bars and Bathhouses",
+          "source": "Huck",
+          "byline": "Miss Rosen",
+          "date": "Nov 27",
+          "url": "https://www.huckmag.com/article/fine-art-gay-matchbooks-cruising-darian-newman"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Tim Sommer's Dispatches From the Kingdom of Outsiders Collects Four Decades Inside New York's Underground",
+          "source": "Tracking Angle",
+          "byline": "JoE Silva",
+          "date": "Nov 27",
+          "url": "https://trackingangle.com/features/dispatches-from-the-kingdom-of-outsiders"
+        },
+        {
+          "headline": "The Effigies Digitised Their Masters at Electrical Audio and Carry Chicago Punk Into a New Album",
+          "source": "Scene Point Blank",
+          "byline": "Christopher D",
+          "date": "Nov 23",
+          "url": "https://www.scenepointblank.com/features/interviews/effigies/"
+        },
+        {
+          "headline": "A Danish Workshop Builds a Four Octave Acoustic Upright Weighing 39 Kilograms",
+          "source": "CDM",
+          "byline": "Peter Kirn",
+          "date": "Nov 25",
+          "url": "https://cdm.link/the-gentle-sounds-of-a-tiny-acoustic-piano-from-denmark/",
+          "image": "https://cdm.link/app/uploads/2026/11/keybird-l1-open-crop.jpg"
+        },
+        {
+          "headline": "A Fifty-Strong Orchestra Plays Russ Garcia's Porgy and Bess Score From a New Transcription",
+          "source": "Jazz Journal",
+          "byline": "Leon Nock",
+          "date": "Nov 25",
+          "url": "https://jazzjournal.co.uk/2026/11/25/swingin-with-strings-ella-and-louis-sing-gershwin/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Beamish Plans a Restoration of the 1901 Manning Wardle Newcastle and Traces a Book to the Man Who Saved Rocket",
+          "source": "Beamish Transport Online",
+          "byline": "Paul Jarman",
+          "date": "Nov 23",
+          "url": "https://beamishtransportonline.co.uk/2026/11/transport-engineering-miscellany-november-2026/",
+          "image": "https://beamishtransportonline.co.uk/wp-content/uploads/2026/11/4.jpg"
+        },
+        {
+          "headline": "A Clock Collector With More Than 80 Clocks Explains Which Ones He Keeps Running and How He Logs Them",
+          "source": "Antique & Vintage Clocks",
+          "date": "Nov 16",
+          "url": "https://antiquevintageclock.com/2026/11/16/tick-talk-time-61-how-i-manage-my-collection-of-clocks/"
+        },
+        {
+          "headline": "Why Britain's Gold Post Boxes From the 2012 Olympics Stayed Gold and Became Places People Go to See",
+          "source": "Postcrossing Blog",
+          "byline": "Dawn (DJMinNL)",
+          "date": "Nov 13",
+          "url": "https://www.postcrossing.com/blog/2026/11/13/when-red-turned-to-gold"
+        },
+        {
+          "headline": "The 1917 Lincoln Cent Proof That Probably Never Existed, and the Doubled Die That Sold for $120,000",
+          "source": "CoinWeek",
+          "date": "Nov 27",
+          "url": "https://coinweek.com/the-1917-lincoln-cent-a-phantom-proof-and-a-120000-mistake/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "New York Ticket Brokers Who Sold Insurance on Lottery Numbers Kept Getting Indicted in the 1810s",
+          "source": "NYC Municipal Archives",
+          "byline": "Robert Garber",
+          "date": "Nov 24",
+          "url": "https://www.archives.nyc/blog/2026/11/23/insuring-lottery-tickets-in-new-york-during-the-1810s"
+        },
+        {
+          "headline": "Two Online Archives Keep Sudanese Music Tapes and Painting Within Reach of the People Who Made Them",
+          "source": "The Digital Orientalist",
+          "byline": "Muntaha El-Mumin",
+          "date": "Nov 27",
+          "url": "https://digitalorientalist.com/2026/11/27/accessing-identity-in-sudanese-digital-community-archives-the-sudan-tapes-archive-and-the-sudan-art-archive/",
+          "image": "https://digitalorientalist.com/wp-content/uploads/2026/11/Sudanese_Costumes_in_the_Gdansk_Archaeological_Museum_031-e1795706423132.jpg"
+        },
+        {
+          "headline": "How Seven Sinhalese Palm-Leaf Medical Manuscripts Reached the National Library of Medicine",
+          "source": "Circulating Now",
+          "byline": "Anna Winterbottom",
+          "date": "Nov 19",
+          "url": "https://circulatingnow.nlm.nih.gov/2026/11/19/sri-lankan-manuscripts-at-the-national-library-of-medicine-part-ii/"
+        },
+        {
+          "headline": "An Eighteenth-Century Highland Cookery Book Stews Eels in Claret and Oysters in Their Own Liquor",
+          "source": "National Records of Scotland",
+          "byline": "Ross",
+          "date": "Nov 19",
+          "url": "https://blog.nrscotland.gov.uk/2026/11/19/treasures-of-national-records-of-scotland-cookery-book-1717-1727/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Jan-Christopher Horak Reads a 1927 Illustrated Film History Blessed by Will Hays",
+          "source": "Archival Spaces",
+          "byline": "Jan-Christopher Horak",
+          "date": "Nov 27",
+          "url": "https://archivalspaces.com/2026/11/27/413-histories-of-hollywood/"
+        },
+        {
+          "headline": "A Boxer's Weigh-In and an Old Fisherman's Treasure Hunt at FICER in Entre Ríos",
+          "source": "Micropsia",
+          "byline": "Diego Lerer",
+          "date": "Nov 27",
+          "url": "https://www.micropsiacine.com/2026/11/ficer-2026-criticas-de-oeste-de-emiliano-grieco-y-la-boca-de-luciano-giardino/"
+        },
+        {
+          "headline": "Ai Yoshimura on Turning The Rose of Versailles Into a Musical Anime",
+          "source": "Cartoon Brew",
+          "byline": "Blake Simons",
+          "date": "Nov 25",
+          "url": "https://www.cartoonbrew.com/feature-film/rose-of-versailles-ai-yoshimura-musical-interview-269791.html"
+        },
+        {
+          "headline": "At IDFA DocLab, Microbes From a Father's Grave and Rescued Digital Works",
+          "source": "Filmkrant",
+          "byline": "Kees Driessen",
+          "date": "Nov 26",
+          "url": "https://filmkrant.nl/festivals/idfa-doclab-2026/",
+          "image": "https://filmkrant.nl/wp-content/uploads/2026/11/My_Father_is_Turning_Into_Soil.jpeg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "November 27, 2026",
     "hero": {
       "headline": "Kamil Khan Mumtaz, the Lahore Architect Who Brought Back the Flat Dome and Muqarnas",
