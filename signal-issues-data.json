@@ -1,5 +1,201 @@
 [
   {
+    "dateLabel": "November 30, 2026",
+    "hero": {
+      "headline": "The Conscientious Objectors Who Volunteered to Be Starved, Infested and Infected in the Second World War",
+      "dek": "During the Second World War some American conscientious objectors refused to fight but volunteered for medical experiments. Larry Miller, an Antioch senior and recent convert to Quakerism, spent 19 days in lice-infested underwear at a New Hampshire camp testing typhus treatments, then agreed to a diet with no vitamin C. In Ancel Keys's Minnesota experiment, thirty six men chosen from more than 400 who answered a recruitment brochure lived for six months on about half the calories they needed. Ashley Stimpson draws on historians and the men's own accounts, and records what came afterwards: no pay, no GI Bill and no veterans' benefits.",
+      "byline": "By Ashley Stimpson · Distillations",
+      "category": "archives",
+      "image": "https://www.sciencehistory.org/wp-content/uploads/2026/11/rochester-experiment-roof.jpg",
+      "url": "https://www.sciencehistory.org/stories/magazine/starved-for-purpose/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Why Robert Adam's Full-Size Working Drawings Rarely Survived the Building Site",
+          "source": "Drawing Matter",
+          "byline": "Frances Sands",
+          "evergreen": true,
+          "url": "https://drawingmatter.org/a-letter-to-a-builder-adam-office-working-drawings/",
+          "image": "https://drawingmatter.org/wp-content/uploads/2026/11/adam-4090.1-edited-800x450.jpg"
+        },
+        {
+          "headline": "Hagley Conservators Clean and Reglaze William Pahlmann's 1950s Model Rooms",
+          "source": "Hagley Museum and Library",
+          "byline": "Laura Wahl",
+          "date": "Nov 20",
+          "url": "https://www.hagley.org/librarynews/tru_view_pahlmann_models"
+        },
+        {
+          "headline": "The Lava Lamp Began as an Egg Timer Bubbling in a New Forest Pub",
+          "source": "Museum of Design in Plastics",
+          "byline": "Shannon Carr",
+          "date": "Nov 18",
+          "url": "https://www.modip.ac.uk/blog/2026/11/edward-craven-walker-and-lava-lamp"
+        },
+        {
+          "headline": "Rayners Lane Station Fits Holden's Sudbury Box Into Brick and Blue-Black Glaze",
+          "source": "Modernism in Metro-Land",
+          "date": "Nov 9",
+          "url": "https://www.modernism-in-metroland.co.uk/blog/the-little-box-rayners-lane-underground-station"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Reginald Sylvester II Paints on Rubber and Military Tarpaulin in His Rubell Museum Residency",
+          "source": "CULTURED",
+          "byline": "Schuyler Daffey",
+          "date": "Nov 27",
+          "url": "https://culturedmag.com/article/2026/11/27/art-reginald-sylvester-ii-rubell-museum/"
+        },
+        {
+          "headline": "An Artist Asks What Survives When Summer Art Projects Leave Italy's Small Towns",
+          "source": "Artribune",
+          "byline": "Cosimo Veneziano",
+          "date": "Nov 27",
+          "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/11/piccoli-centri-arte-contemporanea-progetti/",
+          "image": "https://www.artribune.com/wp-content/uploads/2026/11/sandrine-nicoletta-io-sono-questo-2006-nole-progetto-eco-e-narciso-lap-a-cura-di-rebecca-de-marchi-e-atitolo.jpg"
+        },
+        {
+          "headline": "In Her Shanghai Studio, Hailun Ma Builds an Exhibition From Memories of Urumqi",
+          "source": "Foam",
+          "byline": "Aya Musa",
+          "date": "Nov 24",
+          "url": "https://www.foam.org/nl/articles/studio-visit-hailun-ma"
+        },
+        {
+          "headline": "Veruschka Left Modelling in 1975 to Make Body-Painted Pictures With Holger Trulzsch",
+          "source": "Apollo Magazine",
+          "byline": "Rakewell",
+          "date": "Nov 27",
+          "url": "https://apollo-magazine.com/veruschka-model-fashion-vogue-richard-avedon-blow-up/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Kano Scholar on Hausa Piano, Praise Singers and a Hip-Hop Scene Kept Out of Sight",
+          "source": "Afropop Worldwide",
+          "byline": "Umar Musa Ali",
+          "date": "Nov 23",
+          "url": "https://www.afropop.org/articles/abdalla-uba-adamu-on-musical-life-in-kano-nigeria-in-2026"
+        },
+        {
+          "headline": "Susie Ibarra Turns Forests, Rivers and Glaciers Into Percussion",
+          "source": "Musicworks",
+          "byline": "Juro Kim Feliz",
+          "evergreen": true,
+          "url": "https://musicworks.ca/susie-ibarras-sky-islands-and-forest-rhythms/"
+        },
+        {
+          "headline": "Restoring Vince Guaraldi's Score for A Charlie Brown Thanksgiving From Baked Tapes",
+          "source": "Mix",
+          "byline": "Robyn Flans",
+          "date": "Nov 25",
+          "url": "https://www.mixonline.com/recording/music-production/a-charlie-brown-thanksgiving-a-classic-soundtrack-restored",
+          "image": "https://www.mixonline.com/wp-content/uploads/2023/12/2023-12-01-charlie-brown-1.jpg"
+        },
+        {
+          "headline": "Rappers Are Landing Their Best Punchlines by Throwing Them Away",
+          "source": "Hearing Things",
+          "byline": "Stephen Kearse",
+          "date": "Nov 23",
+          "url": "https://www.hearingthings.co/why-rap-punchlines-hit-different-in-2026/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Inside the Eighteen-Room Dollhouse a Collector Spent Thirty Years Furnishing for Winterthur",
+          "source": "Winterthur",
+          "byline": "Allie Kochinsky",
+          "evergreen": true,
+          "url": "https://www.winterthur.org/the-art-of-the-micro-mansion-inside-winterthurs-legendary-dollhouse/",
+          "image": "https://www.winterthur.org/wp-content/uploads/20261112-6-scaled.jpg"
+        },
+        {
+          "headline": "The Strong's Curator Traces Bingo Through Its Collection, From Italian Lotto to Lotería",
+          "source": "The Strong National Museum of Play",
+          "byline": "Mirek Stolee",
+          "date": "Nov 20",
+          "url": "https://www.museumofplay.org/blog/bingos-in-the-hall-of-fame-o/"
+        },
+        {
+          "headline": "A Bengaluru Collector Has Spent Four Decades Hunting Rare Maps, Royal Letters and Antique Prints",
+          "source": "Deccan Herald",
+          "date": "Nov 28",
+          "url": "https://www.deccanherald.com/india/karnataka/bengaluru/a-life-among-rare-finds-inside-the-world-of-bengalurus-vintage-collector-4233709"
+        },
+        {
+          "headline": "Paint Cross-Sections Uncover the Liveries of a 1920s Lincoln-Standard Tourabout",
+          "source": "National Air and Space Museum",
+          "byline": "Allison Kelley",
+          "date": "Nov 24",
+          "url": "https://airandspace.si.edu/stories/editorial/slicing-through-layers-history-restoring-museums-lincoln-standard-tourabout"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "The Lilly Library's Curator of Puzzles Explains How Vanish Puzzles Make a Line or a Devil Disappear",
+          "source": "Lilly Library",
+          "byline": "Andrew Rhoda",
+          "date": "Nov 23",
+          "url": "https://blogs.libraries.indiana.edu/lilly/2026/11/23/mechanical-puzzle-category-spotlight-8-vanish-puzzles/"
+        },
+        {
+          "headline": "Queen Mary Puts Its Two World War Rolls of Honour Online, Compiled From Letters to Families",
+          "source": "Queen Mary University of London Archives",
+          "date": "Nov 10",
+          "url": "https://www.qmul.ac.uk/library/archives/blogs/items/new-on-digital-collections-queen-marys-roll-of-honour.php"
+        },
+        {
+          "headline": "East Carolina's Manuscript Collection Takes In a Civil War Hospital Drawing and a Tuskegee Airman's Papers",
+          "source": "ECU Special Collections",
+          "byline": "Patrick Cash",
+          "date": "Nov 16",
+          "url": "https://library.ecu.edu/specialcollections/2026/11/16/new-to-the-collection-recent-acquisitions-to-the-east-carolina-manuscript-collection/"
+        },
+        {
+          "headline": "A Queen's Belfast Librarian Makes the Case for Keeping the 754-Volume National Union Catalog",
+          "source": "Queen's University Belfast Special Collections",
+          "byline": "Deborah Wilson",
+          "date": "Nov 26",
+          "url": "https://blogs.qub.ac.uk/specialcollections/heft-the-case-for-the-national-union-catalog/",
+          "image": "https://blogs.qub.ac.uk/specialcollections/wp-content/uploads/sites/44/2026/11/NUC-1-1024x768.jpg"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Brian Becker Spent a Year Inside a Pennsylvania Mall Bought at Online Auction for Mall Country",
+          "source": "Documentary",
+          "byline": "Vadim Rizov",
+          "date": "Nov 23",
+          "url": "https://www.documentary.org/online-feature/watch-space-brian-becker-digs-life-death-and-possible-rebirth-mall-country"
+        },
+        {
+          "headline": "Max Mandelbaum Flies LED Lights on Drones for The Witcher and Mother Mary",
+          "source": "Definition Magazine",
+          "byline": "Nicola Foley",
+          "date": "Nov 30",
+          "url": "https://definitionmagazine.com/features/aerial-illumination-max-mandelbaum/",
+          "image": "https://api.definitionmagazine.com/wp-content/uploads/2026/11/DSCF8196_color.jpeg"
+        },
+        {
+          "headline": "Francesca Di Mottola Built Barton Cottage Inside a Protected Dartmoor Farmhouse",
+          "source": "Pushing Pixels",
+          "byline": "Kirill Grouchnikov",
+          "date": "Nov 19",
+          "url": "https://www.pushing-pixels.org/2026/11/19/production-design-of-sense-and-sensibility-interview-with-francesca-di-mottola.html"
+        },
+        {
+          "headline": "Nicolas Philibert Says He Edits Alone and Cuts by Ear",
+          "source": "Sabzian",
+          "byline": "Gerard-Jan Claes and Elias Grootaers",
+          "date": "Nov 25",
+          "url": "https://www.sabzian.be/index.php/text/neither-message-nor-method-0"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "November 29, 2026",
     "hero": {
       "headline": "Two Brothers Spotted a Surgeon's Acura NSX Zanardi Edition, No. 24 of 51, in a Hospital Parking Lot",
