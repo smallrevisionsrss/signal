@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 1, 2026",
+    "hero": {
+      "headline": "Katie Shannon Maps a Concrete Scottish Town and Its Club Night at Goldsmiths CCA",
+      "dek": "Glasgow and London based artist Katie Shannon talks with Blair Wallace about BACK/PRUNE/VIRGIN/RUIN, her first institutional show in London, at Goldsmiths CCA until 13 December. It sets the slow decline of Cumbernauld Town Centre against So Low, a Glasgow post-punk and synth-pop club night she co-organised, through steel plate etchings of her own photographs, screenprints on wood and a video set to re-recorded club audio. She links growing up in a cold concrete town to a taste for dark, industrial music.",
+      "byline": "By Blair Wallace · ELEPHANT",
+      "category": "craft",
+      "image": "https://elephant.art/wp-content/uploads/2026/11/Goldsmiths-CCA-Katie-Shannon-Selection-Low-Res-1.jpg",
+      "url": "https://elephant.art/katie-shannons-cartography-of-the-end/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "At COP31 the Buildings Compact Counted Operational Energy and Barely Mentioned Materials",
+          "source": "Buildings and Cities",
+          "byline": "Matti Kuittinen",
+          "date": "Nov 30",
+          "url": "https://www.buildingsandcities.org/insights/commentaries/cop31-report.html",
+          "image": "https://www.buildingsandcities.org/media/images/articles5/COP31Kuittinenlores.jpg"
+        },
+        {
+          "headline": "Letterform Archive Takes In Art Sims's Working Files for Spike Lee's Film Posters",
+          "source": "Letterform Archive",
+          "byline": "Jada Simone Haynes",
+          "date": "Nov 30",
+          "url": "https://letterformarchive.org/news/this-just-in-the-movie-poster-designs-of-art-sims/"
+        },
+        {
+          "headline": "Restoring a 1993 Model of Ocatilla, Frank Lloyd Wright's First Desert Camp",
+          "source": "Frank Lloyd Wright Foundation",
+          "byline": "Pat Evans",
+          "date": "Nov 3",
+          "url": "https://franklloydwright.org/ocatilla-model-ca-1993/"
+        },
+        {
+          "headline": "Trude Petri-Raben's Urbino Plate Dropped the Rim and Took Its White From the Laboratory",
+          "source": "Museum der Dinge",
+          "evergreen": true,
+          "url": "https://museumderdinge.org/thing-of-the-month/urbino/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Dissenting Look at W. Eugene Smith's Pictures of Witness at Yale",
+          "source": "Art Blart",
+          "byline": "Marcus Bunyan",
+          "date": "Nov 20",
+          "url": "https://artblart.com/2026/11/20/exhibition-w-eugene-smith-and-the-art-of-witnessing-at-the-yale-university-art-gallery-new-haven-ct/"
+        },
+        {
+          "headline": "Judy Pfaff Built a Lit Steel Scaffold to Hold Her Work and Michael David's in Hudson",
+          "source": "The Brooklyn Rail",
+          "byline": "David Ebony",
+          "date": "Nov 3",
+          "url": "https://brooklynrail.org/2026/11/artseen/judy-pfaff-and-michael-david-in-flux/",
+          "image": "https://studio.brooklynrail.org/assets/b025fc82-771e-4619-b399-3943e5b6b42c.jpg"
+        },
+        {
+          "headline": "How Ferdinand Hodler Learned Trees From Alexandre Calame, Then Left Him Behind",
+          "source": "The Eclectic Light Company",
+          "byline": "Howard Oakley",
+          "date": "Dec 1",
+          "url": "https://eclecticlight.co/2026/12/01/portraits-of-trees-alexandre-calame-and-ferdinand-hodler/"
+        },
+        {
+          "headline": "Oaxacan Weaver Gabriel Mendoza on Natural Dyes and His Father's Materials",
+          "source": "Textile Museum of Canada",
+          "byline": "Julie McIsaac",
+          "date": "Nov 13, 2025",
+          "evergreen": true,
+          "url": "https://textilemuseum.ca/?p=15711"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Pantera, Down and Crowbar Share One Bill at Phil Anselmo's Great NOLA Trendkill",
+          "source": "Decibel",
+          "byline": "Cosmo Lee",
+          "date": "Nov 30",
+          "url": "https://www.decibelmagazine.com/2026/11/30/live-review-the-great-nola-trendkill-lakefront-arena-new-orleans-november-20-21-2026/"
+        },
+        {
+          "headline": "The Crossing Sings Four Disasters in Suzanne Bocanegra's Installation How to Survive",
+          "source": "I CARE IF YOU LISTEN",
+          "byline": "Connie Li",
+          "date": "Dec 1",
+          "url": "https://icareifyoulisten.com/2026/12/review-suzanne-bocanegra-and-the-crossing-how-to-survive/"
+        },
+        {
+          "headline": "Portland Trio Doombia Plays Its Second Album Release Show at The Off Beat",
+          "source": "Oregon ArtsWatch",
+          "byline": "Matthew Neil Andrews",
+          "date": "Nov 28",
+          "url": "https://www.orartswatch.org/doombia-viene-cumbia-meets-doom-meets-musica-psicodelica/",
+          "image": "https://www.orartswatch.org/wp-content/uploads/2026/11/8900-1.jpeg"
+        },
+        {
+          "headline": "A Sound Studies Reading of Trump's 2024 Interview on the Podcast Flagrant",
+          "source": "Sounding Out!",
+          "byline": "Andrew J. Salvati",
+          "date": "Nov 2",
+          "url": "https://soundstudiesblog.com/2026/11/02/flagrant-brocasting-trump-part-iii/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Six Countertop Cigar Store Figures From an Ohio Collector's Estate Sell for $49,200",
+          "source": "Antiques And The Arts Weekly",
+          "date": "Nov 30",
+          "url": "https://antiquesandthearts.com/native-american-group-takes-top-prize-in-amelias-thanksgiving-auction/"
+        },
+        {
+          "headline": "Beamish's First Electric Tram, Gateshead 10, Returns After a Ten-Year Overhaul",
+          "source": "Beamish Museum",
+          "date": "Nov 12",
+          "url": "https://www.beamish.org.uk/news/gateshead-10-back-on-track/",
+          "image": "https://bloom-digital.s3.eu-west-2.amazonaws.com/beamish/wp-content/uploads/2026/11/12100727/IMG_9780-2-1946x1297.jpg"
+        },
+        {
+          "headline": "Collectors Return to Tang Gold and Silver as a 1935 London Exhibition Catalogue Is Reissued",
+          "source": "Apollo Magazine",
+          "byline": "Emma Crichton-Miller",
+          "date": "Nov 29",
+          "url": "https://apollo-magazine.com/tang-gold-silver-boxes-collecting/"
+        },
+        {
+          "headline": "Two Kalamkari Dastarkhwans From Burhanpur in Isabella Stewart Gardner's Collection",
+          "source": "Isabella Stewart Gardner Museum",
+          "byline": "Nikita Shah",
+          "date": "Nov 24",
+          "url": "https://www.gardnermuseum.org/blog/extending-table-gardens-hospitality-and-two-kalamkari-dastarkhwans"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Cleaning Battersea Polytechnic's Grimy Student Registration Cards",
+          "source": "University of Surrey Archives & Special Collections",
+          "byline": "Rachel White",
+          "date": "Nov 27",
+          "url": "https://blogs.surrey.ac.uk/archives/2026/11/27/getting-beneath-the-surface-dirt-conservation-to-promote-wellbeing/",
+          "image": "https://blogs.surrey.ac.uk/archives/wp-content/uploads/sites/26/2026/11/1_Battersea-Polytechnic-c.-1899-BA_PH_2_2_1-1024x822.jpg"
+        },
+        {
+          "headline": "What Alice Anderton's Papers Show About Ethics in Indigenous Linguistics",
+          "source": "American Philosophical Society",
+          "byline": "Nat Thompson",
+          "date": "Nov 16",
+          "url": "https://www.amphilsoc.org/news/slugging-it-out-trenches-alice-anderton-and-ethics-indigenous-linguistics"
+        },
+        {
+          "headline": "St Andrews Opens Its Advent Calendar With a Montrose Woman's 1880 Letter on Degrees for Women",
+          "source": "University of St Andrews Special Collections",
+          "date": "Dec 1",
+          "url": "https://university-collections.wp.st-andrews.ac.uk/2026/12/01/advent-calendar-2026-on-this-day/"
+        },
+        {
+          "headline": "Tracing Mary Scull Levan, One of the Library Company's Early Women Shareholders",
+          "source": "The Library Company of Philadelphia",
+          "byline": "Dana Dorman",
+          "evergreen": true,
+          "url": "https://librarycompany.org/2026/11/23/shareholder-spotlight-mary-shoemaker-scull-levan/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Gerald Kargl's Angst Rigged Its Camera to the Lead Actor's Body",
+          "source": "Quinlan",
+          "byline": "Vittorio Renzi",
+          "date": "Nov 29",
+          "url": "https://quinlan.it/2026/11/29/angst/"
+        },
+        {
+          "headline": "Tony Gilroy Casts Pedro Pascal as a Session Cellist in Behemoth!",
+          "source": "Film Obsessive",
+          "byline": "Don Shanahan",
+          "date": "Nov 28",
+          "url": "https://filmobsessive.com/film/new-releases/behemoth-runs-its-scales-through-pedro-pascals-eyes/"
+        },
+        {
+          "headline": "Julia Loktev on Following Ten Exiled Journalists Alone With an iPhone",
+          "source": "Hammer to Nail",
+          "byline": "Jack Schenker",
+          "date": "Nov 30",
+          "url": "https://www.hammertonail.com/interviews/julia-loktev2/",
+          "image": "https://www.hammertonail.com/wp-content/uploads/2026/11/jl3.png"
+        },
+        {
+          "headline": "A BFI IMAX Projectionist on Lacing 70mm Prints, From Dune: Part Two to Interstellar",
+          "source": "in70mm.com",
+          "byline": "Thomas Hauerslev",
+          "date": "May 16, 2026",
+          "evergreen": true,
+          "url": "https://in70mm.com/news/2026/elise/index.htm"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "November 30, 2026",
     "hero": {
       "headline": "The Conscientious Objectors Who Volunteered to Be Starved, Infested and Infected in the Second World War",
