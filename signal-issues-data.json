@@ -1,5 +1,206 @@
 [
   {
+    "dateLabel": "December 2, 2026",
+    "hero": {
+      "headline": "MIT's Warehouse Conversion for Its Architecture School Is a Gut Renovation, Not Adaptive Reuse, Argues a Preservationist",
+      "dek": "Architect and preservationist Mark Alan Hewitt examines MIT's conversion of the Metropolitan Storage Warehouse, about 200,000 square feet over six floors, into the School of Architecture and Planning, designed by Diller Scofidio + Renfro with Leers Weinzapfel. He says the team cut through brick vaults, removed hundreds of tons of clay tile, concrete and brick and painted interior brick white, ignoring National Park Service preservation standards, while MIT preserved its own housing at 224 Albany Street. He raises fire-safety and energy concerns and questions the five-story glass walls set against the brick, but praises the light-filled atria, which he compares to Saarinen's Bell Labs.",
+      "byline": "By Mark Alan Hewitt · Common Edge",
+      "category": "design-arch",
+      "image": "https://commonedge.org/wp-content/uploads/2026/11/MIT-5-1-1500x938.jpg",
+      "url": "https://commonedge.org/greenwashing-at-mit-part-2/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Billboard Works in Cricklewood Uncover a Painted Bile Beans Sign",
+          "source": "Ghostsigns",
+          "byline": "Sam Roberts",
+          "date": "Nov 30",
+          "url": "https://ghostsigns.co.uk/2026/11/a-bile-beans-ghost-sign-revealed-in-cricklewood-london/",
+          "image": "https://ghostsigns.co.uk/wp-content/uploads/2026/11/Bile-Beans-Cricklewood-by-Tom-Pennock-2-1024x768.jpeg"
+        },
+        {
+          "headline": "How a Native Plant Garden Went In on a Farm in Amagansett, and What It Became in Four Months",
+          "source": "Gardenista",
+          "byline": "Melissa Ozawa",
+          "date": "Dec 2",
+          "url": "https://www.gardenista.com/posts/native-plant-garden-amagansett-ny-perfect-earth/"
+        },
+        {
+          "headline": "Jasper Morrison on Anonymous Design, the Super Frame Chair and Why Glo-Ball Only Sold as a Pendant",
+          "source": "Salone del Mobile.Milano",
+          "byline": "Giulia Zappa",
+          "date": "Dec 1",
+          "url": "https://www.salonemilano.it/en/articles/jasper-morrison-designer-interview"
+        },
+        {
+          "headline": "Five Layers of Wallpaper Guided the Redecoration of the Howard Dressing Room at Audley End",
+          "source": "English Heritage",
+          "date": "Feb 25, 2015",
+          "evergreen": true,
+          "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/audley-end-dressing-room/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Five Famous Miami Skate Spots Checked Against Their Versions in GTA 6",
+          "source": "Jenkem Magazine",
+          "byline": "Oliver Radcliff",
+          "date": "Nov 30",
+          "url": "https://www.jenkemmag.com/home/2026/11/30/how-well-did-gta6-capture-miamis-famous-skate-spots/"
+        },
+        {
+          "headline": "Paper Waterhouse Stops Bring Three Orphaned Pentax 110 Lenses Back Into Use",
+          "source": "35mmc",
+          "byline": "Tony Warren",
+          "date": "Dec 1",
+          "url": "https://www.35mmc.com/01/12/2026/a-new-life-for-my-orphaned-pentax-110-lenses/",
+          "image": "https://www.35mmc.com/wp-content/uploads/2026/10/00.jpg"
+        },
+        {
+          "headline": "A Review of the Musée des Arts Décoratifs' Forty Years of Fashion Exhibitions, and What They Left Out",
+          "source": "The Costume Society",
+          "byline": "Dolla Merrillees",
+          "date": "Nov 8",
+          "url": "https://costumesociety.org.uk/blog/post/look-40-years-of-fashion-at-the-museum"
+        },
+        {
+          "headline": "Fukuko Ando Ignores Traditional Seams, Taking Vionnet's Point That the Body Has None",
+          "source": "The Metropolitan Museum of Art",
+          "byline": "Ayaka Iida",
+          "date": "Sep 11, 2026",
+          "evergreen": true,
+          "url": "https://www.metmuseum.org/en/perspectives/fukuko-ando-listening-to-the-fabric"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Lillian Crawford Asks Whether New Opera Cares More About Trauma Than Music",
+          "source": "VAN Magazine",
+          "byline": "Lillian Crawford",
+          "date": "Nov 26",
+          "url": "https://van-magazine.com/mag/opera-trauma-angels-bone/"
+        },
+        {
+          "headline": "The Rylands Introduces Its Collection From Electronic Music Pioneer Tristram Cary",
+          "source": "Rylands Blog",
+          "byline": "Jessica Smith",
+          "date": "Dec 2",
+          "url": "https://rylandscollections.com/2026/12/02/electronic-music-at-the-rylands-introducing-the-tristram-cary-collection/"
+        },
+        {
+          "headline": "Two Cuban Hip-Hop Pioneers Argue That Cuban Funk Was Never What the Musicians Called It",
+          "source": "Bandcamp Daily",
+          "byline": "Rebecca Bodenheimer",
+          "date": "Dec 1",
+          "url": "https://daily.bandcamp.com/features/cuban-beat-and-fantasia-feature",
+          "image": "https://f4.bcbits.com/img/0048804125_171.jpg"
+        },
+        {
+          "headline": "Mark Eden Horowitz Counts Seven Autumn Standards, Fewer Than for Any Other Season",
+          "source": "Library of Congress",
+          "byline": "Mark Eden Horowitz",
+          "date": "Nov 4, 2026",
+          "evergreen": true,
+          "url": "https://blogs.loc.gov/music/2026/11/autumn-standards/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "The Video Game History Foundation Tallies a Year of E3 Ephemera, an Unseen Indiana Jones Game and 17,000 Scanned Magazine Pages",
+          "source": "Video Game History Foundation",
+          "byline": "Phil Salvador",
+          "date": "Dec 1",
+          "url": "https://gamehistory.org/our-2026-in-review/",
+          "image": "https://gamehistory.org/wp-content/uploads/2026/11/2026review_header-e1796076713974.jpg"
+        },
+        {
+          "headline": "Glasgow Dealer Tom Carter on Gordon Lightfoot's Sundown Drafts, Tart Cards and Working-Class Booksellers",
+          "source": "Fine Books & Collections",
+          "byline": "Nate Pedersen",
+          "date": "Nov 25",
+          "url": "https://www.finebooksmagazine.com/fine-books-news/carter-rare-books-tom-carter-gordon-lightfoot-lyrics-and-working-class-booksellers"
+        },
+        {
+          "headline": "Darryl Smith's Son Finds His Contact Sheets of the Demolished Hayes Valley Projects",
+          "source": "Mission Local",
+          "byline": "H.R. Smith",
+          "date": "Nov 28",
+          "url": "https://missionlocal.org/2026/11/the-search-for-darryl-smiths-photographs-of-a-lost-world/"
+        },
+        {
+          "headline": "Why McCord Stewart Conservators Chose Not to Make a Léopold Lambert Automaton Move Again",
+          "source": "McCord Stewart Museum",
+          "byline": "Anne MacKay",
+          "date": "Nov 13, 2017",
+          "evergreen": true,
+          "url": "https://www.musee-mccord-stewart.ca/en/blog/conservation-automaton-doll/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "George Cruikshank's Winter Scenes From the London Almanac, 1835 to 1838",
+          "source": "Spitalfields Life",
+          "byline": "The Gentle Author",
+          "date": "Nov 30",
+          "url": "https://spitalfieldslife.com/2026/11/30/george-cruikshanks-london-in-winter-iiii/"
+        },
+        {
+          "headline": "How Turkeys Came to Utah, From Pioneer Grasshopper Control to Sanpete County",
+          "source": "Utah Historical Society",
+          "date": "Nov 24",
+          "url": "https://history.utah.gov/blog/the-history-of-turkeys-in-utah/"
+        },
+        {
+          "headline": "The Pocket Diaries of a Kashmiri Village Schoolteacher and Small Farmer",
+          "source": "History Workshop",
+          "byline": "Idrees Kanth",
+          "date": "Nov 26",
+          "url": "https://www.historyworkshop.org.uk/rural/kashmiri-peasant-diaries/",
+          "image": "https://www.historyworkshop.org.uk/wp-content/uploads/2026/11/3-e1795446229122.jpeg"
+        },
+        {
+          "headline": "The Mummified Cat Found in the Roof at Chetham's",
+          "source": "Chetham's Library",
+          "byline": "Georgia Hathaway",
+          "date": "May 18, 2026",
+          "evergreen": true,
+          "url": "https://library.chethams.com/blog/the-mummified-cat-in-the-library-roof/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Adam Scovell Tracks Down the Paris Locations of Five Jean-Pierre Melville Films",
+          "source": "BFI",
+          "byline": "Adam Scovell",
+          "date": "Dec 1",
+          "url": "https://www.bfi.org.uk/features/search-jean-pierre-melvilles-paris"
+        },
+        {
+          "headline": "James Gray on the Sound, Houses and Offscreen Violence of Paper Tiger",
+          "source": "The Film Stage",
+          "byline": "Nick Newman",
+          "date": "Nov 23",
+          "url": "https://thefilmstage.com/in-every-dream-home-a-heartache-james-gray-on-paper-tiger/",
+          "image": "https://thefilmstage.com/wp-content/uploads/2026/11/PAPER-TIGER_Courtesy-of-NEON_Still08-1-1200x797.jpg"
+        },
+        {
+          "headline": "Jeanie Finlay on Filming Teesside Fishermen After the Mass Death of Crabs and Lobsters",
+          "source": "Sight and Sound",
+          "byline": "Katie McCabe",
+          "date": "Dec 1",
+          "url": "https://www.bfi.org.uk/sight-and-sound/interviews/all-documentary-seance-jeanie-finlay-all-rivers-spill-their-stories-sea"
+        },
+        {
+          "headline": "A 1927 Film About a Buffalo Agency Merger, Featuring Alex Osborn, Opens Hagley's BBDO Records",
+          "source": "Hagley Museum and Library",
+          "date": "Nov 30",
+          "url": "https://www.hagley.org/research/news/hagley-vault/hagley-vault-raising-roof-week"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 1, 2026",
     "hero": {
       "headline": "Katie Shannon Maps a Concrete Scottish Town and Its Club Night at Goldsmiths CCA",
