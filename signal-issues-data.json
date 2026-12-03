@@ -1,5 +1,206 @@
 [
   {
+    "dateLabel": "December 3, 2026",
+    "hero": {
+      "headline": "A Ukrainian Painter Held the Camera Herself for a Documentary Directed From Afar",
+      "dek": "Natalie Shirinian, an Armenian-American filmmaker raised in North Hollywood, writes about the path that led her to co-direct the documentary Room of the Absolute with her wife, Elizabeth Baudouin. The film follows Ukrainian painter Alla Hurenko during the war, with production starting as it escalated in 2022. Hurenko held the camera and decided when to film and when to put it down, while the directors asked questions and directed from afar, building a shared cinematic language with their editor. Shirinian traces the road there from her Los Angeles childhood and the 1994 Northridge earthquake through her first film, Interior Motives, and names her next feature, Ponchik.",
+      "byline": "By Natalie Shirinian · Talkhouse",
+      "category": "photo-film",
+      "image": "https://lede-admin.talkhouse.com/wp-content/uploads/sites/73/2026/12/You-Should-Make-a-Film-About-This-Room-of-the-Absolute-Natalie-Shiranian-Talkhouse-Film.jpg",
+      "url": "https://talkhouse.com/you-should-make-a-movie-about-this"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "A Kitchen in a Former Scullery Below a Dulwich Villa King George VI Visited",
+          "source": "Remodelista",
+          "byline": "Annie Quigley",
+          "date": "Dec 3",
+          "url": "https://www.remodelista.com/posts/devol-english-kitchen-stamp-house/",
+          "image": "https://www.remodelista.com/wp-content/uploads/2026/12/stamp-house-shaker-kitchen-devol-1.jpg"
+        },
+        {
+          "headline": "The Cardington Airship Sheds Are Too Big to Understand From the Numbers",
+          "source": "English Buildings",
+          "byline": "Philip Wilkinson",
+          "date": "Nov 19",
+          "url": "https://englishbuildings.blogspot.com/2026/11/cardington-bedfordshire.html"
+        },
+        {
+          "headline": "Typotheque Let 762 Players Rank Its 217 Typefaces From Quietest to Most Expressive",
+          "source": "Typotheque",
+          "byline": "Héctor Mangas and Peter Biľak",
+          "date": "Nov 30",
+          "url": "https://www.typotheque.com/research/sorted-by-expression"
+        },
+        {
+          "headline": "How Toronto Revived the Lettering Sandblasted Into Its 1950s Subway Tiles",
+          "source": "Fonts In Use",
+          "byline": "Ian Hooker",
+          "date": "Feb 9, 2026",
+          "evergreen": true,
+          "url": "https://fontsinuse.com/uses/74749/toronto-subway-station-signs"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Poet Ed Roberson Reflects on His Lifelong Friendship With the Sculptor Thaddeus Mosley",
+          "source": "Elephant",
+          "byline": "Ed Roberson",
+          "date": "Dec 2",
+          "url": "https://elephant.art/thaddeus-mosley-space-in-time-weight-in-space/"
+        },
+        {
+          "headline": "Desur's First Exhibition Chronicles the Artist-Run Spaces of Miami",
+          "source": "Hyperallergic",
+          "byline": "Francess Archer Dunbar",
+          "date": "Dec 2",
+          "url": "https://hyperallergic.com/artists-run-miami-and-not-just-during-art-week/",
+          "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/03-Continuum-Women-Artists-Collective-1970--1-.jpeg"
+        },
+        {
+          "headline": "Junko Mori Builds Her Forged Steel and Silver Sculptures From Hundreds of Repeated Parts",
+          "source": "Klimt02",
+          "byline": "Becky Knott",
+          "date": "Dec 1",
+          "url": "https://klimt02.net/forum/articles/aggregate-beauty-studio-junko-mori-becky-knott"
+        },
+        {
+          "headline": "Geoffrey Holder's Visual Art Gets Its First Major Museum Survey in North Miami",
+          "source": "The Art Newspaper",
+          "byline": "Constanza Ontiveros Valdés",
+          "date": "Dec 2",
+          "url": "https://www.theartnewspaper.com/2026/12/02/spotlight-on-geoffrey-holders-visual-art"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Bohemian Schoolmaster's 1796 Christmas Mass Still Gets Hundreds of Performances a Year",
+          "source": "Early Music America",
+          "byline": "James L. Paulk",
+          "date": "Dec 1",
+          "url": "https://www.earlymusicamerica.org/web-articles/delightful-czech-christmas-mass/"
+        },
+        {
+          "headline": "Banter's Hard Times Pays Its Debts to the Folk Rock Bands That Came Before",
+          "source": "Spiral Earth",
+          "byline": "Simon Jones",
+          "date": "Dec 1",
+          "url": "https://spiralearth.co.uk/hard-times-banter/"
+        },
+        {
+          "headline": "Kirill Gerstein on Playing and Conducting Beethoven's Piano Concertos From the Keyboard",
+          "source": "Bachtrack",
+          "byline": "Frank Kuznik",
+          "date": "Nov 30",
+          "url": "https://bachtrack.com/interview-kirill-gerstein-beethoven-ades-prague-november-2026",
+          "image": "https://cdn.bachtrack.com/files/517916-211208-cf-bychkov-gerstein-koncert-hr-06--c--petra.jpg"
+        },
+        {
+          "headline": "Producer Carlos de la Garza Prints Outboard Passes as He Goes Because Recalls Never Sound the Same",
+          "source": "Tape Op",
+          "byline": "Larry Crane",
+          "evergreen": true,
+          "url": "https://tapeop.com/interviews/176/carlos-de-la-garza"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Tukwila Museum Keeps Dozens of Vintage Computers Running After Living Computers Closed",
+          "source": "GeekWire",
+          "byline": "Kurt Schlosser",
+          "date": "Nov 24",
+          "url": "https://www.geekwire.com/2026/living-computers-closed-but-its-spirit-and-vintage-machines-live-on-at-a-museum-south-of-seattle/"
+        },
+        {
+          "headline": "How Four Generation 2 Jets Turned an Anime Fan Into a Transformers Collector",
+          "source": "Plaid Stallions",
+          "byline": "Nick Bartolo",
+          "date": "Nov 27",
+          "url": "https://plaidstallions.com/reboot/toy-vember-a-transformers-collectors-unusual-story/",
+          "image": "https://plaidstallions.com/reboot/wp-content/uploads/2026/11/PXL_20231229_175901365.MP_-1024x771.jpg"
+        },
+        {
+          "headline": "The Case for Bringing Back the Air Jordan XX2",
+          "source": "Sneaker History",
+          "byline": "Nick Engvall",
+          "date": "Nov 27",
+          "url": "https://sneakerhistory.com/air-jordan-xx2-retro/"
+        },
+        {
+          "headline": "An Estate Sale Leads to a Railroad Photographer's 27,000 Images",
+          "source": "The Jaunt",
+          "byline": "Taylor Pipes",
+          "date": "Nov 12, 2024",
+          "evergreen": true,
+          "url": "https://thejaunt.substack.com/p/i-met-a-dead-man-at-his-estate-sale"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "New York's Working Cats, From Navy Yard Mousers to Bodega Cats",
+          "source": "Ephemeral New York",
+          "date": "Nov 23",
+          "url": "https://ephemeralnewyork.wordpress.com/2026/11/23/from-patrolling-shipyards-to-keeping-rodents-out-of-bodegas-a-short-history-of-new-yorks-working-cats/"
+        },
+        {
+          "headline": "Looking Back on Science in Revolutionary America, From James Logan's Library to Banneker",
+          "source": "American Philosophical Society",
+          "byline": "Vincent Femia",
+          "date": "Nov 30",
+          "url": "https://www.amphilsoc.org/news/science-roots-revolutions-revisited"
+        },
+        {
+          "headline": "An Intern Tests Ohio University's Manuscript Copy of Peri's L'Euridice Against Its Paper, Binding and Watermarks",
+          "source": "OHIO Archives",
+          "byline": "Conrad Burt",
+          "date": "Nov 19",
+          "url": "https://sites.ohio.edu/library-archives-blog/2026/11/19/leuridice/",
+          "image": "https://sites.ohio.edu/library-archives-blog/wp-content/uploads/2026/11/c-EURIDICE-1024x650.jpg"
+        },
+        {
+          "headline": "A 1725 Letter at Princeton Records the Arrest of Two Singers Spreading a Jacobite Ballad",
+          "source": "Notabilia",
+          "byline": "Stephen Ferguson",
+          "date": "Feb 26, 2025",
+          "evergreen": true,
+          "url": "https://notabilia.blogs.princeton.edu/2025/02/26/recovering-a-confiscated-18th-century-libelous-english-ballad-i-am-ormond-the-brave-did-you-never-hear-of-me/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "How the Cyclops, Scylla and Charybdis Were Built for Nolan's The Odyssey",
+          "source": "befores & afters",
+          "byline": "Ian Failes",
+          "date": "Dec 3",
+          "url": "https://beforesandafters.com/2026/12/03/a-breakdown-of-all-the-main-vfx-scenes-in-the-odyssey/",
+          "image": "https://beforesandafters.com/wp-content/uploads/2026/12/173_CT-12077CC.jpg"
+        },
+        {
+          "headline": "Alain Cavalier Wraps His Camera and Shelves It in a Farewell Film About Gratitude",
+          "source": "Débordements",
+          "byline": "Jules Conchy",
+          "date": "Dec 2",
+          "url": "https://debordements.fr/merci-detre-venu-alain-cavalier/"
+        },
+        {
+          "headline": "Hal Ashby's Shampoo Read as a Film That Refuses to Give Up on Its Hairdresser",
+          "source": "Bright Wall/Dark Room",
+          "byline": "Elizabeth Cantwell",
+          "date": "Nov 25",
+          "url": "https://www.brightwalldarkroom.com/2026/11/25/the-follicle-never-dies/"
+        },
+        {
+          "headline": "Kota Takeuchi's Video Wooden House Turns on One Family's Home in the Fukushima Exclusion Zone",
+          "source": "ArtReview",
+          "byline": "Taro Nettleton",
+          "date": "Dec 1",
+          "url": "https://artreview.com/kota-takeuchi-returns-to-the-fukushima-exclusion-zone/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 2, 2026",
     "hero": {
       "headline": "MIT's Warehouse Conversion for Its Architecture School Is a Gut Renovation, Not Adaptive Reuse, Argues a Preservationist",
