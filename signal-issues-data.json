@@ -1,5 +1,205 @@
 [
   {
+    "dateLabel": "December 4, 2026",
+    "hero": {
+      "headline": "Boosey & Hawkes Production Files Show the Edits Behind Britten's Published Scores",
+      "dek": "On the fiftieth anniversary of Benjamin Britten's death, British Library music cataloguer Poppy Farr works through two further sub-series of Boosey & Hawkes production files recently catalogued. Proofs of the Scottish Ballad carry two rounds of handwritten edits. Britten and his librettist Eric Crozier annotate an Italian vocal score of The Little Sweep, querying syllable counts and rhythm. A copy of the Cello Symphony carries revisions in a hand that appears to match Imogen Holst's, and later changes dated March 1964 that are likely linked to the Moscow premiere with Rostropovich. Farr cites shelfmarks for most items and follows Britten from his 1936 signing with the publisher to his 1964 move to Faber Music.",
+      "byline": "By Poppy Farr · British Library",
+      "category": "archives",
+      "image": "https://www.bl.uk/images/v5dwkion/production/df5997334f9c88678e9416cda86e35141f39fd09-2828x1901.jpg/benjamin-brittens-the-little-sweep.jpg",
+      "url": "https://www.bl.uk/stories/blogs/posts/boosey-and-hawkes-music-archive-behind-brittens-published-scores"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Two New York Designers Propose Shared Awnings, Pooled Rainwater and a Communal Ice House",
+          "source": "Urban Omnibus",
+          "byline": "Cat Chen and Connor Gravelle",
+          "date": "Nov 5",
+          "url": "https://urbanomnibus.net/2026/11/reciprocal-city/",
+          "image": "https://urbanomnibus.net/wp-content/uploads/sites/2/2026/11/00-featured-image-thumbnail.jpg"
+        },
+        {
+          "headline": "Lamborghini's Design and Manufacturing Chiefs on How the Revuelto Was Drawn to Be Built",
+          "source": "Car Design News",
+          "byline": "James McLachlan",
+          "date": "Nov 30",
+          "url": "https://www.cardesignnews.com/designers/customers-buy-it-for-the-design-not-because-its-easy-to-assemble/2776516"
+        },
+        {
+          "headline": "Hoxton's 1930s New Era Estate Comes Down, Twelve Years After Its Tenants' Campaign",
+          "source": "Spitalfields Life",
+          "byline": "The Gentle Author",
+          "date": "Dec 1",
+          "url": "https://spitalfieldslife.com/2026/12/01/so-long-new-era-estate/"
+        },
+        {
+          "headline": "John Outram's Sphinx Hill Brings Egyptian Motifs to the Thames at Moulsford",
+          "source": "Kinfolk",
+          "byline": "Emma Moore",
+          "evergreen": true,
+          "url": "https://www.kinfolk.com/stories/home-tour-sphinx-hill/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "The New York Graphic Workshop Set Out to Make Prints Into Objects",
+          "source": "e-flux Criticism",
+          "byline": "Mónica Amor",
+          "date": "Dec 3",
+          "url": "https://www.e-flux.com/criticism/6782503/the-new-york-graphic-workshop-towards-total-art"
+        },
+        {
+          "headline": "Moderna Museet Malmö Surveys the Estonian Sculptor Anu Põder",
+          "source": "Kunstkritikk",
+          "byline": "Pernille Albrethsen",
+          "date": "Nov 23",
+          "url": "https://kunstkritikk.com/hollow-bodies-and-kinder-surprises/",
+          "image": "https://cdn.kunstkritikk.no/uploads/2026/11/IMG_3945-4-978x652.jpeg"
+        },
+        {
+          "headline": "George Negroponte's Diptychs Bring Warmth to Minimalist Abstraction",
+          "source": "Two Coats of Paint",
+          "byline": "Jonathan Stevenson",
+          "date": "Nov 28",
+          "url": "https://twocoatsofpaint.com/2026/11/everything-he-knows-george-negroponte-at-anita-rogers.html"
+        },
+        {
+          "headline": "Paul Kodjo's Photo-Romances of 1960s and 1970s Abidjan Come to the Palais de Tokyo",
+          "source": "Fisheye Magazine",
+          "byline": "Ana Corderot",
+          "date": "Dec 3",
+          "url": "https://fisheyemagazine.fr/article/photoromance-paul-kodjo-palais-de-tokyo/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Organist Teodros Makonnen on His Addis Ababa Hotel Years and His Unheard Archive",
+          "source": "Aquarium Drunkard",
+          "byline": "Justin Gage",
+          "date": "Dec 1",
+          "url": "https://aquariumdrunkard.com/2026/12/01/teodros-makonnen-the-aquarium-drunkard-interview/"
+        },
+        {
+          "headline": "Chicago Soul Singer Wyatt Waddell on Making His Debut Album After Years as a Featured Voice",
+          "source": "Passion of the Weiss",
+          "byline": "Jack Riedy",
+          "date": "Nov 30",
+          "url": "https://www.powmag.net/p/wyatt-waddell-interview"
+        },
+        {
+          "headline": "A Retreat on Wisconsin Farmland Gives Midwest DJs Room to Play Outside the Club",
+          "source": "Sixty Inches From Center",
+          "byline": "Livy Snyder",
+          "date": "Nov 24",
+          "url": "https://sixtyinchesfromcenter.org/tuning-away-from-mechanized-listening-a-collective-returning-for-a-second-sonic-resonance/",
+          "image": "https://sixtyinchesfromcenter.org/wp-content/uploads/2026/11/DSF0875-1024x683.jpg"
+        },
+        {
+          "headline": "New Orleans Musicians Count the Hidden Costs of Playing the City's Gigs",
+          "source": "Oxford American",
+          "byline": "Wesley Hodges",
+          "evergreen": true,
+          "url": "https://oxfordamerican.org/magazine/issue-135-winter-2026/low-city-slow-season"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Never-Used 1950 New Idea Manure Spreader Changes Hands Between Two Collectors",
+          "source": "Farm Collector",
+          "byline": "Fred Hendricks",
+          "date": "Nov 10",
+          "url": "https://www.farmcollector.com/equipment/new-idea-spreader-zm0z27djzbro/",
+          "image": "https://ogden_images.s3.amazonaws.com/www.farmcollector.com/images/2026/11/10150747/New-Idea-Spreader-lead-New-Idea-Spreader-FCMDJ27.jpg"
+        },
+        {
+          "headline": "The San Francisco Mint's Crowded Year of 1878, From Trade Dollars to the First Morgans",
+          "source": "Numismatic News",
+          "byline": "Eric Brothers",
+          "date": "Dec 2",
+          "url": "https://numismaticnews.net/1878-san-francisco-mint-coinage"
+        },
+        {
+          "headline": "Is Catholic University's Ornate Stand Mary Surratt's Prie-Dieu or Seward's Easel?",
+          "source": "Catholic University Libraries",
+          "byline": "Shane MacDonald",
+          "date": "Dec 1",
+          "url": "https://lib.cua.edu/wordpress/newsevents/31349/"
+        },
+        {
+          "headline": "Francis Turner Spent Decades Collecting Toys From the Marx Factory Down the Road",
+          "source": "Toy Tales",
+          "byline": "Joanna Hauser",
+          "date": "Aug 1, 2025",
+          "evergreen": true,
+          "url": "https://toytales.ca/collector-spotlight-francis-turner/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Volunteers Catalogue Weymouth's Unbuilt Plans for Lodmoor, From a Butlins Layout to a Helicopter Base",
+          "source": "Dorset History Centre",
+          "byline": "Dave Wraight",
+          "date": "Nov 27",
+          "url": "https://news.dorsetcouncil.gov.uk/dorset-history-centre-blog/2026/11/27/plans-from-a-planning-department-part-2/"
+        },
+        {
+          "headline": "The Notarized Notebook Where Gordon Gould Coined the Word Laser",
+          "source": "Library of Congress",
+          "byline": "Josh Levy",
+          "date": "Dec 3",
+          "url": "https://blogs.loc.gov/manuscripts/2026/12/the-poetry-of-lasers-and-gordon-goulds-notebook-1/",
+          "image": "https://blogs.loc.gov/manuscripts/files/2026/11/Figure-2-combined-Notebook-1-images-1024x643.jpg"
+        },
+        {
+          "headline": "What Readers Left Inside Books at UCD Special Collections, From a Clipping's Stain to a Former President's Library",
+          "source": "UCD Cultural Heritage Collections",
+          "byline": "Patricia Bedlow",
+          "date": "Nov 12",
+          "url": "https://ucdculturalheritagecollections.com/2026/11/12/what-lies-within-a-look-beyond-the-pages/"
+        },
+        {
+          "headline": "A National Library of Ireland Floppy Disk Workshop Finds the Drives Are a Bigger Threat Than the Disks",
+          "source": "National Library of Ireland",
+          "byline": "Leona Fearon",
+          "date": "Nov 5",
+          "url": "https://www.nli.ie/news-stories/stories/floppy-disks-digital-futures-exploring-legacy-media-preservation"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Werner Herzog's Bucking Fastard Casts Rooney and Kate Mara as Twins Obsessed With Orkney",
+          "source": "Vague Visages",
+          "byline": "Soham Gadre",
+          "date": "Dec 3",
+          "url": "https://vaguevisages.com/2026/12/03/bucking-fastard-review-amazon-apple-movie-film-werner-herzong/"
+        },
+        {
+          "headline": "Production Designer Jade Healy on Dressing Southern California as Chicago for Behemoth!",
+          "source": "Pushing Pixels",
+          "byline": "Kirill Grouchnikov",
+          "date": "Dec 2",
+          "url": "https://www.pushing-pixels.org/2026/12/02/production-design-of-behemoth-interview-with-jade-healy.html"
+        },
+        {
+          "headline": "A Weimar Film Historian Explains How to Write About Films That No Longer Exist",
+          "source": "WeimarCinema.org",
+          "byline": "Andréas-Benjamin Seyfert",
+          "evergreen": true,
+          "url": "https://www.weimarcinema.org/essay/seyfert/"
+        },
+        {
+          "headline": "Dariush Mehrjui's The Cow and a Vietnamese Short Story Arrive Separately at the Same Peasant Tragedy",
+          "source": "Ultra Dogme",
+          "byline": "Nguyễn Bình",
+          "date": "Nov 19",
+          "url": "https://ultradogme.com/2026/11/19/the-cow-lao-hac/",
+          "image": "https://ultradogme.com/wp-content/uploads/2026/11/the-cow-1968.jpe"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 3, 2026",
     "hero": {
       "headline": "A Ukrainian Painter Held the Camera Herself for a Documentary Directed From Afar",
