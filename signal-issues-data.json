@@ -1,5 +1,201 @@
 [
   {
+    "dateLabel": "December 6, 2026",
+    "hero": {
+      "headline": "A Retiring Archivist Picks Ten Favourites From the Delaware Public Archives Vaults",
+      "dek": "Dawn Mitchell, retiring as the Delaware Public Archives' Public Services Manager, chooses ten holdings and gives each its call number. They include a 1940 photograph of an African American Civilian Conservation Corps camp near Leipsic, which the archives says is the only known image of it, and a Revolutionary War Treasury ledger recording payments to women for making soldiers' overalls. Others are a hand-drawn 1880 oyster-trade map on a postal form, an eight-page record of a 1920s Grange debate, and a recording of a 1950 Wilmington turtle derby.",
+      "byline": "Delaware Public Archives",
+      "category": "archives",
+      "image": "https://archives.delaware.gov/wp-content/uploads/sites/156/2026/12/dpa-top-10-01-ccc-company-3269-c-panorama.jpg",
+      "url": "https://archives.delaware.gov/2026/12/04/an-insiders-view-top-10-picks-from-the-vaults-of-the-delaware-public-archives/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Inside a 1973 Athens Food Warehouse Turned Into Lofts and an Event Space",
+          "source": "industrialkonzept",
+          "byline": "Simone Lorusso",
+          "date": "Dec 2",
+          "url": "https://industrialkonzept.com/blogs/editorial/10am-lofts-a-different-way-of-living-in-athens",
+          "image": "https://industrialkonzept.com/cdn/shop/articles/1OAM_lofts_Douglas_Martin_Eveleigh5_jpg.webp"
+        },
+        {
+          "headline": "David Jonathan Ross Cuts an Open Face Into His Map Roman Titling Type",
+          "source": "DJR",
+          "byline": "David Jonathan Ross",
+          "date": "Dec 4",
+          "url": "https://djr.com/notes/map-roman-open-face-font-of-the-month"
+        },
+        {
+          "headline": "A Pale Brick T-Plan House in Point Lonsdale Brings Back the Glass Block",
+          "source": "ArchitectureAu",
+          "date": "Dec 3",
+          "url": "https://architectureau.com/articles/lazarus-house-by-jak-architecture/"
+        },
+        {
+          "headline": "Konstantin Grcic Starts a Side Platform for the Objects His Clients Cannot Make",
+          "source": "Disegno",
+          "byline": "Nathan Ma",
+          "evergreen": true,
+          "url": "https://disegnojournal.com/newsfeed/thingness-konstantin-grcic"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Städel Curator Explains Why Skin Is So Hard to Draw",
+          "source": "Städel Stories",
+          "byline": "Elisabeth Pallentin",
+          "date": "Dec 2",
+          "url": "https://stories.staedelmuseum.de/de/mit-den-augen-fuehlen"
+        },
+        {
+          "headline": "Ed Dougert Photographs Pennsylvania's Coal Country on a Fuji G617 Panoramic",
+          "source": "Japan Camera Hunter",
+          "byline": "Bellamy",
+          "date": "Nov 20",
+          "url": "https://www.japancamerahunter.com/2026/11/in-your-bag-1789-ed-dougert/",
+          "image": "https://www.japancamerahunter.com/wp-content/uploads/2026/11/Ed-Dougert-scaled.jpg"
+        },
+        {
+          "headline": "A Royal Bindery Conservator Swears by the Glass Nail File",
+          "source": "The Book and Paper Gathering",
+          "byline": "Mito Matsumaru",
+          "date": "Dec 4",
+          "url": "https://thebookandpapergathering.org/2026/12/04/my-favourite-tool-the-glass-nail-file/"
+        },
+        {
+          "headline": "Ruby Justice Thelot on Staying Online With Friends While Logging Off the Feed",
+          "source": "The Creative Independent",
+          "byline": "Samantha Ayson",
+          "date": "Dec 3",
+          "url": "https://thecreativeindependent.com/people/designer-artist-and-cyberethnographer-ruby-justice-thelot-on-staying-optimistic/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Xian Xinghai Built the Score for China's 1937 Horror Musical Song at Midnight From Three Songs",
+          "source": "Movie Music UK",
+          "byline": "Craig Lysy",
+          "date": "Nov 30",
+          "url": "https://moviemusicuk.us/2026/11/30/song-at-midnight-xian-xinghai/"
+        },
+        {
+          "headline": "Hannah Lew of Grass Widow and Cold Beat Writes Her Solo Synthpop in a Windowless Studio",
+          "source": "The Big Takeover",
+          "byline": "Wes Eichenwald",
+          "date": "Dec 5",
+          "url": "https://bigtakeover.com/interviews/interview-hannah-lew"
+        },
+        {
+          "headline": "Karlsruhe Screamo Trio Lypurá Release Their Last Songs and Explain Why They Stopped",
+          "source": "IDIOTEQ",
+          "byline": "Karol Kamiński",
+          "date": "Dec 4",
+          "url": "https://idioteq.com/karlsruhe-screamo-trio-lypura-endsongs/",
+          "image": "https://idioteq.com/wp-content/uploads/2026/12/lypura-live-3.jpg"
+        },
+        {
+          "headline": "New England Blues-Rock Guitarist Johnny Williams Is Writing Originals After Decades of Covers",
+          "source": "The Arts Fuse",
+          "byline": "Jason M. Rubin",
+          "date": "Dec 6",
+          "url": "https://artsfuse.org/338507/music-feature-local-guitar-hero-johnny-williams-ups-his-game/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Jim Heimann Spent Fifty Years at Flea Markets Collecting California's Programmatic Architecture",
+          "source": "Collectors Weekly",
+          "byline": "Ryan Mungia",
+          "evergreen": true,
+          "url": "https://www.collectorsweekly.com/articles/how-jim-heimann-got-crazy-for-california-architecture",
+          "image": "https://d3h6k4kfl8m9p0.cloudfront.net/uploads/2022/03/25091843/West_Magazine-1024x679.jpg"
+        },
+        {
+          "headline": "Fred Bowman's 29-Volume Handwritten Encyclopedia of Canadian Coins Is Now Online",
+          "source": "Bank of Canada Museum",
+          "byline": "David Bergeron",
+          "date": "Nov 19",
+          "url": "https://www.bankofcanadamuseum.ca/2026/11/digitizing-the-bowman-encyclopedia/"
+        },
+        {
+          "headline": "A Toy Figure Collector Sorts a Mixed Lot, From Erzgebirge Carvings to a Much-Copied Britains Horse",
+          "source": "Small Scale World",
+          "byline": "Hugh Walter",
+          "date": "Dec 5",
+          "url": "https://smallscaleworld.blogspot.com/2026/12/t-is-for-totally-mixed.html"
+        },
+        {
+          "headline": "A Librarian Logs Her Fall Haul of Disney Books, a Property Map and an Undated Show Card",
+          "source": "Main Street Library",
+          "byline": "Amanda Pemberton",
+          "date": "Dec 1",
+          "url": "https://mainstreetlibrary.substack.com/p/main-street-library-acquisitions-61e"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "The First Arab Siege of Constantinople May Have Lasted Months in 668, Not Seven Years",
+          "source": "Medievalists.net",
+          "byline": "Georgios Theotokis",
+          "date": "Dec 4",
+          "url": "https://www.medievalists.net/2026/12/did-the-first-arab-siege-of-constantinople-really-happen/"
+        },
+        {
+          "headline": "The Reliefs and Treaties That Record Ramesside Egypt's Wars, From Kadesh to the Sea Peoples",
+          "source": "ANE Today",
+          "byline": "Mohamed Raafat Abbas",
+          "date": "Dec 3",
+          "url": "https://anetoday.org/war-age-of-ramesses/"
+        },
+        {
+          "headline": "Waldo Story Made Fountains for the Astors and Rothschilds, Then Walked Away From It All",
+          "source": "The Garden History Blog",
+          "date": "Dec 5",
+          "url": "https://thegardenhistory.blog/2026/12/05/waldo-2/"
+        },
+        {
+          "headline": "West Sussex Record Office Marks Eighty Years by Opening Its Own First Accession Book",
+          "source": "West Sussex Record Office",
+          "byline": "Nichola Court",
+          "date": "Nov 29",
+          "url": "https://westsussexrecordofficeblog.com/2026/11/29/west-sussex-record-office-at-80-an-origins-story/",
+          "image": "https://westsussexrecordofficeblog.com/wp-content/uploads/2026/11/wscc_3_3_7_3_2.jpg"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Eye Filmmuseum Remembers Nico Crama, Producer of Paul Driessen's Animated Shorts",
+          "source": "Eye Filmmuseum",
+          "byline": "Leenke Ripmeester",
+          "date": "Dec 4",
+          "url": "https://www.eyefilm.nl/en/magazine/in-memoriam-nico-crama/1742216"
+        },
+        {
+          "headline": "Cinematographer Gris Jordana Shot La Bola Negra on 35mm and Kept the Gate's Rounded Corners",
+          "source": "The Credits",
+          "byline": "Daron James",
+          "date": "Dec 2",
+          "url": "https://www.motionpictures.org/2026/12/a-love-story-across-time-cinematographer-gris-jordana-on-crafting-the-timeless-beauty-of-la-bola-negra/",
+          "image": "https://www.motionpictures.org/wp-content/uploads/2026/12/LBN_analog_roll27_01_carlaoset_R.jpg"
+        },
+        {
+          "headline": "Sergei Loznitsa Recuts Italian Footage of the 1970s Soviet Union and Rebuilds Its Lost Sound",
+          "source": "critic.de",
+          "byline": "Lana Delaroche",
+          "date": "Dec 2",
+          "url": "https://www.critic.de/interview/ein-film-reicht-nicht-aus-interview-mit-sergei-loznitsa-4907/"
+        },
+        {
+          "headline": "In Rossellini's The Machine to Kill Bad People, an Amalfi Photographer's Camera Can Kill",
+          "source": "Screen Slate",
+          "date": "Dec 2",
+          "url": "https://www.screenslate.com/articles/machine-kill-bad-people"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 5, 2026",
     "hero": {
       "headline": "Nicole Mitchell Made Her First North Carolina Record in Two Days of Improvising at Betty's",
