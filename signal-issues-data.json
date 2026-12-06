@@ -1,5 +1,201 @@
 [
   {
+    "dateLabel": "December 5, 2026",
+    "hero": {
+      "headline": "Nicole Mitchell Made Her First North Carolina Record in Two Days of Improvising at Betty's",
+      "dek": "Brian Howe profiles flutist Nicole Mitchell, the first woman to lead the Association for the Advancement of Creative Musicians, who moved to Henderson, North Carolina, with her husband, Calvin Gantt, who died in 2021. In 2023 she reached out to area musicians on Instagram, and Durham's Joe Westerlund answered. Their album Written in the Universe, released in November by Psychic Hotline, came from two long days of improvising at Sylvan Esso's studio, Betty's, with engineer Alli Rogers. Mitchell processes her flute in real time and samples her finger snaps and voice. She calls it her first recording from North Carolina, and the duo is booked for Big Ears next spring.",
+      "byline": "By Brian Howe · INDY Week",
+      "category": "sound-vinyl",
+      "image": "https://indyweek.com/wp-content/uploads/2026/12/JoeNicoleColor_Credit_ShannonKelly-scaled.jpg",
+      "url": "https://indyweek.com/news/culture/nicole-mitchell-joe-westerlund-written-in-the-universe/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "The Giant Crocodile, Kangaroo and Peach Melba Proposed for Melbourne's 1979 Landmark Competition",
+          "source": "ArchEyes",
+          "byline": "Derham Groves",
+          "date": "Dec 3",
+          "url": "https://archeyes.com/1979-melbourne-landmark-ideas-competition-unbuilt-architecture/",
+          "image": "https://archeyes.com/wp-content/uploads/2026/11/yarra-crocodile-bruno-weber-1979-melbourne-landmark-ideas-competition.jpg"
+        },
+        {
+          "headline": "Majid Abbasi on 150 Years of Iranian Graphic Design and the Work Nobody Signed",
+          "source": "It's Nice That",
+          "byline": "Payal Khandelwal",
+          "date": "Nov 30",
+          "url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126"
+        },
+        {
+          "headline": "A Jackson Architect Imagines an Offal Food Festival as a Gathering Place for His City",
+          "source": "Common Edge",
+          "byline": "Jeff Seabold",
+          "date": "Dec 1",
+          "url": "https://commonedge.org/a-food-festival-a-front-porch-and-the-rooms-we-stopped-building/"
+        },
+        {
+          "headline": "Wanda Dalla Costa on Designing Schools Around Indigenous Children's Families and Land",
+          "source": "Canadian Centre for Architecture",
+          "evergreen": true,
+          "url": "https://www.cca.qc.ca/en/articles/106620/reclaiming-space"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Noh Mask Carver in Nara on Forty Years of Learning by Copying",
+          "source": "Garland",
+          "byline": "Tomohiro Oshima",
+          "date": "Dec 1",
+          "url": "https://garlandmag.com/article/mitsue-nakamura/"
+        },
+        {
+          "headline": "Magda von Hanau Places 3,300 Pearls One by One and Casts Forty-Six Ears for a Self-Portrait",
+          "source": "Sculpture",
+          "byline": "María Carolina Baulo",
+          "date": "Dec 3",
+          "url": "https://sculpturemagazine.art/in-pursuit-of-beauty-a-conversation-with-magda-von-hanau/",
+          "image": "https://sculpturemagazine.art/wp-content/uploads/2026/12/MOa-scaled.jpg"
+        },
+        {
+          "headline": "A Conservator Builds a Foam Cradle for a Chunk of the Demolished Crosley Tower",
+          "source": "The Preservation Lab",
+          "byline": "Nicole Browning",
+          "date": "Dec 3",
+          "url": "https://libapps.libraries.uc.edu/thepreservationlab/2026/12/a-piece-of-crosley-a-housing-solution"
+        },
+        {
+          "headline": "Dániel Halász Photographs Hungary's Villages of Fewer Than a Hundred People",
+          "source": "PhotoBook Journal",
+          "byline": "Hans Hickerson",
+          "date": "Dec 4",
+          "url": "https://photobookjournal.com/2026/12/04/daniel-halasz-falu/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Train Rhythm Drives Ian Wiese's Lullaby Midnight Train, Played by Guitarist Aaron Larget-Caplan",
+          "source": "Disquiet",
+          "byline": "Marc Weidenbaum",
+          "date": "Dec 2",
+          "url": "https://disquiet.com/2026/12/02/train-he-rides/"
+        },
+        {
+          "headline": "Hungarian Band Vér Revives Late-1980s Death Metal on Its Debut",
+          "source": "Angry Metal Guy",
+          "byline": "Steel Druhm",
+          "date": "Dec 3",
+          "url": "https://www.angrymetalguy.com/ver-a-fereg-pusztulasa-review/"
+        },
+        {
+          "headline": "Franklin County Community Chorus Carries On Under Its Assistant Director While Its Founder Recovers",
+          "source": "Greenfield Recorder",
+          "byline": "Sheryl Hunter",
+          "date": "Dec 2",
+          "url": "https://recorder.com/2026/12/02/franklin-county-chorus-holiday-concert/",
+          "image": "https://recorder.com/wp-content/uploads/2026/12/Franklin-County-Community-Chorus1-scaled.jpg"
+        },
+        {
+          "headline": "Count Matchuki, the Jamaican Sound System Jive Talker Often Credited With Starting Toasting",
+          "source": "Perfect Sound Forever",
+          "byline": "Eric Doumerc",
+          "evergreen": true,
+          "url": "https://www.furious.com/perfect/countmachuki.html"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Worn Urban Jurgensen Reference 2 Reworked by Voutilainen's Workshop Comes to Auction",
+          "source": "SJX Watches",
+          "byline": "JX Su",
+          "date": "Dec 2",
+          "url": "https://watchesbysjx.com/2026/12/urban-jurgensen-reference-2-unique.html",
+          "image": "https://watchesbysjx.com/wp-content/uploads/2026/12/Urban-Jurgensen-Ref-2-unique-blue-dial.jpg"
+        },
+        {
+          "headline": "A Victorian Shoehorn Set With a 1679 Charles II Coin Was Denys Bower's Parting Gift to His Castle Caretaker",
+          "source": "Chiddingstone Castle",
+          "date": "Dec 1",
+          "url": "https://www.chiddingstonecastle.org.uk/shoehorn/"
+        },
+        {
+          "headline": "Paul Lukas on the Pleasures of Vintage Safety Razor Blade Packaging",
+          "source": "Inconspicuous Consumption",
+          "byline": "Paul Lukas",
+          "date": "Nov 23",
+          "url": "https://www.inconspicuous.info/p/the-pleasures-of-vintage-razor-blade"
+        },
+        {
+          "headline": "Thame Museum Puts a Pair of 1950s Jacko Roller Skates Forward as Its December Object",
+          "source": "Thame Museum",
+          "date": "Nov 27",
+          "url": "https://thamemuseum.org/object-of-the-month-december-2026"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "A Censor's Index Card Suggests Mary Austin's The Arrow-Maker Was Sent to London in 1911",
+          "source": "British Library",
+          "byline": "Daniel Ibrahim Abdalla",
+          "date": "Nov 30",
+          "url": "https://www.bl.uk/stories/blogs/posts/following-the-arrow-maker"
+        },
+        {
+          "headline": "The Royal College of Surgeons Library Traces the Rise and Disappearance of Neurasthenia",
+          "source": "Royal College of Surgeons of England",
+          "byline": "Téa-Anya Earle",
+          "date": "Nov 11",
+          "url": "https://www.rcseng.ac.uk/library-and-publications/library/blog/discarded-diagnosis-neurasthenia-and-nervous-disorder/"
+        },
+        {
+          "headline": "Wiltshire Conservators Spent Nearly Twenty-Five Hours Saving a Six-Metre Map of a Railway That Was Never Built",
+          "source": "Wiltshire and Swindon History Centre",
+          "byline": "Sophie Johns and Sophie Coles",
+          "evergreen": true,
+          "url": "https://wshc.org.uk/conserving-an-1834-railway-map/",
+          "image": "https://wshc.org.uk/wp-content/uploads/2026/08/Picture3.jpg"
+        },
+        {
+          "headline": "North Yorkshire Archives Traces Six Centuries of Woodland Through Its Own Records",
+          "source": "North Yorkshire County Record Office",
+          "byline": "Sarah Pearey",
+          "date": "Dec 3",
+          "url": "https://nycroblog.com/2026/12/03/trees-and-woodland/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Cam Archer Remembers Mike Plante, the Sundance Shorts Programmer Who Backed Him for Twenty Years",
+          "source": "Talkhouse",
+          "byline": "Cam Archer",
+          "date": "Dec 4",
+          "url": "https://talkhouse.com/mike-plante-wanted-you-to-make-art"
+        },
+        {
+          "headline": "The Japanese Dinosaur Film Pulled From Cinemas When Its Director-Producer Was Arrested",
+          "source": "Metrograph",
+          "byline": "Luke Goodsell",
+          "date": "Dec 1",
+          "url": "https://metrograph.com/rex-a-dinosaurs-story-goodsell/"
+        },
+        {
+          "headline": "Marine Atlan Spent Five Years in French High Schools Before Making La Gradiva",
+          "source": "Cineaste",
+          "byline": "Nina Verneret",
+          "evergreen": true,
+          "url": "https://www.cineaste.com/winter2026/we-are-serious-at-seventeen-an-interview-with-marine-atlan-about-gradiva"
+        },
+        {
+          "headline": "A Cinematographer Rebuilds the Lighting of the Original Rocky Fifty Years On",
+          "source": "American Cinematographer",
+          "byline": "Sean Porter Campbell, ASC",
+          "date": "Dec 4",
+          "url": "https://theasc.com/article/i-play-rocky-cinematography-sean-porter-campbell/",
+          "image": "https://theasc.com/wp-content/uploads/2026/12/IPR-06299_R_rgb-1024x683.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 4, 2026",
     "hero": {
       "headline": "Boosey & Hawkes Production Files Show the Edits Behind Britten's Published Scores",
