@@ -1,5 +1,201 @@
 [
   {
+    "dateLabel": "December 7, 2026",
+    "hero": {
+      "headline": "Liz Larner Pairs Plastic Waste With Cracked Clay Asteroids at Camden Art Centre",
+      "dek": "Unu Sohn, a London ceramicist, reviews A hard line to bend, Liz Larner's first major UK institutional show, on at Camden Art Centre until 17 January 2027. She walks through hard bubble, a wall slash of dissected plastic bottles and wrap; slab sculptures hiding clay arches and bolts; Lux Interior, which casts interior space in bronze and gold; and works such as caesura (xvii) that keep clay's cracks and splits. Sohn ties the show to Light and Space, and argues Larner finds plastic and asteroids strangely beautiful without preaching about the Anthropocene.",
+      "byline": "By Unu Sohn · Ceramics Now",
+      "category": "craft",
+      "image": "https://www.ceramicsnow.org/wp-content/uploads/2026/11/0-liz-larner.jpg",
+      "url": "https://www.ceramicsnow.org/articles/liz-larner-a-hard-line-to-bend-at-camden-art-centre/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "The Eames Institute Traces the Lounge Chair From a 1945 Plywood Prototype to Its 1956 Debut",
+          "source": "Eames Institute",
+          "byline": "Daniel Ostroff",
+          "evergreen": true,
+          "url": "https://www.eamesinstitute.org/stories/eames-lounge-chair-and-ottoman-70/",
+          "image": "https://cdn.sanity.io/images/s3c870je/production/4cb4be64b80fbda7f35d0261207833cd737e44b4-2000x1334.jpg"
+        },
+        {
+          "headline": "How Color-Tone Originals Put Black Families on Mid-Century Christmas Cards",
+          "source": "The Henry Ford",
+          "byline": "Andy Stupperich",
+          "date": "Dec 2",
+          "url": "https://www.thehenryford.org/collections/explore/articles/2026/color-tone-christmas"
+        },
+        {
+          "headline": "Alejandro Cartagena Photographs Monterrey's New Towers From Above",
+          "source": "Places Journal",
+          "byline": "Alejandro Cartagena",
+          "date": "Nov 17",
+          "url": "https://placesjournal.org/article/the-model-monterrey-mexico/"
+        },
+        {
+          "headline": "How Macy's Parade Balloons Are Drafted, Heat-Sealed and Flown",
+          "source": "Smithsonian National Air and Space Museum",
+          "byline": "Dana Blatte",
+          "date": "Nov 25",
+          "url": "https://airandspace.si.edu/stories/editorial/how-macys-thanksgiving-day-parade-balloons-are-made-and-flown"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Hugo Wilson Paints Pigs, Piranhas and Instagram's Suggestions in Berlin",
+          "source": "Flash Art",
+          "byline": "Nadia Egan",
+          "date": "Dec 4",
+          "url": "https://flash---art.com/2026/12/hugo-wilson/"
+        },
+        {
+          "headline": "Róża Litwa Builds a Three-Room Meditation on Red at Warsaw's Zamek Ujazdowski",
+          "source": "SZUM",
+          "byline": "Wojciech Albiński",
+          "date": "Dec 4",
+          "url": "https://magazynszum.pl/mozna-czy-mozna-zaufac-czerwieni-rozy-litwy-w-csw-zamek-ujazdowski/",
+          "image": "https://magazynszum.pl/wp-content/uploads/2026/12/czy-mozna-zaufac-czerwieni-fot.zuzanna-wudarska-internet-09-1440x960.jpg"
+        },
+        {
+          "headline": "Philadelphia's Bearded Ladies Cabaret Empties 13 Storage Units Into an Airport-Themed Archive Show",
+          "source": "The Philadelphia Inquirer",
+          "byline": "Rosa Cartagena",
+          "date": "Dec 7",
+          "url": "https://www.inquirer.com/arts/bearded-ladies-cabaret-hairport-drag-queens-history-20261207.html"
+        },
+        {
+          "headline": "Martin Herbert Argues the Viewer's Attention Is a Power the Art World Overlooks",
+          "source": "ArtReview",
+          "byline": "Martin Herbert",
+          "date": "Dec 2",
+          "url": "https://artreview.com/power-100-modest-powers-martin-herbert/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Graham Coxon's Fingerstyle Album The Spinning Top Returns With His 2004 ICA Acoustic Set",
+          "source": "theartsdesk",
+          "byline": "Joe Muggs",
+          "date": "Dec 6",
+          "url": "https://theartsdesk.com/new-music/music-reissues-weekly-graham-coxon-spinning-top-and-live-ica-acoustic"
+        },
+        {
+          "headline": "A Track-by-Track Return to This Heat's 1979 Debut",
+          "source": "5:4",
+          "date": "Dec 6",
+          "url": "https://5against4.com/2026/12/06/this-heat-this-heat-1979/"
+        },
+        {
+          "headline": "An Oxford College Series Puts On Free Experimental Concerts, From Turntables to Hydrophones",
+          "source": "Cherwell",
+          "byline": "Leandro Landolina",
+          "date": "Dec 3",
+          "url": "https://cherwell.org/2026/12/03/experimental-music-oxford-concert-series/",
+          "image": "https://cherwell.org/wp-content/uploads/2026/11/Zack-Di-Lello-by-Ian-Hanham-e1795442858647.jpeg"
+        },
+        {
+          "headline": "The 24th Harp Guitar Gathering Turned to Michael Hedges in Lawrence, Kansas",
+          "source": "Harpguitars.net",
+          "byline": "Gregg Miner",
+          "date": "Dec 2",
+          "url": "https://www.harpguitars.net/2026/12/02/hgg24-the-friends-i-finally-met/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "An Unbranded TV Mahjong Console Turns Out to Be a Stripped-Down Capcom Famicom Game",
+          "source": "Nicole Express",
+          "date": "Nov 29",
+          "url": "https://nicole.express/2026/girlfriend-mode-activated.html"
+        },
+        {
+          "headline": "Desert Storm Trading Cards Put Generals and Fighter Jets in Packs While the War Was Still Being Fought",
+          "source": "99% Invisible",
+          "byline": "Ramtin Arablouei",
+          "date": "Dec 4",
+          "url": "https://99percentinvisible.org/episode/100-objects-027-desert-storm-trading-cards/",
+          "image": "https://99percentinvisible.org/wp-content/uploads/2026/11/027-100objects-desert-storm-r1-1920x1080-1-728x410.png"
+        },
+        {
+          "headline": "Historic B/C-Sedan Racers Find a Second Life in Collectors' Hands at the Rolex Reunion",
+          "source": "Petrolicious",
+          "byline": "Andrew Ritter",
+          "date": "Dec 1",
+          "url": "https://petrolicious.com/blogs/articles/four-cylinders-no-apologies-looking-back-at-car-week-with-andrew-ritter"
+        },
+        {
+          "headline": "A Collector Pairs an Early Woodstock Typewriter Shipping Crate With His 1938 No. 5",
+          "source": "Boffosocko",
+          "byline": "Chris Aldrich",
+          "evergreen": true,
+          "url": "https://boffosocko.com/2026/06/20/early-1900s-wooden-woodstock-standard-typewriter-shipping-crate/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "A Photograph Album at the Norfolk Record Office Recovers Bixley Hall, a Lost Country House Near Norwich",
+          "source": "Norfolk Record Office",
+          "byline": "Diane Brown",
+          "date": "Nov 25",
+          "url": "https://norfolkrecordofficeblog.org/2026/11/25/bixley-hall-part-1-of-3/",
+          "image": "https://norfolkrecordofficeblog.org/wp-content/uploads/2026/11/fig1.jpg"
+        },
+        {
+          "headline": "Seven Prisoners Were Hanged After the 1857 Killing of Victoria's Penal Chief John Price",
+          "source": "State Library Victoria",
+          "byline": "Andrew McConville",
+          "date": "Nov 30",
+          "url": "https://blogs.slv.vic.gov.au/our-stories/ask-a-librarian/rough-justice-the-murder-of-john-price/"
+        },
+        {
+          "headline": "Northumberland Archives Rebuilds a Dragoon Officer's War After His Service Record Burned",
+          "source": "Northumberland Archives",
+          "date": "Nov 10",
+          "url": "https://northumberlandarchives.com/2026/11/10/john-jock-carr-ellison-and-the-unknown-women-of-the-first-aid-nursing-yeomanry/"
+        },
+        {
+          "headline": "Philip Larkin Wrote Home Every Week for Over Thirty Years, and Hull Has Catalogued the Letters",
+          "source": "Hull History Centre",
+          "byline": "Verity Minniti",
+          "evergreen": true,
+          "url": "https://hullhistorycentre.blogspot.com/2026/07/a-lifelong-conversation-correspondence.html"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Rafael Manuel and His Production Designer on Shooting Filipiñana Across Eight Philippine Golf Courses",
+          "source": "BOMB Magazine",
+          "byline": "Dominy Gallo",
+          "date": "Dec 4",
+          "url": "https://bombmagazine.org/articles/2026/12/04/rafael-manuel-and-tatjana-fanny-honegger-by-dominy-gallo/"
+        },
+        {
+          "headline": "Chloe Lizotte Reads Ad Astra as James Gray's Compromised, Unfinished Space Odyssey",
+          "source": "Reverse Shot",
+          "byline": "Chloe Lizotte",
+          "date": "Dec 1",
+          "url": "https://reverseshot.org/symposiums/entry/3532/ad_astra"
+        },
+        {
+          "headline": "Urša Menart's Second Feature Weaves Vertical Phone Video Into a Story of Online Intimacy",
+          "source": "Slovenska kinoteka",
+          "byline": "Tinkara Uršič Fratina",
+          "date": "Dec 3",
+          "url": "https://kinoteka.si/preberi-vec/premagovanje-distance/",
+          "image": "https://kinoteka.si/wp-content/uploads/2026/12/Still2.jpg"
+        },
+        {
+          "headline": "Ryusuke Hamaguchi Finds Cinema's Power in Coincidence, From Ozu's Alleys to Bresson's Joan of Arc",
+          "source": "Film Comment",
+          "byline": "Ryûsuke Hamaguchi",
+          "evergreen": true,
+          "url": "https://www.filmcomment.com/article/the-2026-amos-vogel-lecture-the-invisible-shot/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 6, 2026",
     "hero": {
       "headline": "A Retiring Archivist Picks Ten Favourites From the Delaware Public Archives Vaults",
