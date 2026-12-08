@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 8, 2026",
+    "hero": {
+      "headline": "The V&A Collects Starface's Star-Shaped Pimple Patch Compacts",
+      "dek": "A V&A curator explains why the museum acquired two Starface compacts, Big Yellow and Big Blue, holding the brand's star-shaped hydrocolloid pimple patches for its Design 1900 to Now gallery. Founded in 2019 by Julie Schott and Brian Bordainick, Starface turned a clinical product into a smiley-faced mascot object. The post covers how the patches work, the salicylic acid version, why the museum reads them as evidence of social media shaping self-presentation, and the problem of displaying consumables: spare patches were bought and ageing tests run once the display copies began to fade.",
+      "byline": "By PJ Webb · V&A Blog",
+      "category": "design-arch",
+      "image": "https://www.vam.ac.uk/blog/wp-content/uploads/2026PL5973.jpg",
+      "url": "https://www.vam.ac.uk/blog/museum-life/starface-a-new-addition-to-the-design-1900-now-gallery"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "UCI Health's New Irvine Hospital Drops Gas Boilers for an All-Electric Plant",
+          "source": "METROPOLIS",
+          "byline": "Sam Lubell",
+          "date": "Dec 7",
+          "url": "https://metropolismag.com/projects/uci-health-irvine-offers-a-new-model-for-the-american-hospital/",
+          "image": "https://metropolismag.com/wp-content/uploads/2026/11/01_HPCO_UCI-Health-Irvine_Mary-Schwinn-Photo_7134_080CPS-scaled.jpg"
+        },
+        {
+          "headline": "April Greiman Bought Her First Mac in 1984 and Folded the Result Into a Six-Foot Poster",
+          "source": "Graphéine",
+          "date": "Nov 24",
+          "url": "https://grapheine.com/en/magazine/april-greiman-beyond-digital-graphic-design/"
+        },
+        {
+          "headline": "Pauline Borgia Runs Powder-Blue Carpet Through a Small Paris Flat",
+          "source": "Livingetc",
+          "byline": "Amiya Baratan",
+          "date": "Dec 8",
+          "url": "https://www.livingetc.com/features/pauline-borgia-paris-studio"
+        },
+        {
+          "headline": "Jonathan Hoefler Explains Why He Stopped Proofing Type With Pangrams",
+          "source": "Jonathan Hoefler",
+          "byline": "Jonathan Hoefler",
+          "evergreen": true,
+          "url": "https://jonathanhoefler.com/articles/how-to-proof-a-typeface"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Gardner Museum Wood Figure Long Called a Magus Is Reidentified as a Crucifixion Witness",
+          "source": "Isabella Stewart Gardner Museum",
+          "byline": "Shirin Fozi",
+          "date": "Dec 8",
+          "url": "https://www.gardnermuseum.org/blog/unlocking-identity-observer"
+        },
+        {
+          "headline": "Peter Carl Reads Peter Wilson's Architectural Drawings as Acts of Figuration",
+          "source": "Drawing Matter",
+          "byline": "Peter Carl",
+          "date": "Dec 4",
+          "url": "https://drawingmatter.org/figuration-in-the-processual-context-some-drawings-of-peter-wilson/",
+          "image": "https://drawingmatter.org/wp-content/uploads/2026/12/wilson_3394.08_cs_15-09-21-edited-800x533.jpg"
+        },
+        {
+          "headline": "A Conservation Student Rebuilds a Pewter-Clad Yixing Pitcher From More Than 54 Pieces",
+          "source": "University of Delaware",
+          "byline": "Lisa Chambers",
+          "date": "Dec 3",
+          "url": "https://www.udel.edu/academics/colleges/cas/news-events/news/2026/december/art-conservation-and-pieces-of-the-past/"
+        },
+        {
+          "headline": "Alastair Bonnett Reads a Photograph Inside Bangkok's Abandoned New World Department Store",
+          "source": "On Landscape",
+          "byline": "Alastair Bonnett",
+          "date": "Dec 8",
+          "url": "https://www.onlandscape.co.uk/2026/12/new-world-department-store-bangkok-thailand-by-anutr-tosirikul/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Merton College Choir's Director on Commissioning New Music for Singers Aged 18 to 22",
+          "source": "Planet Hugill",
+          "byline": "Robert Hugill",
+          "date": "Dec 5",
+          "url": "https://www.planethugill.com/2026/12/celebrating-britten-looking-ahead.html"
+        },
+        {
+          "headline": "Radie Peat Talks Concertina, Appalachian Sources and Five Years Making a Solo Album",
+          "source": "Tone Glow",
+          "byline": "Alex Fields",
+          "date": "Nov 28",
+          "url": "https://toneglow.substack.com/p/tone-glow-249-radie-peat"
+        },
+        {
+          "headline": "Saxophonist Yusuf Mumin Opens His Own Tapes for a First Album Under His Name",
+          "source": "It's Psychedelic Baby Magazine",
+          "byline": "Klemen Breznikar",
+          "date": "Dec 10, 2025",
+          "evergreen": true,
+          "url": "https://www.psychedelicbabymag.com/?p=79384",
+          "image": "https://www.psychedelicbabymag.com/wp-content/uploads/2025/12/Yusuf-Mumin-2.jpg"
+        },
+        {
+          "headline": "An Archivist Gathers More Than 600 Cassettes of Choirs and String Bands in East New Britain",
+          "source": "PARADISEC",
+          "byline": "Steven Gagau",
+          "date": "Mar 6, 2025",
+          "evergreen": true,
+          "url": "https://www.paradisec.org.au/blog/2025/03/the-insider-archivist-collecting-music-recordings-from-east-new-britain-enb/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Long-Dead APC UPS Is Revived by Cutting Room for a Wider Battery",
+          "source": "Jestine Yong",
+          "byline": "Parasuraman Subramanian",
+          "date": "Dec 5",
+          "url": "https://jestineyong.com/apc-ups-rs600-saved-from-e-waste/"
+        },
+        {
+          "headline": "Mego Made Waltons Dolls to Take On Mattel's Sunshine Family",
+          "source": "Mego Museum",
+          "byline": "Brian Heiler",
+          "date": "Dec 5",
+          "url": "https://www.megomuseum.com/mego-catalogue-the-waltons-farmhouse/",
+          "image": "https://www.megomuseum.com/wp-content/uploads/2026/12/wal-tons.jpg"
+        },
+        {
+          "headline": "A Pocket Watch Dealer Explains Why He Photographs Every Watch Himself",
+          "source": "The Pocket Watch Guy",
+          "byline": "Jeff",
+          "date": "Dec 1",
+          "url": "https://thepocketwatchguy.com/why-pocket-watches-look-better-in-person/"
+        },
+        {
+          "headline": "Scented Stamps, From Bhutan's 1973 Roses to an Austrian Coffee-Ground Issue",
+          "source": "Delcampe",
+          "date": "Dec 4",
+          "url": "https://blog.delcampe.net/en/scented-stamps-history/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "A Bristol Housekeeper's Letter Set Off an 1885 Scandal Over the Vicar of Sparsholt",
+          "source": "Royal Berkshire Archives",
+          "date": "Dec 1",
+          "url": "https://www.royalberkshirearchives.org.uk/blog/wicked-little-letter"
+        },
+        {
+          "headline": "Essex Record Office Puts Thirteen Chimneys From Its Photograph Collections to a Reader Vote",
+          "source": "Essex Record Office",
+          "date": "Dec 7",
+          "url": "https://www.essexrecordofficeblog.co.uk/chimney-of-the-year/"
+        },
+        {
+          "headline": "A Blaenavon Puddler's Daughter Remembers Growing Up in Hughesovka, From Cholera Riots to the Khodynka Crush",
+          "source": "Glamorgan Archives",
+          "byline": "Anna Watson",
+          "date": "Dec 4",
+          "url": "https://glamarchives.wordpress.com/2026/12/04/womens-voices-from-hughesovka-leah-steel/",
+          "image": "https://glamarchives.wordpress.com/wp-content/uploads/2026/12/dxgc232-25.jpg"
+        },
+        {
+          "headline": "Cambridge Finishes Cataloguing Darwin's Own Library, Marginal 'Rubbish!' and All",
+          "source": "Cambridge University Library",
+          "byline": "Alex Cuadrado",
+          "date": "Jun 25, 2026",
+          "evergreen": true,
+          "url": "https://specialcollections-blog.lib.cam.ac.uk/?p=32108"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Letters and Tapes Trace Fyodor Khitruk's Friendship With Disney's Frank Thomas and Ollie Johnston",
+          "source": "Animation Obsessive",
+          "byline": "Yuri Mikhaylin",
+          "date": "Dec 3",
+          "url": "https://animationobsessive.substack.com/p/the-great-animation-friendship",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/0a4b5311-b081-4509-8ea9-6d1f427b2ec9_1595x964.png"
+        },
+        {
+          "headline": "Jean Epstein's Finis Terrae Turns a Kelp Harvesters' Quarrel Into a Fog-Bound Vigil",
+          "source": "Movies Silently",
+          "date": "Dec 6",
+          "url": "https://moviessilently.com/2026/12/06/finis-terrae-1929-a-silent-film-review/"
+        },
+        {
+          "headline": "Rocky at Fifty Plays More Like a Scruffy New Wave Film Than a Feel-Good Classic",
+          "source": "Film Ireland",
+          "byline": "Conor Bryce",
+          "date": "Dec 7",
+          "url": "https://www.filmireland.net/article-rocky-at-50-the-new-wave-movie-hiding-in-a-boxing-ring/"
+        },
+        {
+          "headline": "A Stop-Motion Short Remembers a Boy's Last Summer in Sukhumi Before the War",
+          "source": "Asian Movie Pulse",
+          "byline": "Alif Majeed",
+          "date": "Dec 8",
+          "url": "https://asianmoviepulse.com/2026/12/when-the-sea-was-calm-2026-by-mamuka-tkeshelashvili-short-film-review/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 7, 2026",
     "hero": {
       "headline": "Liz Larner Pairs Plastic Waste With Cracked Clay Asteroids at Camden Art Centre",
