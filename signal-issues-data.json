@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 9, 2026",
+    "hero": {
+      "headline": "A Paris Show of Eleven Modern Japanese Ceramicists Questions the Living National Treasure Canon",
+      "dek": "James Young reviews Master Pieces, De Biousse & West's first group show, at Carpenters in Paris: sixteen works by eleven modern Japanese ceramicists, from Raku Kichizaemon XV Jikinyu, the only living maker, to Kaneshige Toyo, Kawai Kanjiro and Kitaoji Rosanjin. He looks closely at Matsui Kosei's 1979 tsubo built from three layered clays, Kaneshige's late square teabowl and its ash and fire marks, and Okabe Mineo's celadon and nezumi-shino pieces, and argues that a selection including makers without institutional designation declines to present the Living National Treasures as the summit of the field.",
+      "byline": "By James Young · Ceramics Now",
+      "category": "craft",
+      "image": "https://www.ceramicsnow.org/wp-content/uploads/2026/12/1EV_MASTERPIECES_PARIS_2026_BenjaminBaccarani_10-3.jpg",
+      "url": "https://www.ceramicsnow.org/articles/master-pieces-eleven-modern-japanese-ceramicists/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Shigeru Ban Splits a Pompidou-Metz Gallery With a Wall of Cardboard Tubes",
+          "source": "Wallpaper*",
+          "byline": "Clare Dowdy",
+          "date": "Dec 7",
+          "url": "https://www.wallpaper.com/architecture/architecture-events/shigeru-ban-exhibition-building-a-better-world-france",
+          "image": "https://cdn.mos.cms.futurecdn.net/6zXhC9e8YwSuCd7Vut3PBE-2560-80.jpg"
+        },
+        {
+          "headline": "Why Engineers Still Cannot Copy the Body's Sense of Where It Is",
+          "source": "Tangible Interfaces",
+          "byline": "Steve Turbek",
+          "date": "Nov 9",
+          "url": "https://turbek.com/blog/2026/11/09/touch-your-nose/"
+        },
+        {
+          "headline": "How the Intel 8087 Computed Logarithms, Traced Through Its Microcode",
+          "source": "Ken Shirriff's blog",
+          "byline": "Ken Shirriff",
+          "evergreen": true,
+          "url": "https://www.righto.com/2026/12/intel-8087-logarithm-microcode.html"
+        },
+        {
+          "headline": "Joan Trochut's Super-Veloz Gave 1940s Spanish Printers a Modular Decorative Type System",
+          "source": "PRINT",
+          "evergreen": true,
+          "url": "https://www.printmag.com/daily-heller/the-daily-heller-spains-midcentury-decorative-type-system/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A 1942 John Collier Farm Dinner Photograph Became the 'Come and Get It' Frame of an FSA Food Storage Slideshow",
+          "source": "Library of Congress",
+          "byline": "Melissa Lindberg",
+          "date": "Nov 25",
+          "url": "https://blogs.loc.gov/picturethis/2026/11/come-and-get-it/"
+        },
+        {
+          "headline": "A Former Animation Lighting Artist Now Stretches Couture Embroidery Over Wooden Canvases",
+          "source": "How I Create",
+          "byline": "Steph Welstead",
+          "date": "Dec 4",
+          "url": "https://howicreate.substack.com/p/lea-finucci-textile-artist",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/63b940e4-2eca-434d-8ae0-fc53ab74b170_2000x1499.jpeg"
+        },
+        {
+          "headline": "The Apollo 17 Blue Marble Was Cropped and Rotated Before Release, and Nobody Knows Who Took It",
+          "source": "Linda Hall Library",
+          "byline": "William B. Ashworth, Jr.",
+          "date": "Dec 7",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/the-blue-marble/"
+        },
+        {
+          "headline": "A Maine Father and Son Build Pipe Organs for Churches Around the World",
+          "source": "Bangor Daily News",
+          "byline": "Madeleine Kaptein",
+          "date": "Sep 19, 2026",
+          "evergreen": true,
+          "url": "https://www.bangordailynews.com/2026/09/19/portland/portland-business/maine-father-son-team-builds-pipe-organs-joam40zk0w/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Why A Charlie Brown Christmas Swings, Track by Track",
+          "source": "Big Butter & Egg Man",
+          "byline": "Will Layman",
+          "date": "Dec 8",
+          "url": "https://willlayman.substack.com/p/the-ultimate-holiday-classic-guaraldis"
+        },
+        {
+          "headline": "Adam Wiltzie Traces Stars of the Lid Back to a Cassette Deck and a Portastudio",
+          "source": "Sound On Sound",
+          "byline": "Robin Rimbaud",
+          "evergreen": true,
+          "url": "https://www.soundonsound.com/people/adam-wiltzie"
+        },
+        {
+          "headline": "Peter Margasak on Juliana Venter, Tara Cunningham and a Second Look at La Monte Young",
+          "source": "Nowhere Street",
+          "byline": "Peter Margasak",
+          "date": "Dec 7",
+          "url": "https://petermargasak.substack.com/p/year-end-chilling",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/09ef0159-8834-4493-8372-29f43e188f91_1200x800.webp"
+        },
+        {
+          "headline": "Akira Film Script Records the Warehouse, School and Dead Mall That Stopped Accepting Him",
+          "source": "Foxy Digitalis",
+          "byline": "Brad Rose",
+          "date": "Dec 7",
+          "url": "https://foxydigitalis.zone/2026/12/07/akira-film-script-records-the-places-that-stopped-accepting-him/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Two Colombian Gold-Copper Animal Figures in the V&A and the Goldsmithing Behind Them",
+          "source": "V&A Blog",
+          "byline": "Carolina Sánchez Rojas",
+          "date": "Nov 29",
+          "url": "https://www.vam.ac.uk/blog/va-rca-history-of-design-ma/saltarroyos-and-mariapalitos-colombian-zoomorphic-objects-at-the-va",
+          "image": "https://www.vam.ac.uk/blog/wp-content/uploads/Figure-1-Carolina.jpg"
+        },
+        {
+          "headline": "A 1914 Babe Ruth Rookie Card Turned Up in a Basement Box During a House Cleanout",
+          "source": "Sports Collectors Digest",
+          "byline": "Greg Bates",
+          "date": "Dec 8",
+          "url": "https://sportscollectorsdigest.com/rare-1914-babe-ruth-rookie-card-a-lottery-find-in-gold-mine-collection"
+        },
+        {
+          "headline": "A Toy Collector Asks Whether Anyone Under Fifty Still Wants American Tin Toys",
+          "source": "Antiques & Auction News",
+          "byline": "Shawn Surmick",
+          "date": "Dec 4",
+          "url": "https://antiquesandauctionnews.net/american-tin-toys-and-the-next-generation-of-collectors/"
+        },
+        {
+          "headline": "A Maryland Restorer Brings Coke Machines, Jukeboxes and Gas Pumps Back to Life",
+          "source": "Smithsonian Magazine",
+          "evergreen": true,
+          "url": "https://www.smithsonianmag.com/arts-culture/restoration-expert-gets-hands-relic-result-send-you-back-in-time-180987832/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "How Bunny Matthews Wrote Down New Orleans Yat Speech, Read Through the Historic New Orleans Collection",
+          "source": "The Historic New Orleans Collection",
+          "byline": "Emily Perkins",
+          "date": "Nov 24",
+          "url": "https://hnoc.org/publishing/first-draft/yunnerstan-bunny-matthews"
+        },
+        {
+          "headline": "Library of Virginia Court Records Follow Rachel Findley's Freedom Suits From 1773 to a Powhatan Jury in 1820",
+          "source": "Library of Virginia",
+          "date": "Nov 23",
+          "url": "https://uncommonwealth.lva.virginia.gov/blog/2026/11/23/using-the-law-to-effect-change/"
+        },
+        {
+          "headline": "Maynooth's Cologne Incunable of About 1470 Carries What Is Taken as the First Chess Reference in Print",
+          "source": "Maynooth University Library",
+          "byline": "Yvette Campbell",
+          "date": "Dec 1",
+          "url": "https://mulibrarytreasures.wordpress.com/2026/12/01/checkmate-from-1470-a-medieval-chess-treasure/",
+          "image": "https://mulibrarytreasures.wordpress.com/wp-content/uploads/2026/11/default.jpg"
+        },
+        {
+          "headline": "Simon Pokagon and Andrew Blackbird Used Print, Birch Bark and Copyright to Claim Their Own History",
+          "source": "Notre Dame Special Collections",
+          "byline": "Tara Kenjockety",
+          "date": "Nov 16",
+          "url": "https://sites.nd.edu/rbsc/refusing-the-spectacle-print-sovereignty-and-indigenous-counter-display/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Alexander Conrads Restarted His No-Budget Breakup Comedy With Himself Behind the Camera",
+          "source": "FILMDIENST",
+          "byline": "Josef Lederle",
+          "date": "Dec 8",
+          "url": "https://www.filmdienst.de/artikel/83222/alexander-conrads-uber-zusammen-ist-man-weniger-getrennt"
+        },
+        {
+          "headline": "A Studio Head Argues AI Filmmaking Still Needs Someone to Say Cut",
+          "source": "Motionographer",
+          "byline": "Federico Masini",
+          "date": "Dec 1",
+          "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
+          "image": "https://motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg"
+        },
+        {
+          "headline": "Thirteen Shorts Were Screened for the 1935 Cartoon Oscar and Never Nominated",
+          "source": "Cartoon Research",
+          "byline": "Strummer Pats",
+          "date": "Dec 8",
+          "url": "https://cartoonresearch.com/index.php/cartoons-considered-for-an-academy-award-1935/"
+        },
+        {
+          "headline": "Club Kid's Sound Mixers Worked Their Console Like a Pioneer DJ Mixer",
+          "source": "The People of Post",
+          "byline": "Morgan Spencer",
+          "date": "Dec 7",
+          "url": "https://peopleofpost.com/sound/club-kid-sound-andy-hay-john-warrin/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 8, 2026",
     "hero": {
       "headline": "The V&A Collects Starface's Star-Shaped Pimple Patch Compacts",
