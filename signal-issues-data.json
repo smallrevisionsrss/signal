@@ -1,5 +1,207 @@
 [
   {
+    "dateLabel": "December 10, 2026",
+    "hero": {
+      "headline": "Five Sunshades Salvaged From Orlando's Demolished Round Building Now Stand Downtown as Public Art",
+      "dek": "Nate Traylor reports on what survives of Robert Murphy's 1963 Round Building in Orlando, demolished in 2014: five concrete sunshades now installed downtown as public art, with about 60 more in storage. He follows the Nils M. Schweizer Fellows' nearly two-decade effort to save something of the building, a failed plan to reuse it as a ticketing centre for the Dr. Phillips Center, a design competition, and the first panel's 2018 installation in Heritage Square Park, with John Kaiser, Jacki Hale, Patty Sheehan and Kevin Schweizer on what was kept and what was lost.",
+      "byline": "By Nate Traylor · ARCHITECT",
+      "category": "design-arch",
+      "image": "https://www.architectmagazine.com/wp-content/uploads/sites/5/2026/12/Round-Building-Panels-2.jpg",
+      "url": "https://www.architectmagazine.com/buildings/remembering-the-round-building-preserving-whats-left-of-an-orlando-landmark/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Grimshaw's Three Auckland Rail Stations Translate the Maori Creation Story Into Screens, Stone and Light",
+          "source": "Azure",
+          "byline": "Sydney Shilling",
+          "date": "Dec 9",
+          "url": "https://www.azuremagazine.com/article/city-rail-link-auckland-grimshaw-architects/",
+          "image": "https://www.azuremagazine.com/wp-content/uploads/2026/12/Azure-City-Rail-Link-Auckland-Grimshaw-Architects-Hero.jpg"
+        },
+        {
+          "headline": "How to Build a Float Frame for a Stretched Canvas From Molding and Craft Board",
+          "source": "Young House Love",
+          "byline": "John Petersik",
+          "date": "Dec 9",
+          "url": "https://www.younghouselove.com/easy-diy-canvas-frame/"
+        },
+        {
+          "headline": "Why So Many New Ceiling Fans Are Turning Into Chandeliers",
+          "source": "McMansion Hell",
+          "date": "Sep 29, 2026",
+          "evergreen": true,
+          "url": "https://mcmansionhell.com/post/829127919552151552/what-is-going-on-with-ceiling-fans"
+        },
+        {
+          "headline": "The Landmark Trust Remakes a Lost Wentworth Woodhouse Ceiling From a Single 1924 Photograph",
+          "source": "The Landmark Trust",
+          "evergreen": true,
+          "url": "https://www.landmarktrust.org.uk/explore-landmark/craft-restoration/reinstating-the-ceiling-of-lady-rockinghams-parlour/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Michael Northrup on Photographing His Wife Pam for Twelve Years",
+          "source": "About Photography",
+          "byline": "Martin Kaninsky",
+          "date": "Dec 9",
+          "url": "https://aboutphotography.blog/blog/dream-away-by-michael-northrup"
+        },
+        {
+          "headline": "At Rice's Moody Center, Indigenous Geometry Moves From Textiles Into Walls and Buildings",
+          "source": "Glasstire",
+          "byline": "Philip Kelleher-Rios",
+          "date": "Dec 6",
+          "url": "https://glasstire.com/2026/12/06/review-radiant-geometries-vectors-of-knowledge-from-the-indigenous-americas-at-the-moody-center-for-the-arts-houston/",
+          "image": "https://glasstire.com/wp-content/uploads/2026/12/FEATURE_radiant-geo.jpg"
+        },
+        {
+          "headline": "An Essay Argues Art Made From Displacement Should Be Judged as Art",
+          "source": "AFRICANAH.ORG",
+          "byline": "Douglas Vandergraph",
+          "date": "Nov 22",
+          "url": "https://africanah.org/the-art-object-that-carries-a-displaced-home/"
+        },
+        {
+          "headline": "Reading Staged Its History in the Abbey Ruins in 1920, With a Cast of 750",
+          "source": "Royal Berkshire Archives",
+          "date": "Dec 1",
+          "url": "https://www.royalberkshirearchives.org.uk/blog/reading-historical-pageant-when-history-and-theatre-merged-part-1"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Reissue Gathers TELLUS, the 1980s Downtown New York Cassette Magazine",
+          "source": "The Quietus",
+          "byline": "Robert Barry",
+          "date": "Dec 8",
+          "url": "https://thequietus.com/quietus-reviews/various-artists-tellus-the-audio-cassette-magazine-vol-1-review/"
+        },
+        {
+          "headline": "Chanticleer Sings From Chant to Irving Berlin at St Ignatius Loyola",
+          "source": "Sequenza21",
+          "byline": "Christian Carey",
+          "date": "Dec 7",
+          "url": "https://www.sequenza21.com/2026/12/a-chanticleer-christmas-concert-review/"
+        },
+        {
+          "headline": "Salem's All-Ages Venue Moon Base One Closes After Noise Complaints Cut Its Capacity to 40",
+          "source": "WBUR",
+          "byline": "Lukas Harnisch",
+          "date": "Dec 7",
+          "url": "https://wbur.org/news/2026/12/07/moon-base-one-music-venue-salem-closed",
+          "image": "https://media.wbur.org/wp/2026/12/Courtesy-of-Brittany-Rose-Queen-2048x1365.jpg"
+        },
+        {
+          "headline": "A Luthier Argues the Worm-Drive Tuner Was Invented in Dublin, Not Vienna",
+          "source": "Paul Fremantle",
+          "byline": "Paul Fremantle",
+          "date": "Nov 10, 2024",
+          "evergreen": true,
+          "url": "https://paulfremantleluthier.substack.com/p/machine-heads-and-the-case-of-the"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Collector Traces the Buffalo Nickel to a Treasury Official's 1911 Correspondence",
+          "source": "The E-Sylum",
+          "byline": "Doug Ward",
+          "date": "Nov 29",
+          "url": "https://www.coinbooks.org/v29/esylum_v29n48.html"
+        },
+        {
+          "headline": "A Vintage Watch Collector Makes the Case for Honest Restoration",
+          "source": "GOLDAMMER",
+          "byline": "Marcus Siems",
+          "date": "Jul 1, 2025",
+          "evergreen": true,
+          "url": "https://goldammer.me/blogs/articles/the-good-the-bad-and-the-ugly-watch-restoration-today",
+          "image": "https://goldammer.me/cdn/shop/articles/05_Patek530_97baf409-27f5-424b-a3db-c49cda29280f.jpg"
+        },
+        {
+          "headline": "A Pseudonymous Crypto Art Collector on Buying Ideas and Giving a CryptoPunk to MoMA",
+          "source": "Right Click Save",
+          "byline": "Fanny Lakoubay",
+          "date": "Dec 8",
+          "url": "https://www.rightclicksave.com/article/on-collecting-judithesss-on-being-an-art-enjoyer-interview"
+        },
+        {
+          "headline": "How The Henry Ford Acquired Thousands of Hallmark Ornaments From an Indiana Gift Shop",
+          "source": "The Henry Ford",
+          "byline": "Donna R. Braden",
+          "date": "Nov 11, 2019",
+          "evergreen": true,
+          "url": "https://www.thehenryford.org/collections/explore/articles/through-the-years-with-hallmark-ornaments"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Gold Tooling in Islamic and European Manuscripts, From Princeton Qur'ans to Huntington Initials",
+          "source": "Digital Scriptorium",
+          "byline": "Kelly Tuttle",
+          "date": "Nov 27",
+          "url": "https://digital-scriptorium.org/20261127-gold-tooling/",
+          "image": "https://digital-scriptorium.org/wp-content/uploads/2026/11/image4-princeton_1794Y-1024x636.jpg"
+        },
+        {
+          "headline": "Southampton's Jewish Chronicle Archive Shows Which Holocaust Memoirs Vallentine Mitchell Chose to Publish",
+          "source": "University of Southampton Special Collections",
+          "byline": "Joanna Rzepa",
+          "date": "Nov 25",
+          "url": "https://specialcollectionsuniversityofsouthampton.wordpress.com/2026/11/25/user-perspectives-joanna-rzepa-researching-the-records-of-vallentine-mitchell-and-co-ltd/"
+        },
+        {
+          "headline": "Magdalen College Catalogues the Rebound Books a Fussy Donor Gave in 1989",
+          "source": "Magdalen College, Oxford",
+          "byline": "Jessica Woodward",
+          "date": "May 20, 2026",
+          "evergreen": true,
+          "url": "https://www.magd.ox.ac.uk/blog/marvellous-magical-magdalen-and-the-books-of-francis-edward-lascelles-hadwen/"
+        },
+        {
+          "headline": "A Later Owner Filled Exeter's 1636 Gerard Herball With Linnaean Names and Pressed Plants",
+          "source": "University of Exeter Special Collections",
+          "byline": "Anna Goebel",
+          "date": "Jul 1, 2026",
+          "evergreen": true,
+          "url": "https://specialcollections.exeter.ac.uk/2026/07/01/john-gerards-the-herball-or-generall-historie-of-plantes-1597/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Jennifer Peedom on Filming Tenzing Norgay's Everest Between Nepal and New Zealand",
+          "source": "Film and Digital Times",
+          "byline": "Jon Fauer",
+          "date": "Nov 24",
+          "url": "https://www.fdtimes.com/2026/11/24/jennifer-peedom/"
+        },
+        {
+          "headline": "Mark Yoshikawa Walks Through His Cutting Room on The Hunger Games: Sunrise on the Reaping",
+          "source": "Art of the Cut",
+          "byline": "Steve Hullfish",
+          "date": "Nov 26",
+          "url": "https://borisfx.com/blog/aotc/hunger-games-sunrise-on-the-reaping/"
+        },
+        {
+          "headline": "A Lost 1926 Dolores Costello Silent Turns Up in a Sydney Helicopter Hangar",
+          "source": "National Film and Sound Archive of Australia",
+          "byline": "Jeff Wray",
+          "evergreen": true,
+          "url": "https://www.nfsa.gov.au/stories/articles/the-little-irish-girl-discovered"
+        },
+        {
+          "headline": "Louis Clichy's Iron Boy Sets a Farm Boy in a Spinal Brace to Fauré's Requiem",
+          "source": "In Review Online",
+          "byline": "Padaí Ó Maolchalann",
+          "date": "Dec 7",
+          "url": "https://inreviewonline.com/2026/12/07/iron-boy-review/",
+          "image": "https://inreviewonline.com/wp-content/uploads/2026/12/ironboy-spc-review.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 9, 2026",
     "hero": {
       "headline": "A Paris Show of Eleven Modern Japanese Ceramicists Questions the Living National Treasure Canon",
