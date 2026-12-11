@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 11, 2026",
+    "hero": {
+      "headline": "Kadodi, the Drumming of Uganda's Imbalu Circumcision Rite, Finds Its Way Into the Club",
+      "dek": "Christian Askin travelled with the drum troupe Masaba Nation and went to Mbale to trace kadodi, the music that drives the Bamasaba's Imbalu circumcision ritual in eastern Uganda. He follows the rhythm from the ceremony into nightclubs through DJ Jeff the Last Born, with interviews with Masaba Nation, DJ Jeff, a local music teacher and a cultural aficionado. PAM notes the piece was made in partnership with Nyege Nyege.",
+      "byline": "By Christian Askin · PAM",
+      "category": "sound-vinyl",
+      "image": "https://pam-magazine.com/api/media/file/Kadodi-Boy-Pose-Wide-scaled.jpeg",
+      "url": "https://pam-magazine.com/kadodi-madness"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Cincinnati Conservators Find Egg Yolk Binding the Paint in the Museum's Damascus Room",
+          "source": "Cincinnati Art Museum",
+          "byline": "Caroline Shaver Hernandez",
+          "date": "Dec 3",
+          "url": "https://www.cincinnatiartmuseum.org/about/blog/damascus-room-update/",
+          "image": "https://www.cincinnatiartmuseum.org/media/hrib22t3/damascus-room_before-and-after.jpg"
+        },
+        {
+          "headline": "Atelier Carle Lines a Clinic Outside Toronto in Black Walnut and Gives It a Piazza",
+          "source": "RIBA Journal",
+          "byline": "Jan-Carlos Kucharek",
+          "date": "Dec 4",
+          "url": "https://www.ribaj.com/intelligence/atelier-carle-oakv-toronto-clinic/"
+        },
+        {
+          "headline": "How Sheila Haywood Drew the Landscape Plan for Churchill College in 1959",
+          "source": "Churchill Archives Centre",
+          "byline": "Paula Laycock",
+          "date": "Dec 10",
+          "url": "https://archives.chu.cam.ac.uk/news/sheila-haywood-the-pioneering-landscape-architect-who-drew-up-the-landscape-master-plan-for-churchill-college/"
+        },
+        {
+          "headline": "Maximage and Eurostandard Rebuilt OCR-A From Its Skeleton to Make OCR-X",
+          "source": "TYPE01",
+          "byline": "Poppy Thaxter",
+          "date": "Oct 16, 2023",
+          "evergreen": true,
+          "url": "https://type-01.com/honouring-ocr-a-how-maximage-and-eurostandard-built-upon-the-iconic-1966-typeface-in-their-design-of-ocr-x/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Alexis Pye Stretches Time in Paintings Shaped by Houston's Slowed-Down Sound",
+          "source": "Burnaway",
+          "byline": "Zahrah Butler",
+          "date": "Dec 9",
+          "url": "https://burnaway.org/magazine/play-dream-rememory-the-artistry-of-alexis-pye/"
+        },
+        {
+          "headline": "Mario Wezel Photographs Five Nights of His Family Asleep With a Thermal Camera",
+          "source": "Collector Daily",
+          "byline": "Olga Yatskevich",
+          "date": "Dec 10",
+          "url": "https://collectordaily.com/mario-wezel-interstellar-nights/",
+          "image": "https://collectordaily.com/wp-content/uploads/2026/11/IMG_9630.jpeg"
+        },
+        {
+          "headline": "Sam McKinniss on Going Back to Life Drawing on Thursday Mornings",
+          "source": "The Paris Review",
+          "byline": "Sam McKinniss",
+          "date": "Dec 9",
+          "url": "https://www.theparisreview.org/blog/2026/12/09/unromantic-nudity-sam-mckinniss/"
+        },
+        {
+          "headline": "Eileen Cowin Talks Through Nearly Sixty Years of Work",
+          "source": "Unframed",
+          "byline": "Katie Booth",
+          "date": "Dec 9",
+          "url": "https://unframed.lacma.org/2026/12/09/im-under-your-skin-artist-eileen-cowin-between-panic-and-paradise"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Jill Sobule's MCA Debut Sold 25,000 Copies and the Label Called It a Flop",
+          "source": "No Depression",
+          "byline": "David Hajdu",
+          "date": "Dec 10",
+          "url": "https://nodepression.org/rainy-day-parade-the-kissed-a-girl-girl-part-2/"
+        },
+        {
+          "headline": "Larry Vuckovich Plays His Own 90th Birthday at Piedmont Piano",
+          "source": "San Francisco Classical Voice",
+          "byline": "Andrew Gilbert",
+          "date": "Dec 8",
+          "url": "https://www.sfcv.org/articles/review/larry-vuckovich-celebrates-90th-birthday-piedmont-piano"
+        },
+        {
+          "headline": "A Writer and a Former Student Remember La Monte Young",
+          "source": "CDM Create Digital Music",
+          "byline": "David Abravanel",
+          "date": "Dec 10",
+          "url": "https://cdm.link/remembering-la-monte-young/",
+          "image": "https://cdm.link/app/uploads/2026/12/La-Monte-Young-feature.jpg"
+        },
+        {
+          "headline": "John Scofield's First Studio Session Turns Up on a 1974 Folk Record",
+          "source": "Jazz Journal",
+          "byline": "Mark Gilbert",
+          "date": "Dec 8",
+          "url": "https://jazzjournal.co.uk/2026/12/08/scofields-first-studio-appearance-surfaces"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "How Andy Warhol's 175 Cookie Jars Put a Price on Fame in 1988",
+          "source": "Sotheby's",
+          "byline": "James Haldane",
+          "date": "Nov 30",
+          "url": "https://www.sothebys.com/en/articles/going-going-gone-how-andy-warhols-cookie-jar-collection-put-a-price-on-fame",
+          "image": "https://sothebys-com.brightspotcdn.com/91/7b/80e9aded4fd1996f5adeb1d4c336/comp-100.jpeg"
+        },
+        {
+          "headline": "The Edward VIII Gold Sovereign That Outlived Its King's Abdication",
+          "source": "CoinWeek",
+          "date": "Dec 11",
+          "url": "https://coinweek.com/90-years-ago-a-king-gave-up-his-throne-his-rare-gold-coin-later-sold-for-1-million/"
+        },
+        {
+          "headline": "The One-Off Lamborghini Heuliez Styled After a Fighter Jet",
+          "source": "Classic Driver",
+          "byline": "Elias Holdenried",
+          "date": "Dec 10",
+          "url": "https://www.classicdriver.com/en/article/cars/whos-really-behind-one-lamborghini-fighter-jet"
+        },
+        {
+          "headline": "A Collector's Guide to the Rolex Daytona That Ran on a Zenith Movement",
+          "source": "Wind Vintage",
+          "byline": "Hal Harris, Charlie Dunne and Eric Wind",
+          "date": "Nov 28",
+          "url": "https://www.windvintage.com/blog/collectors-guide-the-rolex-zenith-daytona"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "A Worcestershire Sketchbook Records Houses Maria Buckle Drew Before They Were Demolished",
+          "source": "Explore the Past",
+          "byline": "Anthony Roach",
+          "date": "Nov 26",
+          "url": "https://www.explorethepast.co.uk/2026/11/maria-buckle-nee-martin/"
+        },
+        {
+          "headline": "A Roofing Firm's Photo Albums Catch a Brewerytown Brewery Around 1900",
+          "source": "Hagley Museum and Library",
+          "date": "Dec 7",
+          "url": "https://www.hagley.org/research/news/hagley-vault/were-doing-some-ca-1900-bar-hopping-through-philadelphias-brewerytown"
+        },
+        {
+          "headline": "Mascagni's Life-Size Anatomical Atlas of 1823, Hand-Coloured and Now at Duke",
+          "source": "Rubenstein Library, Duke University",
+          "byline": "Kate Collins",
+          "date": "Dec 8",
+          "url": "https://blogs.library.duke.edu/rubenstein/2026/12/08/nineteenth-century-anatomy-color/",
+          "image": "https://blogs.library.duke.edu/rubenstein/files/2026/12/Cropped.jpg"
+        },
+        {
+          "headline": "The Records of Dublin's Charitable Infirmary, Founded by Six Surgeons in 1718",
+          "source": "RCSI Heritage Collections",
+          "byline": "Erin McRae",
+          "date": "Dec 2",
+          "url": "https://rcsiheritage.blogspot.com/2026/12/the-charitable-infirmary-1718-1986.html"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "David Greaves Finishes the Film His Father Shot at Duke Ellington's Home in 1972",
+          "source": "Loud And Clear Reviews",
+          "byline": "Omar Franini",
+          "date": "Dec 10",
+          "url": "https://loudandclearreviews.com/david-greaves-harlem/"
+        },
+        {
+          "headline": "Three Super 8 Films by Norm Bruns, Unseen for 30 Years, Are Going to 16mm",
+          "source": "Chicago Film Archives",
+          "date": "Dec 8",
+          "url": "https://www.chicagofilmarchives.org/news/2026/12/bruns-agm-announcement/"
+        },
+        {
+          "headline": "Steven Schloss Made a Hanukkah Horror Short Because He Couldn't Find One",
+          "source": "MovieMaker",
+          "byline": "Tim Molloy",
+          "date": "Dec 8",
+          "url": "https://www.moviemaker.com/steven-schloss-gimme-hannukah-horror/"
+        },
+        {
+          "headline": "How a Student Zine About Surfer Tom Blake Became the Animated Feature In Waves",
+          "source": "Cartoon Brew",
+          "byline": "Jamie Lang",
+          "date": "Dec 8",
+          "url": "https://www.cartoonbrew.com/feature-film/in-waves-phuong-mai-nguyen-aj-dungo-qa-270310.html",
+          "image": "https://www.cartoonbrew.com/wp-content/uploads/2026/05/In-Waves-1.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 10, 2026",
     "hero": {
       "headline": "Five Sunshades Salvaged From Orlando's Demolished Round Building Now Stand Downtown as Public Art",
