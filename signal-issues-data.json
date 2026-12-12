@@ -1,5 +1,206 @@
 [
   {
+    "dateLabel": "December 12, 2026",
+    "hero": {
+      "headline": "A Slovak Guitarist Builds a New-Music Festival in a Small Border Town, Single-Handed",
+      "dek": "Guitarist Ondrej Vesely started Concentrated Voices, a contemporary guitar music project, in Cadca in northern Slovakia, and its first two-day festival in October brought thirteen world premieres. Talking to Simon Cummings the day after it ended, he describes running the whole thing by himself, and sets it against what he sees as a decline in Slovak culture, criticising the culture minister.",
+      "byline": "By Simon Cummings · The Brooklyn Rail",
+      "category": "sound-vinyl",
+      "image": "https://studio.brooklynrail.org/assets/72651875-55b5-4821-8c47-45d3a554600e.jpg",
+      "url": "https://brooklynrail.org/2026/12/music/fighting-for-the-culture/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Eva Zeisel's 1933 Intourist Tea Service, Shaped for a Leningrad Porcelain Factory",
+          "source": "Cooper Hewitt Journal",
+          "byline": "Cynthia Trope",
+          "date": "Oct 5, 2020",
+          "evergreen": true,
+          "url": "https://www.cooperhewitt.org/2020/10/05/an-early-eva-zeisel-design-2/",
+          "image": "https://www.cooperhewitt.org/wp-content/uploads/2020/10/1989-41-88_92.jpg"
+        },
+        {
+          "headline": "Restoring a Portsmouth Family's Early 1900s Apartment Inside a 1750 House",
+          "source": "Historic New England",
+          "byline": "Alix Martin",
+          "date": "Dec 1",
+          "url": "https://www.historicnewengland.org/preserving-a-familys-story-the-restoration-of-the-penhallow-cousins-house/"
+        },
+        {
+          "headline": "A Curator Reads Five Latin American Protest Posters, From Mexico 68 to the Zapatistas",
+          "source": "Poster House",
+          "byline": "Alejandro Anreus",
+          "date": "Dec 3",
+          "url": "https://posterhouse.org/blog/protest/"
+        },
+        {
+          "headline": "Why Viral Grief for Demolished Victorian Houses May Signal a Turn Back to Ornament",
+          "source": "Design Observer",
+          "byline": "Matt Colangelo",
+          "date": "Dec 11",
+          "url": "https://designobserver.com/crimes-against-victorian/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Furniture Maker Reads the Craftsmanship of Providence's Little Free Library Cabinets",
+          "source": "Fine Woodworking",
+          "byline": "Yoav Liberman",
+          "date": "Dec 7",
+          "url": "https://www.finewoodworking.com/2026/12/07/little-cabinets-of-generosity-woodworking-on-the-sidewalk"
+        },
+        {
+          "headline": "Gerry Johansson's Småland Makes You Cut Its Pages Open, and That Is the Point",
+          "source": "Conscientious Photography Magazine",
+          "byline": "Jörg Colberg",
+          "date": "Dec 6",
+          "url": "https://cphmag.com/smaland/",
+          "image": "https://cphmag.com/-/2026/12/GJ00-800x533.jpg"
+        },
+        {
+          "headline": "Girls in Aida Refugee Camp Keep Playing Football on a Pitch Beside the West Bank Wall",
+          "source": "Huck",
+          "byline": "Tamara Davison",
+          "date": "Dec 11",
+          "url": "https://www.huckmag.com/article/palestine-womens-football-flourishing-through-occupation"
+        },
+        {
+          "headline": "Adam Tuck's Montages Set 1912 Spitalfields Photographs Into Today's Streets",
+          "source": "Spitalfields Life",
+          "byline": "The Gentle Author",
+          "date": "Dec 12",
+          "url": "https://spitalfieldslife.com/2026/12/12/a-walk-through-time-in-spitalfields-iii/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "The Met Revives McVicar's Maria Stuarda With Lisette Oropesa and Angela Meade as the Rival Queens",
+          "source": "Seen and Heard International",
+          "byline": "Edward Sava-Segal",
+          "date": "Dec 11",
+          "url": "https://seenandheard-international.com/2026/12/public-facades-and-private-passions-in-the-mets-maria-stuarda/"
+        },
+        {
+          "headline": "Why Balanced Phono Connections Cut Hum, Tried on an Affordable Pro-Ject System",
+          "source": "Stereophile",
+          "byline": "Michael Trei",
+          "date": "Dec 9",
+          "url": "https://www.stereophile.com/content/spin-doctor-43-balanced-connections-pro-jekt-debut-reference-10-turntable-tube-box-s3-b"
+        },
+        {
+          "headline": "How Chicago Band Ratboys Reached Their Best Year Yet, in Their Own Words",
+          "source": "Paste",
+          "byline": "Matt Mitchell",
+          "date": "Dec 9",
+          "url": "https://www.pastemagazine.com/music/ratboys/2026-artist-of-the-year-ratboys",
+          "image": "https://www.pastemagazine.com/wp-content/uploads/2026/12/08/Ratboyswebsiteheader-scaled-1.jpg"
+        },
+        {
+          "headline": "How Bembeya Jazz Turned Samory Touré's Resistance Into a 1969 Album, and How Guinea's Regime Used It",
+          "source": "PAM",
+          "byline": "Vladimir Cagnolari",
+          "date": "Oct 2, 2020",
+          "evergreen": true,
+          "url": "https://pam-magazine.com/regard-passe-bembeya-jazz-guinee"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Shooting a 1938 FED-C, the Soviet Rangefinder Made at a Kharkiv Labour Commune",
+          "source": "mike eckman dot com",
+          "byline": "Mike Eckman",
+          "date": "Dec 10",
+          "url": "https://mikeeckman.com/2026/12/fed-c-1938/",
+          "image": "https://mikeeckman.com/wp-content/uploads/2026/11/FED-C-1-1024x687.jpg"
+        },
+        {
+          "headline": "A Shoebox of 'Worthless' Chinese Coins Held a 1914 Yuan Shikai Dollar That Made £28,000",
+          "source": "Antique Collecting",
+          "byline": "Mark Littler",
+          "date": "Dec 12",
+          "url": "https://antique-collecting.co.uk/2026/12/12/yuan-shikais-1914-plumed-hat-dollar-lifts-a-shoebox-of-chinese-coins-from-100-200-to-28000/"
+        },
+        {
+          "headline": "How to Date, Value and Care for the Light-Up Ceramic Christmas Trees of the Hobby Ceramics Boom",
+          "source": "Antique Trader",
+          "byline": "Kele Johnson",
+          "date": "Dec 10",
+          "url": "https://www.antiquetrader.com/collecting-vintage-ceramic-christmas-trees"
+        },
+        {
+          "headline": "A Dish With a Fish on the Lid Turns Out to Be a Victorian Sardine Box",
+          "source": "The Magazine Antiques",
+          "byline": "Christine Hope Hildebrand",
+          "date": "Nov 24",
+          "url": "https://www.themagazineantiques.com/article/flea-bite-tinned-fish/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "After Seances at Duino Castle, Rilke Went to Toledo to Meet the Unknown Woman a Planchette Promised",
+          "source": "The Public Domain Review",
+          "byline": "Sandra Richter, translated by Alexander Wells",
+          "date": "Dec 9",
+          "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/"
+        },
+        {
+          "headline": "Bodega Bay Before The Birds: Its Russian Years and the Fight Over a Nuclear Plant",
+          "source": "JSTOR Daily",
+          "byline": "Ashley Gardini",
+          "date": "Dec 9",
+          "url": "https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/",
+          "image": "https://daily.jstor.org/wp-content/uploads/2026/12/the_real_history_of_hitchcocks_bodega_bay_1050x700.jpg"
+        },
+        {
+          "headline": "How an 1821 Indictment Led an Archivist to Manhattan's 'Lake Tour', a Coach Route on an Island With No Lakes",
+          "source": "NYC Municipal Archives",
+          "byline": "Robert Garber",
+          "date": "Dec 8",
+          "url": "https://www.archives.nyc/blog/2026/12/8/the-lake-tour-on-an-island-without-lakes"
+        },
+        {
+          "headline": "Rebuilding the Cipher Key From a Royalist Letter of 1645, Number by Number",
+          "source": "Folger Shakespeare Library",
+          "byline": "Lois Newby",
+          "date": "Dec 10",
+          "url": "https://www.folger.edu/blogs/collation/reconstructing-a-royalist-cipher-key/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Nick Paumgarten Rereads Werner Herzog's Grizzly Man",
+          "source": "Criterion",
+          "byline": "Nick Paumgarten",
+          "date": "Dec 8",
+          "url": "https://www.criterion.com/current/posts/9361-grizzly-man-reality-bites"
+        },
+        {
+          "headline": "Lav Diaz on Shooting Let Us Through, Dear Ancestors Without a Script",
+          "source": "MUBI Notebook",
+          "byline": "Leonardo Goi",
+          "date": "Dec 10",
+          "url": "https://mubi.com/en/notebook/posts/in-praise-of-imperfection-lav-diaz-on-let-us-through-dear-ancestors"
+        },
+        {
+          "headline": "Niki Lindroth von Bahr on the Four Years It Took to Make Her Animated Short The End",
+          "source": "Sloan Science & Film",
+          "byline": "Sonia Shechet Epstein",
+          "date": "Dec 3",
+          "url": "https://scienceandfilm.org/articles/director-interview-niki-lindroth-von-bahrs-the-end/"
+        },
+        {
+          "headline": "Comparing Two Surviving Versions of the 1929 Brigitte Helm Film Der Skandal in Baden-Baden",
+          "source": "The Realm of Silence",
+          "byline": "Paul Cuff",
+          "date": "Nov 27",
+          "url": "https://therealmofsilence.com/2026/11/27/rewatching-der-skandal-in-baden-baden/",
+          "image": "https://therealmofsilence.com/wp-content/uploads/2026/11/skandalfwms00002.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 11, 2026",
     "hero": {
       "headline": "Kadodi, the Drumming of Uganda's Imbalu Circumcision Rite, Finds Its Way Into the Club",
