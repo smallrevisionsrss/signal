@@ -1,5 +1,203 @@
 [
   {
+    "dateLabel": "December 13, 2026",
+    "hero": {
+      "headline": "An Inuk Filmmaker Turns the Camera on Her Daughter's Naming in Inuguiniq",
+      "dek": "Dina Lobo talks with Inuk filmmaker Olivia Ilkey about her first feature, Inuguiniq, a personal documentary following Ilkey and her young daughter Navarana, who carries the names of five people Ilkey loved under the Inuit practice of saunik. Ilkey describes filming traditions that residential schools and child welfare systems tried to erase, keeping the camera running through her grandmother's death, and the restrictions on Inuit midwifery that shaped the birth. She explains the roles of sauniq and sanajik, and what she hopes Inuit and non-Inuit audiences take from seeing Inuit child rearing on screen. The film premiered at RIDM in November.",
+      "byline": "By Dina Lobo · POV Magazine",
+      "category": "photo-film",
+      "image": "https://povmagazine.com/wp-content/uploads/2026/12/INUGUINIQ_88min_Cinema_Grade_260819_10-51-19-14.jpg",
+      "url": "https://povmagazine.com/how-inuguiniq-honours-inuit-namesakes-and-traditions/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Robert Adam's Ceiling and Gallery Designs, Read Through the Drawing Matter Collection",
+          "source": "Drawing Matter",
+          "byline": "Editors",
+          "date": "Dec 7",
+          "url": "https://drawingmatter.org/collection-guide-robert-adam/",
+          "image": "https://drawingmatter.org/wp-content/uploads/2026/12/adam-collection-guide-733x550.jpg"
+        },
+        {
+          "headline": "What 'Bioplastic' Actually Means, Read Through Five Objects in a Plastics Collection",
+          "source": "Museum of Design in Plastics",
+          "byline": "Joy Fountain",
+          "date": "Dec 2",
+          "url": "https://www.modip.ac.uk/blog/2026/12/what-bioplastic"
+        },
+        {
+          "headline": "Font Club Belgica on Bol, a Variable Typeface That Grew From a Birthday Card to 144 Masters",
+          "source": "type.today",
+          "byline": "Adelina Shaidullina",
+          "date": "Dec 9",
+          "url": "https://type.today/en/journal/font-club-belgica"
+        },
+        {
+          "headline": "Vancouver's Brutalist Aquatic Centre Hangs Its Pool From One Steel Truss",
+          "source": "The Twentieth Century Society",
+          "byline": "Mayeli Alvarez",
+          "evergreen": true,
+          "url": "https://c20society.org.uk/building-of-the-month/vancouver-aquatics-centre-canada"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Wout De Ridder Waves His Hands Under the Enlarger to Merge Old Negatives",
+          "source": "Analog.Cafe",
+          "byline": "Wout De Ridder",
+          "date": "Dec 10",
+          "url": "https://www.analog.cafe/r/waving-hands-in-a-dark-room-hmo8"
+        },
+        {
+          "headline": "Sasha Kurmaz Fills 800 Pages With a Diary of Wartime Kyiv",
+          "source": "British Journal of Photography",
+          "byline": "Diane Smyth",
+          "date": "Dec 9",
+          "url": "https://www.1854.photography/2026/12/sasha-kurmazs-red-horse-is-an-unrelenting-first-hand-reflection-on-the-war-in-ukraine/",
+          "image": "https://www.1854.photography/wp-content/uploads/2026/12/Red-Horse-1200x630.jpg"
+        },
+        {
+          "headline": "New York Skating's Year, From Bondo Repairs to a CitiBike Return",
+          "source": "Quartersnacks",
+          "byline": "Snack",
+          "date": "Dec 9",
+          "url": "https://quartersnacks.com/2026/12/the-2026-quartersnacks-year-in-review-15-6/"
+        },
+        {
+          "headline": "Conor Cunningham Photographs Willem Dafoe Boxing Bubbles",
+          "source": "It's Nice That",
+          "byline": "Olivia Hingley",
+          "date": "Dec 10",
+          "url": "https://www.itsnicethat.com/articles/conor-cunningham-outlander-willem-dafoe-photography-project-101226"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Tim Garland on Encounters, the Mini-Concerts He Films at His Own Studio for Each Guest's Charity",
+          "source": "UK Jazz News",
+          "byline": "Julian Maynard-Smith",
+          "date": "Dec 11",
+          "url": "https://ukjazznews.com/interview-with-tim-garland-the-encounters-mini-concert-video-series/"
+        },
+        {
+          "headline": "Three Musicians From Burkina Faso, Congo and France Explain How SOBA Writes Its Transcontinental Blues",
+          "source": "Afropop Worldwide",
+          "byline": "Banning Eyre",
+          "date": "Dec 3",
+          "url": "https://www.afropop.org/articles/sobas-transcontinental-blues"
+        },
+        {
+          "headline": "A Santa Rosa Punk Band's Demo Tape Finds Its Singer Again Through a Museum Show",
+          "source": "KQED",
+          "byline": "Gabe Meline",
+          "date": "Dec 10",
+          "url": "https://www.kqed.org/arts/13996506/sonoma-county-punk-insanity-puppets-santa-rosa",
+          "image": "https://cdn.kqed.org/wp-content/uploads/sites/2/2026/12/Adolfo.Gilman.InsanityPuppets-77ec3ccd-1536x1020.jpg"
+        },
+        {
+          "headline": "A Florida Sound Archive Returns to Lori Cahan-Simon's Yiddish Chanukah Songs",
+          "source": "FAU Recorded Sound Archives",
+          "byline": "Recorded Sound Archives",
+          "date": "Dec 10",
+          "url": "https://rsa.fau.edu/blog/collections/a-freylekh-chanukah-celebrating-lori-cahan-simon-and-her-ensemble/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Collector Teaches a Diskless 1980s Unisys ICON to Boot on Its Own",
+          "source": "VintageComputer.ca",
+          "date": "Dec 4",
+          "url": "https://vintagecomputer.ca/unisys-icon-converted-to-a-solo-workstation/",
+          "image": "https://vintagecomputer.ca/wp-content/uploads/2026/12/Off-Shore-Fishing-on-the-ICON-narrow-1024x819.jpg"
+        },
+        {
+          "headline": "Eighteen Months With a 2003 Acura RSX Type S",
+          "source": "Curbside Classic",
+          "byline": "Eric Trowbridge",
+          "date": "Dec 12",
+          "url": "https://www.curbsideclassic.com/cars-of-a-lifetime/my-2003-acura-rsx-type-s-just-call-it-an-integra-already/"
+        },
+        {
+          "headline": "A Museum Photographer Digitizes Nearly 300 Glass Plates One New England Family Kept From 1910 to 1913",
+          "source": "Historic New England",
+          "byline": "Leah Netsky",
+          "date": "Dec 3",
+          "url": "https://www.historicnewengland.org/digitizing-a-family-photograph-collection/"
+        },
+        {
+          "headline": "Why One Collector Bought an 1870 Herb Doctor Still in Its Paper Wrappers",
+          "source": "Rare Book Hub",
+          "byline": "Bruce E. McKinney",
+          "evergreen": true,
+          "url": "https://www.rarebookhub.com/articles/4189"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Grand Street's 1833 Church of St. Mary, From an Irish Congregation's Fire to Landmark Status",
+          "source": "Daytonian in Manhattan",
+          "byline": "Tom Miller",
+          "date": "Dec 12",
+          "url": "https://daytoninmanhattan.blogspot.com/2026/12/the-1833-church-of-st-mary-440-grand.html"
+        },
+        {
+          "headline": "Averroes Lost the Argument in Late Medieval Paintings of Thomas Aquinas Triumphant",
+          "source": "Linda Hall Library",
+          "byline": "William B. Ashworth, Jr.",
+          "date": "Dec 10",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/averroes-ibn-rushd"
+        },
+        {
+          "headline": "Conservators Rebuild the Failing Plinth Under the Royal College of Physicians' Bust of Alexander Fleming",
+          "source": "Royal College of Physicians",
+          "byline": "Shu-Yu Ho",
+          "date": "Dec 11",
+          "url": "https://history.rcp.ac.uk/blog/preserving-fleming-conserving-bust-man-behind-penicillin"
+        },
+        {
+          "headline": "The Polar Bear in Inuit Belief, Traced Through a Fold-Out Miniature Book and the Papers Behind Nanook of the North",
+          "source": "Lilly Library",
+          "byline": "Jacob Gentry",
+          "date": "Nov 30",
+          "url": "https://blogs.libraries.indiana.edu/lilly/2026/11/30/polar-folklore-the-polar-bear-in-inuit-mythology/",
+          "image": "https://blogs.libraries.indiana.edu/wp-content/uploads/2026/11/polar-bear-on-ice-1024x633.jpg"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Erik Messerschmidt Shot Cliff Booth on Digital, Then Printed It to Film",
+          "source": "Definition Magazine",
+          "byline": "Nicola Foley",
+          "date": "Dec 10",
+          "url": "https://definitionmagazine.com/features/dop-erik-messerschmidt-on-shooting-the-further-mis-adventures-of-cliff-booth/"
+        },
+        {
+          "headline": "Debra Solomon Recalls Drawing the Animated Lizzie McGuire",
+          "source": "Animation Scoop",
+          "byline": "Jackson Murphy",
+          "date": "Dec 11",
+          "url": "https://www.animationscoop.com/exclusive-interview-25-years-of-lizzie-mcguire-with-debra-solomon/",
+          "image": "https://www.animationscoop.com/wp-content/uploads/2026/12/LizzieMcGuire1-900.jpg"
+        },
+        {
+          "headline": "A Visitor's Diary From the Set of Peter Watkins's La Commune",
+          "source": "Sabzian",
+          "byline": "John Cook",
+          "date": "Dec 9",
+          "url": "https://www.sabzian.be/text/on-the-barricades"
+        },
+        {
+          "headline": "Dariush Mehrjui's The Cycle Follows a Son Into Tehran's Blood Trade",
+          "source": "Notes on Cinematograph",
+          "byline": "Ehsan Khoshbakht",
+          "date": "Dec 3",
+          "url": "https://notesoncinematograph.blogspot.com/2026/12/Cycle.html"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 12, 2026",
     "hero": {
       "headline": "A Slovak Guitarist Builds a New-Music Festival in a Small Border Town, Single-Handed",
