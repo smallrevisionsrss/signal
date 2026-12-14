@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 14, 2026",
+    "hero": {
+      "headline": "An 1855 Letter From Marseille Hid a Second Letter, From a Boy Who Died at Fourteen",
+      "dek": "Rob Faux opens a folded letter posted in Marseille on December 18, 1855, carried by rail to Paris and Calais and across the Atlantic on the Cunard steamer Canada, reaching Boston on January 11, 1856. The French stamps paid 130 centimes to the American port and the recipient owed five cents more. Folded inside was a second letter, from a thirteen-year-old boy called Gardy to his sisters, alongside a note from his guardian. Faux traces the addressee to the Boston merchant Gardner Brewer, ties the family's travels to the 1855 Paris exposition, and finds the boy's death at fourteen in a newspaper notice.",
+      "byline": "By Rob Faux · Postal History Sunday",
+      "category": "collecting",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/5e87f6b6-617c-4b3e-81c4-ed5523394b2a_1624x980.jpeg",
+      "url": "https://postalhistorysunday.substack.com/p/two-for-one"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Bob Wulff on Writing Software for GRiD's Portables and Leading the Team That Shipped Acrobat",
+          "source": "Computer History Museum",
+          "byline": "Wes Fenlon",
+          "date": "Dec 4",
+          "url": "https://computerhistory.org/blog/bob-wulff-acrobat-pdf-oral-history/",
+          "image": "https://computerhistory.org/wp-content/uploads/2026/11/Bob-Wulff-Oral-History.jpg"
+        },
+        {
+          "headline": "A Travelling Fellow Documents How Vernacular Buildings in Seven Countries Survive Earthquakes",
+          "source": "Society of Architectural Historians",
+          "byline": "Caroline Amstutz",
+          "date": "Dec 7",
+          "url": "https://sah.org/2026/12/07/lessons-in-longevity-from-seismic-vernaculars/"
+        },
+        {
+          "headline": "How Two House Industries Alumni Grew XYZ Type Into a Collaborative Foundry",
+          "source": "Fontstand",
+          "byline": "Robin Mientjes",
+          "date": "Dec 5",
+          "url": "https://fontstand.com/news/foundry-profiles/xyz-type"
+        },
+        {
+          "headline": "What Wartime Bomb Damage and a 1960s Rebuild Did to Soane's Dining Rooms at 10 and 11 Downing Street",
+          "source": "Sir John Soane's Museum",
+          "byline": "Simon Hurst",
+          "evergreen": true,
+          "url": "https://www.soane.org/impact-world-war-ii-soanes-interiors-10-11-downing-street"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Della Robbia Terracottas and Sienese Bronzes Undo the Myth of the Lone Marble Carver",
+          "source": "The Brooklyn Rail",
+          "byline": "Christian Kleinbub",
+          "date": "Dec 4",
+          "url": "https://brooklynrail.org/2026/12/artseen/rediscovering-della-robbia-and-siena/"
+        },
+        {
+          "headline": "Louise Giovanelli on False Suns, Curtains and Wigs in Her White Cube Paintings",
+          "source": "Artlyst",
+          "byline": "Paul Carey-Kent",
+          "date": "Dec 9",
+          "url": "https://artlyst.com/louise-giovanelli-interview-of-the-month-december-2026-paul-carey-kent/",
+          "image": "https://artlyst.com/wp-content/uploads/2026/12/Louise-Giovanelli-26-cc@timonbenson.jpeg"
+        },
+        {
+          "headline": "Peter Blake's Hammersmith Studio, Rebuilt Inside Pitzhanger Manor With Over 150 Works",
+          "source": "Wallpaper*",
+          "byline": "Hannah Silver",
+          "date": "Dec 12",
+          "url": "https://www.wallpaper.com/art/exhibitions-shows/peter-blake-pitzhanger-manor-and-gallery-london-review"
+        },
+        {
+          "headline": "An Oxy Arts Show Gathers Three Decades of Trans Mutual Aid, 1966 to 1996",
+          "source": "Art and Cake",
+          "byline": "Barbara Patterson",
+          "date": "Dec 2",
+          "url": "https://www.artandcakela.com/post/hold-each-other-s-hands-trans-mutual-aid-1966-1996"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Art Rosenbaum on Five Decades of Recording Folk Musicians, in His Own Words",
+          "source": "Dust-to-Digital",
+          "byline": "April Ledbetter",
+          "date": "Dec 6",
+          "url": "https://dusttodigital.substack.com/p/art-rosenbaum-in-his-own-words"
+        },
+        {
+          "headline": "A Nashville Open Mic Puts Songwriters in Front of a House Band They Have Never Rehearsed With",
+          "source": "Nashville Scene",
+          "byline": "Margaret Littman",
+          "date": "Dec 8",
+          "url": "https://www.nashvillescene.com/music/features/pitch-meeting-interview-eric-fortaleza-nashville/article_19062785-8e95-4c29-832a-23b778f3716e.html"
+        },
+        {
+          "headline": "Steven Schick Premieres Tyshawn Sorey's Eighty-Minute Percussion Solo at the Park Avenue Armory",
+          "source": "I CARE IF YOU LISTEN",
+          "byline": "Daniele Sahr",
+          "date": "Dec 11",
+          "url": "https://icareifyoulisten.com/2026/12/review-tyshawn-sorey-for-kresten-osgood-at-the-park-avenue-armory/",
+          "image": "https://icareifyoulisten.com/wp-content/uploads/sites/3/2026/12/steven-schick-photo-by-sargent-images-courtesy-of-park-avenue-armory-1440px.jpeg"
+        },
+        {
+          "headline": "An Organbuilder on the Care and Feeding of a Church Pipe Organ",
+          "source": "The Diapason",
+          "byline": "John Bishop",
+          "date": "Dec 12",
+          "url": "https://www.thediapason.com/content/wind-care-and-feeding-pipe-organ"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "H. F. du Pont's Christmases at Winterthur, Read From His Menus, Receipts and Guest Ledgers",
+          "source": "Winterthur",
+          "byline": "Allie Kochinsky",
+          "date": "Dec 7",
+          "url": "https://www.winterthur.org/how-h-f-du-pont-celebrated-the-holidays-at-winterthur/",
+          "image": "https://www.winterthur.org/wp-content/uploads/20261119-7903-scaled.jpg"
+        },
+        {
+          "headline": "A Research Fellow Reads The Strong's American Girl Archive Back to the 1986 Pleasant Company Dolls",
+          "source": "The Strong National Museum of Play",
+          "byline": "Skylar Holland",
+          "date": "Dec 14",
+          "url": "https://www.museumofplay.org/blog/exploring-the-american-girl-doll-collection-celebrating-yesterday-today-and-tomorrow/"
+        },
+        {
+          "headline": "Restoring Galaxy Game, the 1971 Stanford Coin-Op That Ran Spacewar! on a PDP-11",
+          "source": "Interim Computer Museum",
+          "date": "Sep 29, 2026",
+          "evergreen": true,
+          "url": "https://icm.museum/blog/?p=698"
+        },
+        {
+          "headline": "A 1958 Front Page Reports a Soviet Nuclear Bomber That Never Existed",
+          "source": "History's Newsstand",
+          "byline": "Guy Heilenman",
+          "date": "Dec 4",
+          "url": "https://blog.rarenewspapers.com/the-great-nuclear-hoax-of-1958-the-cold-war-heats-up/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "The Linnean Society Finds 116 Printed Vase Sheets Linnaeus Was Given for His Herbarium and Never Used",
+          "source": "Linnean Society",
+          "byline": "Isabelle Charmantier",
+          "date": "Dec 12",
+          "url": "https://www.linnean.org/news/2026/12/12/deck-the-herbarium-sheets"
+        },
+        {
+          "headline": "A Glasgow Merchant's Wife Records Portugal's Royal Flight to Brazil in Her 1807 Pocket Diary",
+          "source": "University of St Andrews",
+          "date": "Dec 14",
+          "url": "https://university-collections.wp.st-andrews.ac.uk/2026/12/14/14-december-a-womans-view-of-international-politics/"
+        },
+        {
+          "headline": "Joseph Sonnabend's Papers, From the First Safe Sex Manual to Notebook Watercolours",
+          "source": "LSHTM Library",
+          "byline": "Ella Tomlin",
+          "date": "Nov 30",
+          "url": "https://blogs.lshtm.ac.uk/library/2026/11/30/world-aids-day-2026-spotlighting-the-joseph-sonnabend-collection/",
+          "image": "https://blogs.lshtm.ac.uk/library/files/2026/11/IMG_5088-1024x768.jpeg"
+        },
+        {
+          "headline": "Conserving an 1826 Vinegar Patent, Its Tin Seal Case and a Box Lined With Cook's Voyage",
+          "source": "The Royal Society",
+          "byline": "Vida Milovanovic",
+          "date": "Dec 10",
+          "url": "https://royalsociety.org/blog/2026/12/patently-conserved/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "A Critic's IDFA Report on Ten Documentaries From Haiti, Ukraine, Myanmar and Georgia",
+          "source": "Documentary",
+          "byline": "Nicolas Rapold",
+          "date": "Dec 11",
+          "url": "https://documentary.org/online-feature/idfa-2026-here-there"
+        },
+        {
+          "headline": "Silent-Era Hand-Cranking Tied Film's Rhythm to the Operator's Body, and Fixed-Speed Restorations Lose It",
+          "source": "Bright Lights Film Journal",
+          "byline": "Westley Felton",
+          "date": "Dec 13",
+          "url": "https://brightlightsfilm.com/the-biological-shutter-hand-cranking-and-cinemas-lost-cadence/",
+          "image": "https://brightlightsfilm.com/wp-content/uploads/2026/10/Cinematographer_Battery-1.jpg"
+        },
+        {
+          "headline": "An Assistant Editor on Cutting Recaps Against Air Dates and Moving Up to Co-Editor",
+          "source": "CineMontage",
+          "date": "Dec 2",
+          "url": "https://cinemontage.org/what-our-members-do-aj-francois-assistant-editor/"
+        },
+        {
+          "headline": "Jonathan Rosenbaum Reads Makhmalbaf and Kiarostami as Iranian Cinema's Dostoevsky and Tolstoy",
+          "source": "Jonathan Rosenbaum",
+          "byline": "Jonathan Rosenbaum",
+          "date": "Dec 14",
+          "url": "https://jonathanrosenbaum.net/2026/12/the-tolstoy-and-dostoevsky-of-iranian-cinema/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 13, 2026",
     "hero": {
       "headline": "An Inuk Filmmaker Turns the Camera on Her Daughter's Naming in Inuguiniq",
