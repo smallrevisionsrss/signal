@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 15, 2026",
+    "hero": {
+      "headline": "Cage Called the Harpsichord a Sewing Machine, Then New Music Learned to Love Old Instruments",
+      "dek": "Benjamin Tassie, a composer who writes for early instruments, starts from John Cage, who said the harpsichord sounded to him like a sewing machine and in 1962 turned down the Swiss harpsichordist Antoinette Vischer's request for a new piece, offering an existing indeterminate work instead. Cage later wrote for seven of them. From there the essay follows how Ligeti, Berio and Xenakis took up early instruments as modern tools.",
+      "byline": "By Benjamin Tassie · VAN Magazine",
+      "category": "sound-vinyl",
+      "image": "https://van-magazine.com/wp-content/uploads/2026/12/harpsichord-avant-garde.jpg",
+      "url": "https://van-magazine.com/mag/harpsichord-avant-garde/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Studio Œ Cut the Cover of Its Bascule Lounge Chair for Vitra Like a Tailored Garment",
+          "source": "smow Journal",
+          "date": "Dec 4",
+          "url": "https://www.smow.com/blog/2026/12/an-armchair-to-slip-into-between-fashion-and-furniture-design-an-interview-with-studio-oe/",
+          "image": "https://www.smow.com/blog/wp-content/uploads/2026/12/1-smow-studio-oe-journal-1.jpg"
+        },
+        {
+          "headline": "An Inherited Sixteenth-Century Sussex Cottage Drops a Neutral Plan for Five Recurring Paint Colours",
+          "source": "Homes & Gardens",
+          "byline": "Charlotte Olby",
+          "date": "Dec 12",
+          "url": "https://www.homesandgardens.com/houses/tour-a-colorful-cottage-at-christmas"
+        },
+        {
+          "headline": "RIBA Digitises Sam Webb's 1988 Lecture on the Ronan Point Collapse, Alongside His Model and the Tower's Bent Bolts",
+          "source": "RIBA",
+          "evergreen": true,
+          "url": "https://www.riba.org/explore/riba-collections/inside-our-collections/ronan-point/"
+        },
+        {
+          "headline": "A Review of Mapping Britain's Railways, Two Centuries of Train Maps, Timetables and Posters",
+          "source": "Eye Magazine",
+          "byline": "Emma Charleston",
+          "evergreen": true,
+          "url": "https://www.eyemagazine.com/blog/post/a-colourful-romp-through-the-uks-train-maps"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "David Salle on How Krasner and Pollock Shaped Each Other's Abstraction",
+          "source": "The Metropolitan Museum of Art",
+          "byline": "David Salle",
+          "date": "Dec 14",
+          "url": "https://www.metmuseum.org/en/perspectives/david-salle-pollock-and-krasner"
+        },
+        {
+          "headline": "Christie Brown's Retrospective at Messums West Marks Forty Years of Clay Figures",
+          "source": "Ceramics Now",
+          "byline": "Victoria Jardine",
+          "date": "Dec 2",
+          "url": "https://www.ceramicsnow.org/articles/christie-brown-significant-beings/",
+          "image": "https://www.ceramicsnow.org/wp-content/uploads/2026/12/0-Christie-Brown.jpg"
+        },
+        {
+          "headline": "Street Artist Matthew McCarthy Picks a Pye Radio and 1930s Fabrics From the V&A East Storehouse",
+          "source": "V&A Blog",
+          "byline": "Ben Selig",
+          "date": "Dec 8",
+          "url": "https://www.vam.ac.uk/blog/east/look-what-matthew-mccarthy-found-at-va-east-storehouse"
+        },
+        {
+          "headline": "Two Vienna Exhibitions on Art and War, From New Objectivity Photographs to Beckmann",
+          "source": "Perlentaucher",
+          "byline": "Peter Truschner",
+          "date": "Dec 11",
+          "url": "https://www.perlentaucher.de/fotolot/zwei-ausstellungen-ueber-kunst-und-krieg-in-wien.html"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Myra Flynn Puts Her New EP Out on CD and Vinyl Only, With No Streaming",
+          "source": "Seven Days",
+          "byline": "Chris Farnsworth",
+          "date": "Dec 9",
+          "url": "https://www.sevendaysvt.com/music/musicfeature/lets-get-physical-myra-flynns-unstreamable-new-ep/"
+        },
+        {
+          "headline": "The 1972 Marshall Narb Tremolo 100, Serial 14 of 14, Named for Ken Bran Spelled Backwards",
+          "source": "Vintage Guitar",
+          "evergreen": true,
+          "url": "https://vintageguitar.com/67829/72-marshall-narb-tremolo-100"
+        },
+        {
+          "headline": "Composer Joseph Bertolozzi on Playing Bridges and the Eiffel Tower as Instruments, Part Two",
+          "source": "Copper",
+          "byline": "Joe Caplan",
+          "date": "Dec 7",
+          "url": "https://www.psaudio.com/blogs/copper/composer-joseph-bertolozzi-uses-bridges-structures-and-the-world-as-musical-instruments-part-two",
+          "image": "https://www.psaudio.com/cdn/shop/articles/joe_bertolozzi_header_237.jpg"
+        },
+        {
+          "headline": "Tom Breihan Revisits the Goo Goo Dolls' Iris, Five Weeks at Number One on the 1998 Alternative Chart",
+          "source": "Stereogum",
+          "byline": "Tom Breihan",
+          "date": "Dec 14",
+          "url": "https://stereogum.com/2526242/the-alternative-number-ones-goo-goo-dolls-iris/columns/the-alternative-number-ones"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Clock Collector Buys an Eight-Day Anton Schneider Cuckoo Clock in Heidelberg",
+          "source": "Antique and Vintage Clock",
+          "date": "Dec 7",
+          "url": "https://antiquevintageclock.com/2026/12/07/buying-an-anton-schneider-cuckoo-clock-in-heidelberg-germany/",
+          "image": "https://antiquevintageclock.com/wp-content/uploads/2026/11/RS-Europe-cruise-26-278.jpg"
+        },
+        {
+          "headline": "A Collector Services a 1953 Hamilton Robert and Its 19-Jewel 754 Movement",
+          "source": "Hamilton Chronicles",
+          "byline": "HandyDan",
+          "date": "Dec 4",
+          "url": "https://www.hamiltonchronicles.com/2026/12/1953-robert.html"
+        },
+        {
+          "headline": "Two Discounted Pineider Fountain Pens, and Adjusting Their Dry Nibs at Home",
+          "source": "Rupert Arzeian",
+          "byline": "Rupert Arzeian",
+          "date": "Nov 28",
+          "url": "https://rupertarzeian.com/2026/11/28/a-tale-of-two-pineiders/"
+        },
+        {
+          "headline": "A Typewriter Collector Makes the Case for Typewriters in the Classroom",
+          "source": "Writing Ball",
+          "byline": "Richard Polt",
+          "date": "Dec 10",
+          "url": "https://writingball.blogspot.com/2026/12/typewriters-in-classroom-healthy-trend.html"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "A Mesopotamian Clay Tablet Tabulates Numbers With Whole Square Roots, in Base Sixty",
+          "source": "Unique at Penn",
+          "byline": "Dot Porter",
+          "date": "Dec 14",
+          "url": "https://uniqueatpenn.wordpress.com/2026/12/14/manuscript-monday-penn-librarys-ljs-99-table-of-integer-square-roots-video-orientation/"
+        },
+        {
+          "headline": "Wake Forest's Holocaust Collection Lends Ghetto Songs and Kovno Ghetto Drawings to a Piedmont Opera Run",
+          "source": "Wake Forest Special Collections",
+          "byline": "Tanya Zanish-Belcher",
+          "date": "Dec 1",
+          "url": "https://zsr.wfu.edu/2026/sca-collaboration-with-piedmont-opera-november-2026/"
+        },
+        {
+          "headline": "Mary Armistead, First Librarian of the Leeds Anti-Slavery Association, Whose House Held William and Ellen Craft in 1851",
+          "source": "Leeds Libraries",
+          "byline": "Rosaleen Williams",
+          "date": "Dec 10",
+          "url": "https://secretlibraryleeds.net/2026/12/10/mary-armistead-a-librarian-of-the-leeds-anti-slavery-association/",
+          "image": "https://secretlibraryleeds.net/wp-content/uploads/2026/12/2020108_177779-hi-res.jpg"
+        },
+        {
+          "headline": "Several Hundred Letters From a Long-Distance Marriage, 1715 to 1722, at Lambeth Palace Library",
+          "source": "Lambeth Palace Library",
+          "byline": "Philippa Tudor",
+          "date": "Mar 30, 2026",
+          "evergreen": true,
+          "url": "https://monumentoffame.org/2026/03/30/letters-from-a-long-distance-marriage/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Los Javis on Building La bola negra Partly From Lorca's Unfinished Play",
+          "source": "Sight and Sound",
+          "byline": "Maria Delgado",
+          "date": "Dec 14",
+          "url": "https://www.bfi.org.uk/sight-and-sound/interviews/poetry-opposite-fascism-los-javis-la-bola-negra"
+        },
+        {
+          "headline": "João Nuno Pinto on 18 Holes to Paradise, an Alentejo Wildfire Drama About Water and Golf Courses",
+          "source": "Cineuropa",
+          "byline": "Leandro Caruso",
+          "date": "Dec 14",
+          "url": "https://cineuropa.org/en/interview/498391/"
+        },
+        {
+          "headline": "Stacy Keach on Working With John Huston and Getting Knocked Out Making Fat City",
+          "source": "The Film Stage",
+          "byline": "James Knight",
+          "date": "Nov 20, 2015",
+          "evergreen": true,
+          "url": "https://thefilmstage.com/stacy-keach-reflects-on-working-with-john-huston-and-getting-knocked-out-in-fat-city/"
+        },
+        {
+          "headline": "Alberto Cavalcanti's Unfinished Memoir, One Man and the Cinema, Waits in the BFI National Archive",
+          "source": "BFI",
+          "byline": "Josephine Botting",
+          "date": "Dec 8",
+          "url": "https://www.bfi.org.uk/features/object-week-alberto-cavalcanti-unpublished-memoirs",
+          "image": "https://core-cms.bfi.org.uk/sites/default/files/styles/responsive/public/2025-09/dead-of-night-1945-michael-redgrave-covering-a-ventriloquist-dummy-mouth.jpg/1200x630-cropped/dead-of-night-1945-michael-redgrave-covering-a-ventriloquist-dummy-mouth.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 14, 2026",
     "hero": {
       "headline": "An 1855 Letter From Marseille Hid a Second Letter, From a Boy Who Died at Fourteen",
