@@ -1,5 +1,206 @@
 [
   {
+    "dateLabel": "December 16, 2026",
+    "hero": {
+      "headline": "Tony Gilroy's Behemoth! Moves Through Time the Way a Recording Session Does",
+      "dek": "Justin Hairston reads Behemoth! as a film built like a live performance. Pedro Pascal's Alex is a Hollywood session cellist, and the cues he records send him back through old romances, family losses and the car crash that destroyed his cello, until grief pushes a detached man toward a choice about Viviana, the young woman a DNA test suggests is his daughter.",
+      "byline": "By Justin Hairston · Bright Wall/Dark Room",
+      "category": "photo-film",
+      "image": "https://www.brightwalldarkroom.com/wp-content/uploads/2026/12/BHMTH_13058_v1-scaled.jpg",
+      "url": "https://www.brightwalldarkroom.com/2026/12/08/a-river-flows-in-you/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Faye Toogood Names Kim Mupangilaï a Designer to Watch, and Mupangilaï Talks Through Her Chairs and DJ Booth",
+          "source": "Dezeen",
+          "byline": "Rima Sabina Aouf",
+          "date": "Dec 14",
+          "url": "https://www.dezeen.com/2026/12/14/kim-mupangilai-faye-toogood-20x20-interview-series/",
+          "image": "https://static-2026.dezeen.com/uploads/2026/12/kim-mupangilai-20x20-series-profile-design_dezeen_2364_hero-1536x864.jpg"
+        },
+        {
+          "headline": "Why Landscape Architects Stepped Back From Affordable Housing, Seen Through a 320-Unit Rebuild in Ventura",
+          "source": "Landscape Architecture Magazine",
+          "byline": "Brentin Mock",
+          "date": "Dec 9",
+          "url": "https://landscapearchitecturemagazine.org/housing-las"
+        },
+        {
+          "headline": "Two Santiago Architects Revive Emilio Duhart's 1960s Casa Herman, a House by a Le Corbusier Disciple",
+          "source": "Architectural Record",
+          "byline": "Leopoldo Villardi",
+          "date": "Jul 21, 2026",
+          "evergreen": true,
+          "url": "https://www.architecturalrecord.com/articles/18310-in-chile-alejandro-beals-and-loreto-lyon-revive-a-1960s-house-designed-by-a-le-corbusier-disciple"
+        },
+        {
+          "headline": "Hugo Toro's 19-Square-Metre Paris Pied-a-Terre, Designed Like a Train Compartment",
+          "source": "Openhouse Magazine",
+          "byline": "Rebeca Vaisman",
+          "evergreen": true,
+          "url": "https://openhouse-magazine.com/people-hugo-toro/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "British Art Schools Are Cutting Textiles, Jewellery and Silversmithing Degrees as Demand for Craft Grows",
+          "source": "Apollo",
+          "byline": "Conrad Landin",
+          "date": "Dec 10",
+          "url": "https://apollo-magazine.com/craft-degrees-cuts-universities-art-schools/"
+        },
+        {
+          "headline": "An Archaeologist's Film Photographs From a Field Season in Highland Bolivia, Shot on a 1969 Leica M2",
+          "source": "35mmc",
+          "byline": "Andrew Roddick",
+          "date": "Dec 16",
+          "url": "https://www.35mmc.com/16/12/2026/5-frames-with-the-leica-m2-in-highland-bolivia/",
+          "image": "https://www.35mmc.com/wp-content/uploads/2026/11/IMG_2514-scaled.jpeg"
+        },
+        {
+          "headline": "Former Skate Prodigy CJ Collins, Now 23, on Five Years of Injuries, Drawing and Coming Back",
+          "source": "Jenkem Magazine",
+          "byline": "Ben Komins",
+          "date": "Dec 14",
+          "url": "https://www.jenkemmag.com/home/2026/12/14/cj-collins-is-sparking-a-cigarette-and-accepting-it-all/"
+        },
+        {
+          "headline": "Three Winter Photographs in the Science and Media Museum Collection, From Wimbledon Skaters to St Moritz",
+          "source": "National Science and Media Museum",
+          "byline": "Elena Verigo",
+          "date": "Dec 17, 2025",
+          "evergreen": true,
+          "url": "https://blog.scienceandmediamuseum.org.uk/festive-photos-in-our-collection/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Producer James Ellis Ford on Making His Solo Album on a Laptop During Leukemia Treatment",
+          "source": "Tape Op",
+          "byline": "Larry Crane",
+          "evergreen": true,
+          "url": "https://tapeop.com/interviews/176/james-ellis-ford"
+        },
+        {
+          "headline": "Mark Berry Hears Kavakos Play Prokofiev With the LSO Under Noseda",
+          "source": "Boulezian",
+          "byline": "Mark Berry",
+          "date": "Dec 15",
+          "url": "https://boulezian.blogspot.com/2026/12/kavakoslsonoseda-prokofiev-and.html"
+        },
+        {
+          "headline": "The Westerlies and Vuyo Sotashe Arrange Maria Schneider's Song Cycle Winter Morning Walks for Brass Quartet",
+          "source": "JazzTimes",
+          "byline": "A.D. Amorosi",
+          "date": "Dec 13",
+          "url": "https://jazztimes.com/features/profiles/the-westerlies-vuyo-sotashe-take-maria-schneiders-winter-morning-walks-to-new-york",
+          "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/The-Westerlies-Vuyo-Sotashe-6-by-Kevin-Condon-sm.jpg"
+        },
+        {
+          "headline": "Chumbawamba's Dunstan Bruce and Seth Wheeler on Building an Anarcho-Punk Archive at MayDay Rooms",
+          "source": "Maximum Rocknroll",
+          "byline": "Zanne Andrea",
+          "evergreen": true,
+          "url": "https://www.maximumrocknroll.com/article/creating-an-anarcho-punk-archive/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Collector Fits a New Flyback Transformer to His DEC VT100 Terminal",
+          "source": "Rob's Old Computers",
+          "byline": "Rob Jarratt",
+          "date": "Nov 29",
+          "url": "https://robs-old-computers.com/2026/11/29/new-vt100-flyback/",
+          "image": "https://robs-old-computers.com/wp-content/uploads/2026/11/img_20261128_143706473-centred.jpg"
+        },
+        {
+          "headline": "A Hand-Coloured Florentine Minchiate Deck on Yellow Silk, Made Between 1712 and 1716",
+          "source": "The World of Playing Cards",
+          "byline": "Simon Wintle",
+          "date": "Dec 12",
+          "url": "https://www.wopc.co.uk/italy/minchiate/santi-molinelli-minchiate"
+        },
+        {
+          "headline": "The Underwood Portable Typed on in Flight From Croydon to Karachi in 1926",
+          "source": "oz.Typewriter",
+          "byline": "Robert Messenger",
+          "date": "Dec 15",
+          "url": "https://oztypewriter.blogspot.com/2026/12/first-use-of-typewriter-on.html"
+        },
+        {
+          "headline": "How Curators Cut 150 Candidate Objects Down to 30 for American Aspirations",
+          "source": "National Museum of American History",
+          "byline": "Adisson Wright",
+          "date": "Dec 7",
+          "url": "https://americanhistory.si.edu/explore/stories/making-american-aspirations"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Chetham's First Edition of A Key to the Lock, Pope's Mock Attack on His Own Poem",
+          "source": "Chetham's Library",
+          "byline": "John Cleary",
+          "date": "Dec 10",
+          "url": "https://library.chethams.com/blog/against-misinterpretation-alexander-popes-denunciation-of-the-rape-of-the-lock/"
+        },
+        {
+          "headline": "A Civil War Bugle, a Sondheim Manuscript and Eddie Condon's Guitar: The Music Division's Loans to The Declaration's Promise",
+          "source": "Library of Congress",
+          "byline": "Nicholas A. Brown-Cáceres",
+          "date": "Nov 25",
+          "url": "https://blogs.loc.gov/music/2026/11/embracing-the-performing-arts-in-the-declarations-promise/",
+          "image": "https://blogs.loc.gov/music/files/2026/11/Civil-War-Items-1024x683.jpg"
+        },
+        {
+          "headline": "Inside the Newly Catalogued Papers of James Ernest Davey, Tried for Heresy in Belfast in 1927",
+          "source": "Archives Hub",
+          "byline": "Joy Conkey",
+          "date": "Dec 1",
+          "url": "https://blog.archiveshub.jisc.ac.uk/2026/12/01/the-james-ernest-davey-archive-at-union-theological-college-belfast/"
+        },
+        {
+          "headline": "Henri Julien's 1884 Carnival Cover, The Sleigh Drive, in McGill's Canadian Pamphlet Collection",
+          "source": "McGill Library",
+          "byline": "Jacquelyn Sundberg",
+          "date": "Dec 14",
+          "url": "https://news.library.mcgill.ca/holiday-remix-sleigh-drive/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Sterlin Harjo on Oklahoma, Reservation Dogs, The Lowdown and Native Filmmaking",
+          "source": "Filmmaker Magazine",
+          "byline": "Lauren Wissot",
+          "date": "Dec 10",
+          "url": "https://filmmakermagazine.com/134927-sterlin-harjo-stays-on-outskirts-of-outskirts/"
+        },
+        {
+          "headline": "Beth de Araújo on Turning a Childhood Trauma Into Her Film Josephine",
+          "source": "Hammer to Nail",
+          "byline": "Christopher Llewellyn Reed",
+          "date": "Nov 25",
+          "url": "https://www.hammertonail.com/interviews/de-araujo/"
+        },
+        {
+          "headline": "Michael Dowse's The Stunt Driver, About Ken Carter's 1970s Rocket-Car Jump Over the St. Lawrence",
+          "source": "Offscreen",
+          "byline": "Meredith J. Brown",
+          "date": "Dec 14",
+          "url": "https://offscreen.com/view/the-stunt-driver-michael-dowse-2026"
+        },
+        {
+          "headline": "Lee Chang-dong and Jeon Do-yeon on Desire, Silence and the Tenth Commandment in Possible Love",
+          "source": "RogerEbert.com",
+          "byline": "Zachary Lee",
+          "date": "Dec 15",
+          "url": "https://www.rogerebert.com/interviews/possible-love-lee-chang-dong-jeon-do-yeon-interview",
+          "image": "https://www.rogerebert.com/wp-content/uploads/2026/12/possible-Love_BTS_R32_AAA01797_RT_New.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 15, 2026",
     "hero": {
       "headline": "Cage Called the Harpsichord a Sewing Machine, Then New Music Learned to Love Old Instruments",
