@@ -1,5 +1,203 @@
 [
   {
+    "dateLabel": "December 17, 2026",
+    "hero": {
+      "headline": "Kelly Church Keeps the Ojibwe Art of Birch-Bark Biting Alive",
+      "dek": "Rosemary Diaz profiles Kelly Church, a Michigan black-ash basket maker of Potawatomi, Ottawa and Ojibwe descent who practices mazinibaganjigan, folding birch bark and biting patterns into it with the teeth. Church learned in 2003 from Ron Paquin, a Sault Ste. Marie Chippewa artist who had lost his biting teeth but could still teach her to prepare and fold the bark. The piece traces the craft to a 1687 Jesuit account from Quebec, follows Church's two-to-three-week harvest window, and cites Craft Heritage World's count of about a dozen practitioners left in Canada and the U.S.",
+      "byline": "By Rosemary Diaz · Craftsmanship Magazine",
+      "category": "craft",
+      "image": "https://craftsmanship.net/wp-content/uploads/2026/11/KChurch_2.jpeg",
+      "url": "https://craftsmanship.net/field-notes/reclaiming-an-indigenous-tradition-the-rare-craft-of-birch-bark-biting/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Letterform Archive Puts Emigre Font Files, Chinese Lettering Manuals and Protest Buttons Online",
+          "source": "Letterform Archive",
+          "byline": "Stephen Coles, Chris Westcott, Tanya George and Zachary Sauer",
+          "date": "Dec 14",
+          "url": "https://letterformarchive.org/news/new-in-the-online-archive-creative-lettering-font-development-protest-buttons-and-posters/",
+          "image": "https://letterformarchive.org/wp-content/uploads/2026/12/Q4OA_Featured-1.jpg"
+        },
+        {
+          "headline": "Herbert Bayer's Yellow Concrete Wall, From Mexico City's 1968 Olympic Route to Denver",
+          "source": "Docomomo US",
+          "byline": "Justin Kedl",
+          "date": "Dec 15",
+          "url": "https://www.docomomo-us.org/news/french-fries-towards-heaven-herbert-bayer-s-articulated-wall"
+        },
+        {
+          "headline": "Why the 1968 Oldsmobile Cutlass May Mark the High Point of GM Styling",
+          "source": "Indie Auto",
+          "byline": "Steve",
+          "date": "Dec 9",
+          "url": "https://www.indieauto.org/2026/12/09/1968-69-cutlass-was-the-styling-peak-oldsmobile/"
+        },
+        {
+          "headline": "A Pittsburgh Couple Strip a 1962 Midcentury House Back to Its Redwood and Belgian Block",
+          "source": "Preservation Magazine",
+          "byline": "Lauren Walser",
+          "evergreen": true,
+          "url": "https://savingplaces.org/stories/autumn-and-ryan-hadbavny-bring-their-pittsburgh-area-house-back-to-1962"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Nancy Rexroth Gets Her First Museum Retrospective at 80",
+          "source": "Hyperallergic",
+          "byline": "Julia Curl",
+          "date": "Dec 15",
+          "url": "https://hyperallergic.com/at-80-photographer-nancy-rexroth-finally-gets-her-due/"
+        },
+        {
+          "headline": "Ana Mendieta at Tate Modern, With the Blood Works but Not the Rape Scene",
+          "source": "Art Blart",
+          "byline": "Marcus Bunyan",
+          "date": "Dec 11",
+          "url": "https://artblart.com/2026/12/11/exhibition-ana-mendieta-at-tate-modern-london/",
+          "image": "https://artblart.com/wp-content/uploads/2026/11/ana-mendieta-untitled-1973.jpg"
+        },
+        {
+          "headline": "Mary Ellen Carroll's Houston Survey Asks Viewers to Relearn How to Look",
+          "source": "Burlington Contemporary",
+          "byline": "Philip Kelleher-Rios",
+          "date": "Dec 11",
+          "url": "https://contemporary.burlington.org.uk/reviews/reviews/mary-ellen-carroll-how-to-talk-dirty-and-influence-people"
+        },
+        {
+          "headline": "Judy Martin Stitches Two Memorials to Great-Aunts She Never Met",
+          "source": "Judy's Journal",
+          "byline": "Judy Martin",
+          "date": "Dec 14",
+          "url": "https://judys-journal.blogspot.com/2026/12/dear-lydia.html"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Lawrence Matthews Drops the Pitch Effects and Sings as Himself",
+          "source": "Memphis Flyer",
+          "byline": "Alex Greene",
+          "date": "Dec 16",
+          "url": "https://www.memphisflyer.com/why-not-you-brother/"
+        },
+        {
+          "headline": "Chicago's Early Music Scene Gets a New Vocal Ensemble After Decades of False Starts",
+          "source": "Early Music America",
+          "byline": "Kyle MacMillan",
+          "date": "Dec 14",
+          "url": "https://www.earlymusicamerica.org/web-articles/theater-of-memory-expands-chicagos-scene/"
+        },
+        {
+          "headline": "Hans Werner Henze at One Hundred and His Ambivalent Love for the Past",
+          "source": "VAN Magazine",
+          "byline": "David Grundy",
+          "date": "Dec 3",
+          "url": "https://van-magazine.com/mag/hans-werner-henze-100/",
+          "image": "https://van-magazine.com/wp-content/uploads/2026/12/hans-werner-henze-100.jpg"
+        },
+        {
+          "headline": "A Mono White Vinyl Reissue of the Dave Clark Five's Glad All Over, Pressed From BMG Masters",
+          "source": "The Vinyl District",
+          "byline": "Steve Matteo",
+          "date": "Dec 15",
+          "url": "https://www.thevinyldistrict.com/storefront/graded-on-a-curve-the-dave-clark-five-glad-all-over-2/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A $25 eBay Brownie Leads Back to the Carpathia's Titanic Rescue Photographs",
+          "source": "35mmc",
+          "byline": "Neal Wellons",
+          "date": "Dec 15",
+          "url": "https://www.35mmc.com/15/12/2026/kodak-no-2a-brownie-and-the-titanic/"
+        },
+        {
+          "headline": "Two Southern Collectors on an 1820 Armoire, a Lost Ancestor Portrait and Old Paris Porcelain",
+          "source": "Good Grit",
+          "byline": "Stephanie Burnette",
+          "date": "Dec 14",
+          "url": "https://goodgritmag.com/why-we-collect/",
+          "image": "https://goodgritmag.com/wp-content/uploads/2026/12/why-we-collect-old-paris-porcelain.jpg"
+        },
+        {
+          "headline": "Two Farm Equipment Covers From 1899 and 1901 Explain the Difference Between a Plow and a Harrow",
+          "source": "Postal History Sunday",
+          "byline": "Rob Faux",
+          "date": "Dec 6",
+          "url": "https://postalhistorysunday.substack.com/p/a-harrowing-experience"
+        },
+        {
+          "headline": "A Carlo Ponti Megalethoscope From Rex Stark's House Tops a Two-Day McInnis Sale",
+          "source": "Antiques & The Arts Weekly",
+          "date": "Dec 14",
+          "url": "https://antiquesandthearts.com/mcinnis-bidders-view-megalethoscope-as-the-best/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Kent's Special Collections Look Back on a Year of Giles Films, Pre-1800 Maps and the Reading-Rayner Books",
+          "source": "University of Kent Special Collections",
+          "byline": "Clair Waller",
+          "date": "Dec 16",
+          "url": "https://blogs.kent.ac.uk/specialcollections/2026/12/16/special-collections-and-archives-highlights-2026-edition/",
+          "image": "https://blogs.kent.ac.uk/specialcollections/files/2026/12/THE_reading-rayner-1024x683.jpg"
+        },
+        {
+          "headline": "Kingston Lacy's Coachman James Crook Spent Nearly Fifty Years in the Bankes Stables",
+          "source": "Dorset History Centre",
+          "byline": "Dorset History Centre",
+          "date": "Dec 4",
+          "url": "https://news.dorsetcouncil.gov.uk/dorset-history-centre-blog/2026/12/04/james-crook-downton-born-but-kingston-lacy-bred/"
+        },
+        {
+          "headline": "A Michigan Curator Bakes the Cranberries From a 1944 Settlement Cook Book",
+          "source": "University of Michigan Library",
+          "byline": "Juli McLoone",
+          "date": "Nov 30",
+          "url": "https://blogs.lib.umich.edu/beyond-reading-room/recipe-month-baked-cranberries-1944"
+        },
+        {
+          "headline": "An Oregon Architect Reads the Permit File on a Downtown Self-Storage Building",
+          "source": "SW Oregon Architect",
+          "byline": "Randy Nishimura",
+          "date": "Dec 6",
+          "url": "https://sworegonarchitect.blogspot.com/2026/12/highest-and-best-use.html"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Production Designer Jeremy Reed on the Gothic House Built for Victorian Psycho",
+          "source": "Pushing Pixels",
+          "byline": "Kirill Grouchnikov",
+          "date": "Dec 15",
+          "url": "https://www.pushing-pixels.org/2026/12/15/production-design-of-victorian-psycho-interview-with-jeremy-reed.html"
+        },
+        {
+          "headline": "Michael Arias Looks Back at Making Tekkonkinkreet Twenty Years On",
+          "source": "Little White Lies",
+          "byline": "Gendel Gento",
+          "date": "Dec 15",
+          "url": "https://www.lwlies.com/in-praise-of/tekkonkinkreet-at-20"
+        },
+        {
+          "headline": "Reading the Films of Hollywood's Blacklist Beyond the Masterworks",
+          "source": "Ultra Dogme",
+          "byline": "Alonso Aguilar",
+          "date": "Dec 8",
+          "url": "https://ultradogme.com/2026/12/08/blacklist/",
+          "image": "https://ultradogme.com/wp-content/uploads/2026/12/hollywood-ten-1024x776.jpg"
+        },
+        {
+          "headline": "What Letterboxd Has Done to Film Criticism",
+          "source": "The Drift",
+          "byline": "Sam Bodrojan",
+          "date": "Dec 7",
+          "url": "https://www.thedriftmag.com/the-last-picture-show/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 16, 2026",
     "hero": {
       "headline": "Tony Gilroy's Behemoth! Moves Through Time the Way a Recording Session Does",
