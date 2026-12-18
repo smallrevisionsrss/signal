@@ -1,5 +1,203 @@
 [
   {
+    "dateLabel": "December 18, 2026",
+    "hero": {
+      "headline": "An Architect Asks Why Buildings Stopped Being Funny",
+      "dek": "Duo Dickinson argues that architecture has lost its sense of humor, to Modernism's universal seriousness, to buildings made as commodities, and to fear. He finds a brief revival in Postmodernism, from Venturi and Scott Brown's Learning From Las Vegas and Charles Moore's Piazza d'Italia to Kazumasa Yamashita's Face House, Harvard's 1909 Lampoon Building and Maybeck's weeping women at the Palace of Fine Arts, and sets them against the earnest work of Hadid, Gehry, Calatrava, Ingels and Foster and today's five-over-one boxes and data centers.",
+      "byline": "By Duo Dickinson · Common Edge",
+      "category": "design-arch",
+      "image": "https://commonedge.org/wp-content/uploads/2026/12/cat-kindergarten-Ungerer-Suzan-1472x938.png",
+      "url": "https://commonedge.org/what-happened-to-humor-in-architecture/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "A Bellingham Family House Bends to Fit a Lot Called Unbuildable",
+          "source": "Dwell",
+          "byline": "Katie Schultz",
+          "date": "Dec 17",
+          "url": "https://www.dwell.com/article/how-they-pulled-it-off-unbuildable-lot-4bcebc2e",
+          "image": "https://images.dwell.com/photos/6063391372700811264/7538691584145682432/large.png"
+        },
+        {
+          "headline": "A 1957 Krisel Butterfly-Roof House in Palm Springs Is Renovated With Restraint",
+          "source": "Atomic Ranch",
+          "byline": "Meryl Schoenbaum",
+          "date": "Dec 17",
+          "url": "https://www.atomic-ranch.com/architecture-design/butterfly-roof-krisel/"
+        },
+        {
+          "headline": "Mazda's Electric CX-6e Looks Sharp Until You Reach the Screen",
+          "source": "Car Design News",
+          "byline": "James McLachlan",
+          "date": "Dec 18",
+          "url": "https://www.cardesignnews.com/cars/design-driven-mazda-cx-6e-serenity-interrupted/2785093"
+        },
+        {
+          "headline": "Toronto Supportive Housing Redesigned Around What Its First Residents Said",
+          "source": "ARCHITECT",
+          "byline": "Nate Traylor",
+          "date": "Dec 15",
+          "url": "https://www.architectmagazine.com/buildings/lessons-in-lived-experience-rethinking-supportive-housing-in-toronto/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Bethany Eden Jacobson's Photographs of Downtown New York in the 1980s",
+          "source": "PhotoBook Journal",
+          "byline": "Brian Rose",
+          "date": "Dec 17",
+          "url": "https://photobookjournal.com/2026/12/17/bethany-eden-jacobson-another-time-another-place-new-york-in-the-1980s/"
+        },
+        {
+          "headline": "The Last Furnaces of Nazarköy Still Make Evil Eye Beads by Hand",
+          "source": "Garland",
+          "byline": "Chris Van",
+          "date": "Dec 1",
+          "url": "https://garlandmag.com/article/nazarkoy/",
+          "image": "https://garlandmag.com/wp-content/uploads/2026/11/PHOTO-1_result.jpg"
+        },
+        {
+          "headline": "Evgeniia Strashko Felts Saints and Seraphim From Wool",
+          "source": "Selvedge",
+          "date": "Dec 17",
+          "url": "https://www.selvedge.org/blogs/selvedge/evgeniia-strashko-and-the-soft-side-of-sacred-art"
+        },
+        {
+          "headline": "Daisuke Ichiba on Badaism and Four Decades in Japan's Underground",
+          "source": "sabukaru",
+          "byline": "Abeer S",
+          "date": "Dec 16",
+          "url": "https://sabukaru.online/articles/sabukaru-meets-japans-cult-underground-deity-daisuke-ichiba"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Radio Script Scores the Discovery of Deep Time With Nystedt and Nordheim",
+          "source": "Classical Music Daily",
+          "byline": "Robert McCarney",
+          "date": "Dec 15",
+          "url": "https://www.classicalmusicdaily.com/2026/12/the-abyss-of-time.htm"
+        },
+        {
+          "headline": "Zingaro, dos Reis, Trilla and Vicente Make Quiet Chamber Free Jazz on Fish Dish",
+          "source": "The Free Jazz Collective",
+          "byline": "Stef Gijssels",
+          "date": "Dec 17",
+          "url": "https://www.freejazzblog.org/2026/12/carlos-zingaro-marcelo-dos-reis-vasco.html"
+        },
+        {
+          "headline": "A Luthier and a Yazoo Cover Artist Built One Archtop Called the Cactophone",
+          "source": "Acoustic Guitar",
+          "byline": "Adam Perlmutter",
+          "date": "Dec 9",
+          "url": "https://acousticguitar.com/great-acoustics-the-cactophone-is-a-one-of-a-kind-collaboration-between-wyatt-wilkie-and-robert-armstrong/",
+          "image": "https://acousticguitar.com/wp-content/uploads/2026/11/wyatt-wilkie-cactophone_01.jpg"
+        },
+        {
+          "headline": "Five New Orleanians on What the City Taught Them to Hear",
+          "source": "Oxford American",
+          "byline": "Carl Harrison Jr.",
+          "evergreen": true,
+          "url": "https://oxfordamerican.org/magazine/issue-135-winter-2026/you-had-to-hear-it"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Ronny Kade on 4,000 Vintage Figures and His Grail, a 1977 Shogun Warriors Godzilla",
+          "source": "Toy Tales",
+          "byline": "Joanna Hauser",
+          "date": "Dec 4",
+          "url": "https://toytales.ca/ronny-kade-vintage-action-figures-and-toys/",
+          "image": "https://toytales.ca/wp-content/uploads/2026/12/collector-spotlight-ronny-kade.jpg"
+        },
+        {
+          "headline": "A Florida Collector Has Gathered 43 Editions of Little Women",
+          "source": "Fine Books & Collections",
+          "byline": "Nate Pedersen",
+          "date": "Dec 15",
+          "url": "https://www.finebooksmagazine.com/fine-books-news/honey-wax-book-collecting-prizes-caitlin-paton-collecting-little-women"
+        },
+        {
+          "headline": "A Lost Washington Territory Bank Note Turns Up at a Small Northeastern Auction",
+          "source": "Numismatic News",
+          "byline": "Peter Huntoon",
+          "date": "Dec 15",
+          "url": "https://www.numismaticnews.net/colfax-washington-territorial-national-bank-note-discovery"
+        },
+        {
+          "headline": "A Boxed Zee Toys Metal Man Space Rocket Ends a Decades-Long Hunt",
+          "source": "Plaid Stallions",
+          "byline": "Mantooth",
+          "date": "Dec 16",
+          "url": "https://plaidstallions.com/reboot/metal-man-space-rocket-spaceman-set/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Darwin, William James and the Long Argument Over What an Emotion Is",
+          "source": "Circulating Now",
+          "byline": "Richard Sha",
+          "date": "Dec 10",
+          "url": "https://circulatingnow.nlm.nih.gov/2026/12/10/from-basic-emotions-to-body-budgets-a-revolution-in-how-we-understand-the-emotions/"
+        },
+        {
+          "headline": "Ohio University Reprocesses Forty Boxes of an Athens Church's Records",
+          "source": "OHIO Archives",
+          "byline": "Julia Dubiel",
+          "date": "Dec 16",
+          "url": "https://sites.ohio.edu/library-archives-blog/2026/12/16/first-presb-church-athens/"
+        },
+        {
+          "headline": "Printed Tickets and a Breakaway Island of Ice at London's Frost Fair of 1739-40",
+          "source": "The History of Parliament",
+          "byline": "Ben Rogers",
+          "date": "Dec 8",
+          "url": "https://historyofparliament.com/2026/12/08/frost-fair-of-1739-40/"
+        },
+        {
+          "headline": "A Kipling Map, Poem and Song Sold for the Boer War Soldiers' Fund",
+          "source": "Bodleian Libraries",
+          "date": "Dec 7",
+          "url": "https://blogs.bodleian.ox.ac.uk/maps/2026/12/07/the-absent-minded-beggar/",
+          "image": "https://blogs.bodleian.ox.ac.uk/maps/wp-content/uploads/sites/143/2026/12/spread-1100x619.jpg"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Why The Hudsucker Proxy Remains the Coen Brothers' Forgotten Film",
+          "source": "Metrograph Journal",
+          "byline": "Will Sloan",
+          "date": "Dec 15",
+          "url": "https://metrograph.com/the-hudsucker-proxy-will-sloan"
+        },
+        {
+          "headline": "Marine Atlan on Making La Gradiva With Teenagers on a School Trip to Pompeii",
+          "source": "Slant Magazine",
+          "byline": "Marshall Shaffer",
+          "date": "Dec 18",
+          "url": "https://www.slantmagazine.com/film/marine-atlan-interview-la-gradiva/",
+          "image": "https://www.slantmagazine.com/wp-content/uploads/2026/12/interviews_marineatlan.jpg"
+        },
+        {
+          "headline": "James Gray's Paper Tiger Rebuilds Ancient Tragedy Around a Staircase",
+          "source": "Débordements",
+          "byline": "Martin Dupuy-Noiray",
+          "date": "Dec 9",
+          "url": "https://debordements.fr/paper-tiger-james-gray/"
+        },
+        {
+          "headline": "The Colorist Who Restored The Devils Worked From a Mosaic of Faded Sources",
+          "source": "Films in Review",
+          "byline": "John Larkin",
+          "date": "Oct 21, 2026",
+          "evergreen": true,
+          "url": "https://www.filmsinreview.com/post/an-interview-with-the-devils-4k-restoration-colorist-andrea-leigh-chlebak"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 17, 2026",
     "hero": {
       "headline": "Kelly Church Keeps the Ojibwe Art of Birch-Bark Biting Alive",
