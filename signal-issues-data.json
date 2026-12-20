@@ -1,5 +1,196 @@
 [
   {
+    "dateLabel": "December 20, 2026",
+    "hero": {
+      "headline": "Eton's Photographic Archive Goes Skating on the Frozen Thames",
+      "dek": "Eton's collections team pulls winter scenes from the College's Photographic Archive: boys skating during the Great Frost of February 1929, on the frozen Thames in February 1895, on Fellows' Pond in the 1940s, and an ice hockey team around 1915. Each photograph is given with its archive reference, and the post points readers to the Picturing Eton exhibition, open until April 2027.",
+      "byline": "Eton College Collections",
+      "category": "archives",
+      "image": "https://collections.etoncollege.com/wp-content/uploads/sites/5/2026/11/PA-PW.40-2026-scaled.jpg",
+      "url": "https://collections.etoncollege.com/winter-wonderland/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "A Yearly Walk Around Euston Finds the HS2 Tunnel Half Built and No Station Work Yet",
+          "source": "A London Inheritance",
+          "date": "Dec 20",
+          "url": "https://alondoninheritance.com/london-infrastructure/euston-station-and-hs2-a-2026-update/",
+          "image": "https://alondoninheritance.com/wp-content/uploads/2026/12/HS2-2026-1-1024x675.jpg"
+        },
+        {
+          "headline": "A Medieval Suffolk Church Kept Its Box Pews and Two-Decker Pulpit",
+          "source": "English Buildings",
+          "byline": "Philip Wilkinson",
+          "date": "Dec 12",
+          "url": "https://englishbuildings.blogspot.com/2026/12/withersdale-suffolk.html"
+        },
+        {
+          "headline": "The Wolfsonian's Exhibition Designer of 35 Years Explains How He Builds a Show",
+          "source": "The Wolfsonian-FIU",
+          "date": "Dec 18",
+          "url": "https://wolfsonian.org/blog/2026/wolfsonian-by-design.html"
+        },
+        {
+          "headline": "Amsterdam's Betondorp Tried Nine Ways of Building Houses in Concrete",
+          "source": "Municipal Dreams",
+          "date": "Dec 8",
+          "url": "https://municipaldreams.wordpress.com/2026/12/08/betondorp-amsterdams-concrete-garden-village/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Plasterer and a Timber Framer on Learning Historic Trades in Charleston",
+          "source": "Smithsonian Folklife Magazine",
+          "byline": "Lilly Brower",
+          "date": "Dec 17",
+          "url": "https://folklife.si.edu/magazine/from-the-workshop-acba"
+        },
+        {
+          "headline": "A Blackpool Estate Sowed a Wildflower Meadow and Baled the Harvest Into Sculpture",
+          "source": "Corridor8",
+          "byline": "Sam Pickett",
+          "date": "Dec 18",
+          "url": "https://corridor8.co.uk/article/leftcoast-field-of-dreams/",
+          "image": "https://corridor8.co.uk/wp-content/uploads/2026/12/Photo-Garry-Cook-Harrowing-and-Seeding-the-Field-of-Dreams.jpg"
+        },
+        {
+          "headline": "Nine New Graffiti Walls Line Atlantic Avenue in East New York",
+          "source": "Street Art NYC",
+          "date": "Dec 16",
+          "url": "https://streetartnyc.org/blog/2026/12/16/east-new-york-graffiti-daze-rats-3modes-dmote-ree-vens-bom5-gorey-zwon-and-qzar/"
+        },
+        {
+          "headline": "Fort Wayne Museum Follows Mark Peiser From Engineering to Cast Glass",
+          "source": "Fort Wayne Museum of Art",
+          "byline": "Sachi Yanari-Rizzo",
+          "date": "Dec 16",
+          "url": "https://fwmoa.blog/2026/12/16/treasures-from-the-vault-mark-peiser/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "DJ Shadow and the BBC Symphony Orchestra Reimagine Endtroducing at the Barbican",
+          "source": "The Arts Desk",
+          "byline": "Bernard Hughes",
+          "date": "Dec 19",
+          "url": "https://theartsdesk.com/new-music/dj-shadow-bbc-symphony-orchestra-and-chorus-buckley-barbican-review-classic-album-triumphantly"
+        },
+        {
+          "headline": "Composer Peter S. Shin on Building a Chamber Piece From Girls' Generation's Letterman Debut",
+          "source": "Chicago Center for Contemporary Composition",
+          "date": "Dec 1",
+          "url": "https://cccc.uchicago.edu/interview-composer-peter-s-shin"
+        },
+        {
+          "headline": "Portland Loses Its Waterfront Blues Festival and a Thirty-Year Fourth of July Tradition",
+          "source": "Oregon ArtsWatch",
+          "byline": "Matthew Neil Andrews",
+          "date": "Dec 17",
+          "url": "https://www.orartswatch.org/a-wake-up-call-for-portland-the-cancellation-of-waterfront-blues-festival/",
+          "image": "https://www.orartswatch.org/wp-content/uploads/2026/12/A658181000.jpeg"
+        },
+        {
+          "headline": "Mnemonists' 1982 LP Biota, Where Acoustic and Electronic Sources Blur Together",
+          "source": "5:4",
+          "date": "Dec 20",
+          "url": "https://5against4.com/2026/12/20/mnemonists-biota-1982/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Freeing the Stuck Carriage of a 1980s Silver-Reed 715 Typewriter",
+          "source": "Nicole Express",
+          "date": "Dec 19",
+          "url": "https://nicole.express/2026/its-seven-fifteen-do-you-know-where-your-typewriter-is.html"
+        },
+        {
+          "headline": "Scouting a Rally Route Through California's Delta Turns Up a Collector's Compound of Old Cars",
+          "source": "Petrolicious",
+          "byline": "Kris Clewell",
+          "date": "Dec 17",
+          "url": "https://petrolicious.com/blogs/articles/the-levee-will-break-lost-coast-scouting-pt1",
+          "image": "https://petrolicious.com/cdn/shop/articles/20260705-J74A1196.jpg"
+        },
+        {
+          "headline": "Pencil Fans Push Back on Viarco's AI-Made Holiday Greeting",
+          "source": "Pencil Talk",
+          "byline": "Stephen",
+          "date": "Dec 20",
+          "url": "https://www.penciltalk.org/2026/12/when-a-pencil-manufacturer-uses-ai"
+        },
+        {
+          "headline": "How the Royal Mint's 1905 Janvier Reducing Machine Was Kept Running and Restored",
+          "source": "Royal Mint Museum",
+          "evergreen": true,
+          "url": "https://www.royalmintmuseum.org.uk/journal/curators-corner/janvier-reducing-machine/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "A 1950 Portsmouth Film Shows Disabled Workers at Evans and Son",
+          "source": "Hampshire Archives and Local Studies",
+          "byline": "Zoë Viney Burgess",
+          "date": "Dec 18",
+          "url": "https://hampshirearchivesandlocalstudies.wordpress.com/2026/12/18/made-by-disabled-men-and-women/",
+          "image": "https://hampshirearchivesandlocalstudies.wordpress.com/wp-content/uploads/2026/11/image-4ac08cc8.png"
+        },
+        {
+          "headline": "Inside the Dairy Research Institute's Archive, From a Founder's Death Mask to 1950s Christmas Cards",
+          "source": "The MERL",
+          "byline": "Madeleine",
+          "date": "Dec 18",
+          "url": "https://merl.reading.ac.uk/news-and-views/milking-time-exploring-the-nird-archive/"
+        },
+        {
+          "headline": "A Tithe Ledger From 1797 Became the Charterhouse Scrapbook",
+          "source": "The Charterhouse",
+          "byline": "Deborah Henry-Pollard",
+          "date": "Dec 9",
+          "url": "https://thecharterhouse.org/blog/cataloguing-the-past/"
+        },
+        {
+          "headline": "Swem Library Catalogues 1,150 Editions of The Night Before Christmas",
+          "source": "William & Mary Libraries",
+          "byline": "Alexandra Parran",
+          "evergreen": true,
+          "url": "https://libraries.wm.edu/blog/st-nicholas-williamsburg-legacy-made-discoverable"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Films From 1906 Show Early Cinema Was an Avant-Garde, Not a Primitive Stage",
+          "source": "Screen Slate",
+          "byline": "Joshua Bogatin",
+          "date": "Dec 19",
+          "url": "https://www.screenslate.com/articles/cinema-begins-1906"
+        },
+        {
+          "headline": "Hamaguchi's Three-Hour Paris Drama All of a Sudden Asks for Patience",
+          "source": "Third Coast Review",
+          "byline": "Lisa Trifone",
+          "date": "Dec 17",
+          "url": "https://thirdcoastreview.com/film-tv/2026/12/17/review-all-of-a-sudden"
+        },
+        {
+          "headline": "Ulrich Seidl's Deadpan Style Turns the Viewer's Judgment Back on Itself",
+          "source": "Eye Filmmuseum",
+          "byline": "Michael Oudman",
+          "date": "Dec 3",
+          "url": "https://www.eyefilm.nl/en/magazine/de-unheimische-wapens-van-ulrich-seidl/1735806"
+        },
+        {
+          "headline": "Liza Minnelli Was the Real Author of Sally Bowles and Francine Evans",
+          "source": "Reverse Shot",
+          "byline": "Matthew Eng",
+          "date": "Dec 19",
+          "url": "https://reverseshot.org/features/3538/liza_minnelli",
+          "image": "https://reverseshot.org/uploads/entries/images/cabaret3-590x308.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 19, 2026",
     "hero": {
       "headline": "Alvin Ng Photographs Ruins and the Gaps in Ancient Texts",
