@@ -1,5 +1,204 @@
 [
   {
+    "dateLabel": "December 19, 2026",
+    "hero": {
+      "headline": "Alvin Ng Photographs Ruins and the Gaps in Ancient Texts",
+      "dek": "The archaeologist and curator Peter A. Thompson talks with the Singaporean photographer Alvin Ng, a 2026 Foam Talent, about Book of Days, a project begun in 2022 that takes its cue from Ovid's unfinished poem Fasti, written in exile. Ng traces the work to a teenage fascination with ancient Egypt and magazine pictures of ruins, explains why he treats gaps in the sources as openings rather than problems, and describes the residency on Ithaca that closed the project, where he arrived with no fixed outcome and waited for the island to offer images.",
+      "byline": "By Peter A. Thompson · Foam",
+      "category": "craft",
+      "image": "https://a.storyblok.com/f/113697/2000x1600/9640ea7751/book-of-days-16.jpg",
+      "url": "https://www.foam.org/articles/in-conversation-with-alvin-ng"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Scott Dadich on Making a Ten-by-Fifteen-Inch Formula One Magazine",
+          "source": "magCulture",
+          "byline": "Jeremy Leslie",
+          "date": "Dec 14",
+          "url": "https://magculture.com/blogs/journal/scott-dadich-racewknd",
+          "image": "https://magculture.com/cdn/shop/articles/Scott_Dadich_by_Platon_1200x800.jpg"
+        },
+        {
+          "headline": "A Panamanian Letterer Turns the Hand-Painted Signs of Local Eateries Into Chocolate Packaging",
+          "source": "Better Letters",
+          "byline": "José Vilar",
+          "date": "Dec 17",
+          "url": "https://bl.ag/a-contemporary-take-on-panamas-popular-graphic-design/"
+        },
+        {
+          "headline": "Chrofi's Midtown Pool Gives a New Sydney District a Civic Heart Before Its Residents Arrive",
+          "source": "ArchitectureAU",
+          "byline": "David Welsh",
+          "date": "Dec 15",
+          "url": "https://architectureau.com/articles/midtown-community-centre-and-pool-by-chrofi/"
+        },
+        {
+          "headline": "Paul Bracq, Who Shaped Mercedes, BMW and Peugeot Design, Has Died at 93",
+          "source": "The Autopian",
+          "byline": "Antti Kautonen",
+          "date": "Dec 16",
+          "url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Skateboarder Nearing Forty Keeps Fighting Airport Security for His Board",
+          "source": "Skate Jawn",
+          "byline": "Jeremy Pion-Berlin",
+          "date": "Dec 18",
+          "url": "https://skatejawn.com/a-skateboard-in-an-airport/"
+        },
+        {
+          "headline": "Larry Poons at 89, Still Pouring Energy Into Paint",
+          "source": "Two Coats of Paint",
+          "byline": "Nora Griffin",
+          "date": "Dec 15",
+          "url": "https://twocoatsofpaint.com/2026/12/larry-poons-energy-visible.html",
+          "image": "https://twocoatsofpaint.com/wp-content/uploads/2026/12/image-3-1024x756.png"
+        },
+        {
+          "headline": "Fanny Ollas Brings Embroidery, Beads and Chainmail Into Clay",
+          "source": "Ceramic Review",
+          "byline": "Lottie Whalen",
+          "date": "Dec 8",
+          "url": "https://www.ceramicreview.com/profile/the-persistence-of-ornament/"
+        },
+        {
+          "headline": "Ellen Anthony Paints Every Morning in Her Attic Studio in Truro",
+          "source": "The Provincetown Independent",
+          "byline": "Abraham Storer",
+          "date": "Dec 16",
+          "url": "https://provincetownindependent.org/arts-minds/2026/12/16/drawing-the-lines-of-a-visual-language/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Library Balcony Kept Ernest Bloch in America, and His Papers Followed",
+          "source": "Library of Congress",
+          "byline": "Libby Smigel",
+          "date": "Dec 16",
+          "url": "https://blogs.loc.gov/music/2026/12/ernest-bloch-title-to-come/"
+        },
+        {
+          "headline": "Steve Dalachinsky, the Poet Who Reported From New York's Free Jazz Scene",
+          "source": "The Brooklyn Rail",
+          "byline": "George Grella",
+          "date": "Dec 1",
+          "url": "https://brooklynrail.org/2026/12/music/words-with-music/"
+        },
+        {
+          "headline": "Orpheus and Anthony McGill Pair Mozart With David Diamond's Rounds at the 92nd Street Y",
+          "source": "Bachtrack",
+          "byline": "Susan Stempleski",
+          "date": "Dec 17",
+          "url": "https://bachtrack.com/review-mcgill-orpheus-chamber-orchestra-92ny-new-york-december-2026",
+          "image": "https://cdn.bachtrack.com/files/520782-orpheus-mcgill-0877.jpg"
+        },
+        {
+          "headline": "Irish Dance Teachers in America Recall Their Craft in John Cullinane's Interviews",
+          "source": "Irish Traditional Music Archive",
+          "byline": "Jackie O'Riley",
+          "evergreen": true,
+          "url": "https://www.itma.ie/blog/irish-dance-in-america-voices-from-the-cullinane-collection/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Watch Collection Built Around the Spy Films One Collector Watched With His Father",
+          "source": "Analog:Shift",
+          "date": "Nov 7, 2025",
+          "evergreen": true,
+          "url": "https://www.analogshift.com/blogs/transmissions/collectors-among-us-david-zaritsky",
+          "image": "https://www.analogshift.com/cdn/shop/articles/Collector_Among_Us_David-5_fd39201b-af71-4765-a8e8-29c0936437b4.jpg"
+        },
+        {
+          "headline": "Bringing a Dead Silicon Graphics Fuel Workstation Back to Life",
+          "source": "Old Vintage Computing Research",
+          "byline": "Cameron Kaiser",
+          "date": "Nov 29",
+          "url": "https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html"
+        },
+        {
+          "headline": "A Christmas Woodcut From a Collector's Family Gift Shows Children Watching Santa Cross the Moon",
+          "source": "Leicester Museums & Galleries",
+          "byline": "Claire Cooper",
+          "date": "Dec 1",
+          "url": "https://www.leicestermuseums.org/news/object-of-the-month-december-2026/"
+        },
+        {
+          "headline": "The Toy Theatre Publishers Who Once Lined London's Old Street",
+          "source": "Spitalfields Life",
+          "byline": "the gentle author",
+          "date": "Dec 16",
+          "url": "https://spitalfieldslife.com/2026/12/16/toy-theatre-publishers-of-old-st/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Seeds Mailed From St Vincent in 1818 Are Still Folded Into Their Letter",
+          "source": "British Library",
+          "byline": "Paige Groot",
+          "date": "Dec 17",
+          "url": "https://www.bl.uk/stories/blogs/posts/unsown-seeds-from-the-st-vincent-botanical-garden"
+        },
+        {
+          "headline": "Milton's Greek Joke at the Expense of the Man Who Engraved His Portrait",
+          "source": "Antigone",
+          "byline": "Karol Wapniarski",
+          "date": "Dec 15",
+          "url": "https://antigonejournal.com/2026/12/milton-greek-epigram/"
+        },
+        {
+          "headline": "The Leipzig Chemists Who Dressed Up as a Ladies' Toy Orchestra for Christmas 1900",
+          "source": "Science History Institute",
+          "byline": "Patrick H. Shea",
+          "date": "Dec 10",
+          "url": "https://www.sciencehistory.org/collections/blog/oh-chemist-tree/",
+          "image": "https://www.sciencehistory.org/wp-content/uploads/2026/12/university_leipzig_xmas_party_1900_hero.jpeg"
+        },
+        {
+          "headline": "A Papyrologist Tests Whether Two Gospel Fragments Came From the Same Oxyrhynchus Mound",
+          "source": "Variant Readings",
+          "byline": "Brent Nongbri",
+          "date": "Dec 5",
+          "url": "https://brentnongbri.com/2026/12/05/the-excavation-records-of-grenfell-and-hunt-and-the-identity-of-p-oxy-60-4009-and-p-oxy-87-5575/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "How Editor Sam Seig Cut I Play Rocky Down From Fifteen Rounds",
+          "source": "The Credits",
+          "byline": "Evelyn Lott",
+          "date": "Dec 17",
+          "url": "https://www.motionpictures.org/2026/12/a-fighting-chance-how-i-play-rocky-editor-sam-seig-brought-sylvester-stallones-origin-story-to-life/"
+        },
+        {
+          "headline": "Biljana Tutorov and Petar Glomazić on Seven Years Filming a Montenegrin Mountain's Fight Against a Military Range",
+          "source": "The Moveable Fest",
+          "byline": "Stephen Saito",
+          "date": "Dec 16",
+          "url": "https://moveablefest.com/biljana-tutorov-and-petar-glomazic-to-hold-a-mountain/"
+        },
+        {
+          "headline": "Diego Batlle Reviews Sho Miyake's Two Seasons, Two Strangers",
+          "source": "OtrosCines",
+          "byline": "Diego Batlle",
+          "date": "Dec 18",
+          "url": "https://www.otroscines.com/post/critica-de-dos-extranos-dos-estaciones-two-seasons-two-strangers-pelicula-de-sho-miyake-ganadora-del-festival-de-locarno-mubi"
+        },
+        {
+          "headline": "How The Wicker Man Turns Its Pastoral Island Into Part of the Trap",
+          "source": "Vague Visages",
+          "byline": "Edwin Miles",
+          "date": "Dec 18",
+          "url": "https://vaguevisages.com/2026/12/18/the-wicker-man-essay-amazon-apple-tubi-movie-film-robin-hardy/",
+          "image": "https://vaguevisages.com/wp-content/uploads/2026/12/The-Wicker-Man-Essay-Amazon-Apple-Tubi-Movie-Film-1973-One.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 18, 2026",
     "hero": {
       "headline": "An Architect Asks Why Buildings Stopped Being Funny",
