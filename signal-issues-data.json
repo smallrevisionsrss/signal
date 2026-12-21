@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 21, 2026",
+    "hero": {
+      "headline": "How the Drawn Hand Carried Mixed Messages in British Posters",
+      "dek": "A researcher at Brighton's Centre for Design History looks at how images of hands worked in interwar and postwar British posters. He reads Tom Eckersley's 1949 Buy the Post Office Guide poster alongside a folder of hand outlines by Willy de Majo held in the University of Brighton Design Archives, and argues the hand's shifting meanings complicate the simple messages posters were meant to carry.",
+      "byline": "By Charles Buchan · Centre for Design History, University of Brighton",
+      "category": "design-arch",
+      "image": "https://blogs.brighton.ac.uk/centrefordesignhistory/files/2026/12/FIG-1-POST109_338.jpg",
+      "url": "https://blogs.brighton.ac.uk/centrefordesignhistory/2026/12/11/doing-design-history-everything-for-creative-hands-by-charles-buchan/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Pontiac's 1953 Chieftain Custom Catalina Was Its Top Luxury Hardtop",
+          "source": "Curbside Classic",
+          "byline": "Aaron Severson",
+          "date": "Dec 21",
+          "url": "https://www.curbsideclassic.com/curbside-classics-american/1953-pontiac-chieftain-eight-custom-catalina-top-of-the-line-pontiac-luxury-from-the-pre-knudsen-days/",
+          "image": "https://www.curbsideclassic.com/wp-content/uploads/2026/12/1953-Pontiac-Custom-Catalina-8-Laurel-Green-Milano-Ivory-Bring-a-Trailer-front-3q-left-hight-1536x1024.webp"
+        },
+        {
+          "headline": "The 1780s Chinese Wallpaper in Mount Congreve's Drawing Room",
+          "source": "The Irish Aesthete",
+          "date": "Dec 14",
+          "url": "https://theirishaesthete.com/2026/12/14/mount-congreve-2/"
+        },
+        {
+          "headline": "Couches Sprung With Tyre Rubber in Kampala's Furniture Markets",
+          "source": "Design History Society",
+          "date": "Dec 17",
+          "url": "https://www.designhistorysociety.org/blog/view/crafting-furniture-in-the-global-south-vernacular-furnishings-of-east-africa"
+        },
+        {
+          "headline": "Josef Frank's Villa Beer in Vienna Is Made Whole Again",
+          "source": "Disegno",
+          "byline": "Joe Lloyd",
+          "evergreen": true,
+          "url": "https://disegnojournal.com/newsfeed/reversing-the-split-josef-frank-villa-beer"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Warsaw Show Bottles the Smell of the Border Forest",
+          "source": "SZUM",
+          "byline": "Aleksy Wójtowicz",
+          "date": "Dec 18",
+          "url": "https://magazynszum.pl/jak-pachnie-bagno-ktore-chce-cie-zabic-odwrazliwianie-karoliny-grzywnowicz-w-zachecie/"
+        },
+        {
+          "headline": "A Photographer Traces the Interior Worlds of Mexico City's Teenagers",
+          "source": "Aperture",
+          "byline": "Daniel Saldaña París",
+          "date": "Dec 14",
+          "url": "https://aperture.org/editorial/tracing-the-interior-worlds-of-mexico-citys-teenagers/",
+          "image": "https://aperture.org/wp-content/uploads/2026/12/Simon-2025-1.jpg"
+        },
+        {
+          "headline": "Dread Scott Talks Through His Life and Work in an Oral History",
+          "source": "BOMB Magazine",
+          "byline": "Rujeko Hockley",
+          "date": "Dec 21",
+          "url": "https://bombmagazine.org/articles/2026/12/21/an-oral-history-with-dread-scott-by-rujeko-hockley/"
+        },
+        {
+          "headline": "A Writer Puts Her Questions to Bianca Censori's Ten-Foot Robot Self-Portrait",
+          "source": "ELEPHANT",
+          "byline": "Gwyneth Giller",
+          "date": "Dec 15",
+          "url": "https://elephant.art/bianca-censori-second-skin/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Vermont Repair Shop Turns a 1967 Silvertone Parlor Guitar Into a Short-Scale Bass",
+          "source": "Jake Wildwood & Co.",
+          "date": "Dec 21",
+          "url": "https://jakewildwood.blogspot.com/2026/12/1967-silvertone-harmony-000-size-rubber.html"
+        },
+        {
+          "headline": "Dayseeker Fill Prague's Lucerna Music Bar With Singalongs and Circle Pits",
+          "source": "MELODIC Magazine",
+          "byline": "Brittany Muldoon",
+          "date": "Dec 18",
+          "url": "https://www.melodicmag.com/reviews/live-events/dayseeker-lights-up-pragues-lucerna-music-bar/"
+        },
+        {
+          "headline": "A Banjo Maker Tests a Deburring Wheel for a Matte Finish on Raw Brass Parts",
+          "source": "Aaron Keim",
+          "byline": "Aaron Keim",
+          "date": "Dec 10",
+          "url": "https://aaronkeim768722.substack.com/p/more-brass-polishing-tests",
+          "image": "https://substack-post-media.s3.amazonaws.com/public/images/46ab5682-6d7a-4bb4-add8-056881899609_2856x2142.jpeg"
+        },
+        {
+          "headline": "Darren Kaskie on Two Decades of Death of Money and Self-Releasing Heads of the Valleys",
+          "source": "Echoes And Dust",
+          "byline": "Gary Davidson",
+          "date": "Dec 2",
+          "url": "https://echoesanddust.com/2026/12/darren-kaskie-from-the-death-of-money-exclusive-album-stream/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Loading CHDK Firmware on a 2005 Canon PowerShot A410",
+          "source": "To Type, Shoot Straight, and Speak the Truth",
+          "date": "Dec 15",
+          "url": "https://typecast.munk.org/2026/12/15/cotm-loading-chdk-on-a-canon-powershot/"
+        },
+        {
+          "headline": "Rebuilding Dallas DS1287 Clock Modules Without Replacing the Chip",
+          "source": "The Silicon Underground",
+          "byline": "Dave Farquhar",
+          "date": "Dec 12, 2026",
+          "evergreen": true,
+          "url": "https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/",
+          "image": "https://dfarq.homeip.net/wp-content/uploads/2024/08/rebuilt-dallas-rtc.jpg"
+        },
+        {
+          "headline": "Christmas Postmarks From Germany's Philatelic Centre in Weiden",
+          "source": "My Stamp Stuff",
+          "byline": "Jeff",
+          "date": "Dec 18",
+          "url": "https://stamp-stuff.blogspot.com/2026/12/christmas-in-germany.html"
+        },
+        {
+          "headline": "Revisiting a 1930 Certo Dolly Camera After a Friend's Repair",
+          "source": "In Mechanica Antiqua",
+          "byline": "Lucas Dul",
+          "date": "Nov 15",
+          "url": "https://themechanicaltype.blogspot.com/2026/11/the-certo-dolly-from-1930.html"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "North Yorkshire's Archivist Walks Through Three Centuries of Weather in the Record Office's Holdings",
+          "source": "North Yorkshire County Record Office",
+          "byline": "Mia Cox",
+          "date": "Dec 2",
+          "url": "https://nycroblog.com/2026/12/02/under-yorkshire-skies/"
+        },
+        {
+          "headline": "A Swiss Teenager Drew Life in Early Canada and the American Frontier",
+          "source": "Amon Carter Museum of American Art",
+          "byline": "Jon Frembling",
+          "date": "Dec 9",
+          "url": "https://www.cartermuseum.org/blog/sailor-settler-soldier-artist-american-adventure"
+        },
+        {
+          "headline": "The Martin Family's Fifty Years at Bixley Hall, a Lost Norfolk House",
+          "source": "Norfolk Record Office",
+          "byline": "Diane Brown",
+          "date": "Dec 11",
+          "url": "https://norfolkrecordofficeblog.org/2026/12/11/bixley-hall-part-2-of-3/",
+          "image": "https://norfolkrecordofficeblog.org/wp-content/uploads/2026/12/fig1_grouts_large_ysh2386.jpg"
+        },
+        {
+          "headline": "A Cake Recipe, a Snowman Card and a 1747 Poor Box List From Christmas at the Bank of England",
+          "source": "Bank of England Museum",
+          "byline": "Louis Flood",
+          "date": "Dec 12, 2025",
+          "evergreen": true,
+          "url": "https://www.bankofengland.co.uk/museum/online-collections/blog/christmas-past-at-the-bank"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Marine Atlan on La Gradiva, Durkheim and the Uses of Melodrama",
+          "source": "The Brooklyn Rail",
+          "byline": "Weiting Liu",
+          "date": "Dec 1",
+          "url": "https://brooklynrail.org/2026/12/film/marine-atlan-with-weiting-liu/",
+          "image": "https://studio.brooklynrail.org/assets/1cd9f365-7964-41ad-be61-ca5794b75f94.jpg"
+        },
+        {
+          "headline": "Linus Sandgren on Mixing 65mm, 16mm and Digital IMAX for Dune Part Three",
+          "source": "Digital Trends",
+          "byline": "Anthony Orlando",
+          "date": "Dec 18",
+          "url": "https://www.digitaltrends.com/movies/dune-part-three-cinematographer-linus-sandgren-exclusive-interview/"
+        },
+        {
+          "headline": "David Fincher's Cinema Grows More Malleable in Cliff Booth",
+          "source": "Bright Wall/Dark Room",
+          "byline": "Nicholas Russell",
+          "date": "Dec 16",
+          "url": "https://www.brightwalldarkroom.com/2026/12/16/think-of-this-entirely-plastically/"
+        },
+        {
+          "headline": "A Film Programmer on Mike Leigh's Rehearsal Method and What May Be His Last Film",
+          "source": "Jacob Burns Film Center",
+          "byline": "Ian LoCascio",
+          "date": "Dec 16",
+          "url": "https://burnsfilmcenter.org/cinefiles-tender-loving-care-preview-club-wrap-up/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 20, 2026",
     "hero": {
       "headline": "Eton's Photographic Archive Goes Skating on the Frozen Thames",
