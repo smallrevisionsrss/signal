@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 23, 2026",
+    "hero": {
+      "headline": "A Filmmaker Reads Morvern Callar Through a Friendship That Was Never Returned",
+      "dek": "Vancouver Island filmmaker Avalon Fast sets scenes from Lynne Ramsay's 2002 film, in which a woman passes off her dead partner's novel as her own and leaves for Spain with her best friend, beside her own memories of a long, one-sided friendship. She ends by saying she will keep writing to the friend though no reply comes.",
+      "byline": "By Avalon Fast · Talkhouse",
+      "category": "photo-film",
+      "image": "https://lede-admin.talkhouse.com/wp-content/uploads/sites/73/2026/12/Avalon-Fast-Morvern-Callar-Talkhouse-Film.jpg",
+      "url": "https://talkhouse.com/imorvern-callar-i-reminded-me-that-i-want-my-friend-to-love-me-more"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Blaze Type Breaks Down What Drives the Price of a Custom Typeface, Using Its Own Commissions",
+          "source": "Blaze Type",
+          "byline": "Marcel Zunino and Matthieu Salvaggio",
+          "date": "Dec 22",
+          "url": "https://blazetype.eu/blog/custom-font-cost"
+        },
+        {
+          "headline": "Liu Jiakun's Chengdu Stone Sculpture Museum Keeps the Grain of Its Timber Formwork",
+          "source": "Hidden Architecture",
+          "evergreen": true,
+          "url": "https://hiddenarchitecture.net/luyeyuan-stone-sculpture-art-museum-i/"
+        },
+        {
+          "headline": "The Founder of a Tableware Brand Arranges a Life of Collected Objects in Berlin-Karlshorst",
+          "source": "Freunde von Freunden",
+          "byline": "Nella Beljan",
+          "date": "Dec 17",
+          "url": "https://www.freundevonfreunden.com/stories/thuy/",
+          "image": "https://img.youtube.com/vi/-ct8FS4tsl4/maxresdefault.jpg"
+        },
+        {
+          "headline": "Berlin's Museum der Dinge Reads a 1970s Cobalt Vase From an East German Glassworks",
+          "source": "Museum der Dinge",
+          "evergreen": true,
+          "url": "https://museumderdinge.org/thing-of-the-month/glass-vase/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Helsinki Show of African and Afro-Nordic Art Leaves Its Works Out of Conversation",
+          "source": "Kunstkritikk",
+          "byline": "Helen Korpak",
+          "date": "Dec 18",
+          "url": "https://kunstkritikk.com/the-limits-of-subtlety/",
+          "image": "https://cdn.kunstkritikk.no/uploads/2026/12/AkinbodeAkinbiyi2_TuomasUusheimo-1.jpeg"
+        },
+        {
+          "headline": "Gropius Bau Traces Six Decades of Migrant Art in Kreuzberg",
+          "source": "e-flux Criticism",
+          "byline": "Gökcan Demirkazik",
+          "date": "Dec 19",
+          "url": "https://www.e-flux.com/criticism/6782510/kreuzberg-art-and-migration-since-1960"
+        },
+        {
+          "headline": "Tania Franco Klein Explains the Staged Self-Portraits of Her Series RAGE",
+          "source": "CULTURED",
+          "byline": "Tania Franco Klein",
+          "date": "Dec 21",
+          "url": "https://culturedmag.com/article/2026/12/21/art-photography-tania-franco-klein-rage-series/"
+        },
+        {
+          "headline": "A Three-Venue Turin Retrospective Argues Marisa Merz Was a Major Arte Povera Artist",
+          "source": "Frieze",
+          "byline": "Ana Vukadin",
+          "date": "Dec 16",
+          "url": "https://www.frieze.com/article/marisa-merz-the-dance-of-the-hours-2026-review"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "The Four Seasons' Records Were Built on a Studio Sound as Much as Frankie Valli's Voice",
+          "source": "Rock and Roll Globe",
+          "byline": "Mitchell Cohen",
+          "date": "Dec 21",
+          "url": "https://rockandrollglobe.com/rock/the-sound-of-frankie-valli/"
+        },
+        {
+          "headline": "Linda Perry Tunes Drums First and Skips EQ and Compression on Them",
+          "source": "Mix",
+          "byline": "Robyn Flans",
+          "date": "Dec 22",
+          "url": "https://www.mixonline.com/recording/music-production/the-indomitable-linda-perry-part-2",
+          "image": "https://www.mixonline.com/wp-content/uploads/2026/12/2026-12-22-The-Indomitable-Linda-Perry-2.jpg"
+        },
+        {
+          "headline": "The Tallis Scholars Premiere Matthew Martin's Septem Gaudia in New York",
+          "source": "Sequenza21",
+          "byline": "Christian Carey",
+          "date": "Dec 20",
+          "url": "https://www.sequenza21.com/2026/12/the-tallis-scholars-at-st-marys-concert-review-2/"
+        },
+        {
+          "headline": "Singapore Hardcore Band Sicario47 Recorded Its EP at Home to Avoid Studio Costs",
+          "source": "No Echo",
+          "byline": "Carlos Ramirez",
+          "date": "Dec 23",
+          "url": "https://www.noecho.net/features/sicario47-singapore-hardcore-band-interview"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "The New Deal Paid a Thousand Artists to Draw America's Antiques",
+          "source": "Apollo Magazine",
+          "byline": "Eve M. Kahn",
+          "date": "Dec 19",
+          "url": "https://apollo-magazine.com/index-american-design-drawings-new-deal-great-depression/"
+        },
+        {
+          "headline": "A 1946 Cleveland Air Racer Is Being Rebuilt From Its Surviving Center Fuselage",
+          "source": "Vintage Aviation News",
+          "byline": "Kevin Wilkins",
+          "date": "Dec 13",
+          "url": "https://vintageaviationnews.com/restorations/from-clevelands-pylons-to-the-restoration-shop-the-story-of-lucky-gallon.html",
+          "image": "https://vintageaviationnews.com/wp-content/uploads/Cook-Cleland-racing-Lucky-Gallon-in-1946.jpg"
+        },
+        {
+          "headline": "A Motorcycle Restorer Sets a Deadline So the Project Gets Finished",
+          "source": "Motorcycle Classics",
+          "byline": "Mark Mederski",
+          "date": "Dec 14",
+          "url": "https://www.motorcycleclassics.com/classic-motorcycle-repair/restoration-timeline-zm0z27jfzawar/"
+        },
+        {
+          "headline": "A 1940 Monroe Calculator Comes Back From eBay, Short of Its Reset Gears",
+          "source": "Andrew Dorey",
+          "byline": "Andrew Dorey",
+          "date": "Nov 16, 2025",
+          "evergreen": true,
+          "url": "https://andrewdorey.com/post/monroe-l-200x-mechanical-calculator"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Letters From 1888 to 1947 Follow a Sicilian Couple From Licata to Lawrence, Massachusetts",
+          "source": "Notre Dame Rare Books and Special Collections",
+          "byline": "Ruben Celani",
+          "date": "Dec 14",
+          "url": "https://sites.nd.edu/rbsc/from-sicily-to-america-migration-struggles-through-an-archival-lens/"
+        },
+        {
+          "headline": "A WWI Identification Card in Swansea Leads a Man to His Austrian-Born Ancestor",
+          "source": "Archives Wales",
+          "date": "Dec 9",
+          "url": "https://archives.wales/2026/12/09/a-photograph-a-forgotten-ancestor-and-one-mans-journey-to-discover-his-roots/"
+        },
+        {
+          "headline": "The Antiquarian Society's Catalogue Finds 9 Records Under Haudenosaunee and 351 Under Iroquois",
+          "source": "Past is Present",
+          "byline": "Eyessăhhawi Jones",
+          "date": "Dec 23",
+          "url": "https://pastispresent.org/2026/good-sources/archival-access-metadata-and-the-systematic-preservation-of-traditional-transgression/"
+        },
+        {
+          "headline": "Kansas's Spencer Library Opens Its Copy of Tolkien's Father Christmas Letters",
+          "source": "Kenneth Spencer Research Library",
+          "byline": "Meredith Phares",
+          "date": "Dec 22",
+          "url": "https://blogs.lib.ku.edu/spencer/the-magic-of-classic-childrens-books-before-middle-earth-tolkien-was-father-christmas/",
+          "image": "https://blogs.lib.ku.edu/spencer/wp-content/uploads/2026/12/Children-D55_envelope-1933-1024x668.jpg"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Nathan Fielder's Documentary Films Elizabeth Holmes in Her Last 34 Days Before Prison",
+          "source": "DMovies",
+          "byline": "Romey Norton",
+          "date": "Dec 21",
+          "url": "https://dmovies.org/2026/12/21/you-can-see-everything/",
+          "image": "https://dmovies.org/wp-content/uploads/2026/12/YouCanSeeEverything1-800450.jpg"
+        },
+        {
+          "headline": "A Malayalam Debut at the Kerala Festival Strains Its Three Linked Stories",
+          "source": "Asian Movie Pulse",
+          "byline": "Igor Kaj",
+          "date": "Dec 22",
+          "url": "https://asianmoviepulse.com/2026/12/domestic-circus-2026-by-ajmal-hamsa-film-analysis/"
+        },
+        {
+          "headline": "An Argentine Critic Argues Eastwood's Politics Kept Some Critics From Seeing His Humanism",
+          "source": "OtrosCines",
+          "byline": "Diego Batlle",
+          "date": "Dec 22",
+          "url": "https://www.otroscines.com/post/clint-eastwood-1930-2026-gracias-maestro-adios-al-ultimo-clasico-de-hollywood"
+        },
+        {
+          "headline": "A Malmö Projectionist Who Learned From His Father Runs Dune: Part Three in 70mm",
+          "source": "in70mm.com",
+          "byline": "Thomas Hauerslev",
+          "evergreen": true,
+          "url": "https://www.in70mm.com/country/sweden/patrik/index.htm"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 22, 2026",
     "hero": {
       "headline": "Laurie Simmons and Eve Biddle Compare Notes on Work That Moves Between Photography and Sculpture",
