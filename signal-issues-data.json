@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 24, 2026",
+    "hero": {
+      "headline": "A Charlie Brown Christmas Set a Child's Seasonal Sadness Against West Coast Cool",
+      "dek": "In a Hall of Fame essay on Vince Guaraldi's 1965 soundtrack, John-Paul Shiver argues the record lasts because it sets a child's seasonal sadness against West Coast cool jazz. He places Guaraldi as a San Francisco pianist who came up in Cal Tjader's groups of the 1950s, traces his turn to bossa nova back to Black Orpheus (1959) and the music of Jobim and Bonfa, and recalls that CBS executives disliked the special's slow pace and simple animation before critics praised the broadcast.",
+      "byline": "By John-Paul Shiver · Treble",
+      "category": "sound-vinyl",
+      "image": "https://www.treblezine.com/wp-content/uploads/2026/12/charlie-brown-christmas.jpg",
+      "url": "https://www.treblezine.com/vince-guaraldi-a-charlie-brown-christmas-hall-of-fame-review/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "PUP Architects Build a Movable Timber Cabin in South Devon",
+          "source": "Architecture Today",
+          "byline": "Nelly Greig",
+          "date": "Dec 18",
+          "url": "https://architecturetoday.co.uk/pup-architects-ringmore-cabin",
+          "image": "https://atlive-wp.s3.eu-west-2.amazonaws.com/wp-content/uploads/Ringmore-Cabin-Pup-Architects-London-Architects-Devon%C2%A9Rory-Gaylor-7.jpg"
+        },
+        {
+          "headline": "How Concrete Poetry Went From Radical Break to Established Niche",
+          "source": "MAK Blog",
+          "byline": "Tania Ørum and Kamilla Jørgensen",
+          "date": "Dec 22",
+          "url": "https://blog.mak.at/vom-radikalen-bruch-zur-etablierten-nische/"
+        },
+        {
+          "headline": "How the Leathersellers Kept St Helen Place Intact for Five Centuries",
+          "source": "ianVisits",
+          "evergreen": true,
+          "url": "https://www.ianvisits.co.uk/articles/londons-alleys-st-helen-place-bishopsgate-ec3-92996/"
+        },
+        {
+          "headline": "An 18-Seat Chelsea Bar Built Entirely From USM Modular Furniture",
+          "source": "SURFACE",
+          "byline": "Sofia Quintero",
+          "date": "Nov 13",
+          "url": "https://www.surfacemag.com/articles/a-look-at-vvs-cocktail-room-the-bar-built-entirely-from-usm-modular-furniture/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Robert Obier Builds Relics of the Future From Wood, Metal and 3D Prints",
+          "source": "Interlocutor Magazine",
+          "byline": "Isabel Hou",
+          "date": "Dec 24",
+          "url": "https://interlocutorinterviews.com/robert-obier-interview/"
+        },
+        {
+          "headline": "Selma Selman Builds a Bergamo Show Around a 1993 Family Photograph",
+          "source": "Flash Art",
+          "byline": "Michela Ceruti",
+          "date": "Dec 21",
+          "url": "https://flash---art.com/article/selma-selman/",
+          "image": "https://flash---art.com/wp-content/uploads/2026/12/GAMeC_Selman_Ph.-Nicola-Gnesi-Studio_DSCF6208-1-1024x768.jpg"
+        },
+        {
+          "headline": "The Curator of Schmuck 2027 on a Thousand Applications and the Return of the Gemstone",
+          "source": "Klimt02",
+          "byline": "Julie Metzdorf",
+          "date": "Dec 22",
+          "url": "https://klimt02.net/forum/interviews/ute-eitzenhofer-curator-schmuckmunchen-2027-interviewed-julie-metzdorf"
+        },
+        {
+          "headline": "A Navajo Weaver Renders a 1967 Voltage Regulator Chip in Wool",
+          "source": "Ken Shirriff's blog",
+          "byline": "Ken Shirriff",
+          "evergreen": true,
+          "url": "https://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Chris Stassy on Four Decks, Nineties Classics and Changing His Name",
+          "source": "Resident Advisor",
+          "byline": "Gabriel Szatan",
+          "date": "Dec 22",
+          "url": "https://ra.co/features/4537"
+        },
+        {
+          "headline": "Frank C. Stanley's Edison Cylinder of A Hundred Fathoms Deep, Transferred and Annotated",
+          "source": "Tinfoil.com",
+          "evergreen": true,
+          "url": "https://tinfoil.com/cm-9809.htm"
+        },
+        {
+          "headline": "Two Archival Sets Follow Jimmy Giuffre Toward Free Improvisation and Toshiko Akiyoshi From Tokyo to Newport",
+          "source": "Jazz Journal",
+          "byline": "Matthew Wright",
+          "date": "Dec 22",
+          "url": "https://jazzjournal.co.uk/2026/12/22/reviewed-jimmy-giuffre-toshiko-akiyoshi/",
+          "image": "https://jazzjournal.co.uk/wp-content/uploads/2026/12/Jimmy-Giuffre-cl-Bob-Brookmeyer-vtb-Jim-Hall-elg.webp"
+        },
+        {
+          "headline": "Belgrade Math Rock Band IKAD! Maps a DIY Scene That Has Lost Its Venues",
+          "source": "IDIOTEQ",
+          "byline": "Karol Kamiński",
+          "date": "Dec 15",
+          "url": "https://idioteq.com/belgrade-math-rock-ikad/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Bangkok Collector Who Calls Himself a Keeper Puts Nine Reigns on Show",
+          "source": "The Nation Thailand",
+          "byline": "Nongluck Ajanapanya",
+          "date": "Dec 24",
+          "url": "https://www.nationthailand.com/life/art-culture/40074966",
+          "image": "https://media.nationthailand.com/uploads/images/md/2026/12/Ko956gSITt0xSjeSw1BJ.webp"
+        },
+        {
+          "headline": "Testing an Unofficial Mountain Lion Port on Old PowerPC Macs",
+          "source": "Low End Mac",
+          "byline": "Mark Sokolovsky",
+          "date": "Dec 18",
+          "url": "https://lowendmac.com/2026/is-this-os-x-mountain-lion-for-powerpc-macs/"
+        },
+        {
+          "headline": "What a Season of Interviews About Belongings Taught Its Writer",
+          "source": "An Object Story",
+          "byline": "Preeti Varma",
+          "date": "Dec 21",
+          "url": "https://anobjectstory.substack.com/p/what-objects-have-taught-me"
+        },
+        {
+          "headline": "Six Years Restoring a Lancia 2000 HF Coupé Found in a Dead Neighbour's Lockup",
+          "source": "Classic Driver",
+          "byline": "Alex Easthope",
+          "date": "Dec 13, 2019",
+          "evergreen": true,
+          "url": "https://www.classicdriver.com/en/article/cars/hilarity-and-heartache-lancia-ownership-robin-mann"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Sketches From 1971 of a Lost Colonial Church in Yucatán Turn Up in the Farriss Papers",
+          "source": "American Philosophical Society",
+          "byline": "Fabián A. Olán",
+          "date": "Dec 21",
+          "url": "https://www.amphilsoc.org/news/unexpected-discovery-nancy-m-farriss-papers-sketches-colonial-church-kisil"
+        },
+        {
+          "headline": "How an Edison Executive Lit and Spun His Children's Christmas Tree in 1884",
+          "source": "History's Newsstand",
+          "byline": "GuyHeilenman",
+          "date": "Dec 24",
+          "url": "https://blog.rarenewspapers.com/christmas-eve-new-york-city-1884-putting-the-light-in-childrens-delight/"
+        },
+        {
+          "headline": "The Poems Vagaland Wrote Into His Wife's Christmas Cards Each Year",
+          "source": "Shetland Museum and Archives",
+          "byline": "Amber Paton",
+          "date": "Dec 17",
+          "url": "https://www.shetlandmuseumandarchives.org.uk/blog/vagaland-at-christmas",
+          "image": "https://www.shetlandmuseumandarchives.org.uk/site/assets/files/7439/vagaland_2-1.jpg"
+        },
+        {
+          "headline": "A National Library of Ireland Attendant Looks Back on Nearly Forty Years",
+          "source": "National Library of Ireland",
+          "date": "Dec 11",
+          "url": "https://www.nli.ie/news-stories/stories/meet-staff-liam-murphy"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Pawlikowski's Fatherland Follows Thomas and Erika Mann Through Ruined Postwar Germany",
+          "source": "Micropsia",
+          "byline": "Diego Lerer",
+          "date": "Dec 22",
+          "url": "https://www.micropsiacine.com/2026/12/estrenos-online-critica-de-tierra-de-mi-padre-fatherland-de-pawel-pawlikowski-mubi/"
+        },
+        {
+          "headline": "Markus Schleinzer's Rose Casts Sandra Hüller as a Veteran Passing as a Man After the Thirty Years' War",
+          "source": "In Review Online",
+          "byline": "Robert Stinner",
+          "date": "Dec 23",
+          "url": "https://inreviewonline.com/2026/12/23/rose-schleinzer-review/"
+        },
+        {
+          "headline": "Reconstructing Murnau's Lost Debut Der Knabe in Blau From 35 Nitrate Frames",
+          "source": "WeimarCinema.org",
+          "byline": "Ian Roberts",
+          "evergreen": true,
+          "url": "https://weimarcinema.org/essay/roberts"
+        },
+        {
+          "headline": "Lattuada's Late Film Così Come Sei Mourns Classical Beauty Through Mastroianni's Unease",
+          "source": "Quinlan",
+          "byline": "Massimiliano Schiavoni",
+          "date": "Dec 24",
+          "url": "https://quinlan.it/2026/12/24/cosi-come-sei/",
+          "image": "https://quinlan.it/upload/images/2026/12/cosi-come-sei-1978-alberto-lattuada-recensione-932x460.webp"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 23, 2026",
     "hero": {
       "headline": "A Filmmaker Reads Morvern Callar Through a Friendship That Was Never Returned",
