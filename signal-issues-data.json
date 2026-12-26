@@ -1,5 +1,203 @@
 [
   {
+    "dateLabel": "December 25, 2026",
+    "hero": {
+      "headline": "Nina Katchadourian Spent Eleven Years Making Art From Her Airplane Seat With Only a Phone",
+      "dek": "Blake Andrews reviews Seat Assignment, Nina Katchadourian's 352-page book of airplane photographs made on her cellphone from 2010 until the pandemic stopped the project in 2021. Working under a rule to make art only from what was at hand, she staged small surreal scenes on in-flight magazine pages with straws, ice and food scraps, used her seat-belt buckle as a mirror, and shot twenty Lavatory Self-Portraits in the Flemish Style. Andrews finds it more inventive than earlier airplane pictures by Eggleston and Winogrand.",
+      "byline": "By Blake Andrews · Collector Daily",
+      "category": "craft",
+      "image": "https://collectordaily.com/wp-content/uploads/2026/12/IMG_6273.jpeg",
+      "url": "https://collectordaily.com/nina-katchadourian-seat-assignment/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "An Architect on What a School Custodian Saw That the Design Team Missed",
+          "source": "Common Edge",
+          "byline": "Chad D. Reineke",
+          "date": "Dec 22",
+          "url": "https://commonedge.org/what-do-designers-owe-the-rest-of-us/",
+          "image": "https://commonedge.org/wp-content/uploads/2026/12/What-Do-Designers-Owe-the-Rest-of-Us-1500x938.png"
+        },
+        {
+          "headline": "Luigi Prestinenza Puglisi Says a New School's Fake Baroque Face in Scicli Dodges the Job of Architecture",
+          "source": "Artribune",
+          "byline": "Luigi Prestinenza Puglisi",
+          "date": "Dec 23",
+          "url": "https://www.artribune.com/progettazione/architettura/2026/12/architettura-scicli-opionioni/"
+        },
+        {
+          "headline": "The Editor of Denmark's Arkitekten Asks Why Copenhagen Keeps Tearing Down Good Postwar Buildings",
+          "source": "Arkitekten",
+          "byline": "Albert Algreen-Petersen",
+          "date": "Dec 7",
+          "url": "https://arkitektforeningen.dk/arkitekten/preserve-more-explain-less-bevar-mere-forklar-mindre/"
+        },
+        {
+          "headline": "How the iPhone X's Swipe Gestures Replaced the Home Button, and Why They Still Work",
+          "source": "Unsung",
+          "byline": "Marcin Wichary",
+          "date": "Dec 22",
+          "url": "https://unsung.aresluna.org/unsung-heroes-iphone-xs-gestural-system/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Rijksmuseum Curator Traces Two Centuries of How the Museum Chose and Changed Its Picture Frames",
+          "source": "The Frame Blog",
+          "byline": "Josephina de Fouw",
+          "date": "Dec 13",
+          "url": "https://theframeblog.com/2026/12/13/frames-and-framing-at-the-rijksmuseum-1800-2025-part-i-from-1800-to-2000/"
+        },
+        {
+          "headline": "Zachary Collopy's Ceramics in Houston Respond to the Great Miami River and the Life Around It",
+          "source": "Glasstire",
+          "byline": "Doug Welsh",
+          "date": "Dec 22",
+          "url": "https://glasstire.com/2026/12/22/review-mirror-in-the-valley-zachary-collopy-at-stinson-house-houston/",
+          "image": "https://glasstire.com/wp-content/uploads/2026/12/FEATURE_collopy.jpg"
+        },
+        {
+          "headline": "Photographer Pino Musi on Why Richard Avedon's White Backgrounds Stand Between a Sitter and Their Image",
+          "source": "Doppiozero",
+          "byline": "Pino Musi",
+          "date": "Dec 23",
+          "url": "https://www.doppiozero.com/il-bianco-essenziale-di-richard-avedon"
+        },
+        {
+          "headline": "Eduardo Chillida and His Painter Brother Gonzalo Share a Show at the Family Farmhouse Museum",
+          "source": "El Cultural",
+          "byline": "Peio Aguirre",
+          "date": "Dec 24",
+          "url": "https://www.elespanol.com/el-cultural/arte/20261224/lugar-encuentro-hermanos-eduardo-gonzalo-chillida-caserio-familiar/1003744488666_0.html"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "How the Band Helga's Debut Album Grew From Solo Demos Into a Record Made Remotely",
+          "source": "Scene Point Blank",
+          "byline": "Robert Miklos",
+          "date": "Dec 6",
+          "url": "https://www.scenepointblank.com/features/interviews/helga/"
+        },
+        {
+          "headline": "Mark DeVoto Separates the Music That Builds Slow Dread From the Music That Only Makes You Jump",
+          "source": "The Boston Musical Intelligencer",
+          "byline": "Mark DeVoto",
+          "date": "Dec 19",
+          "url": "https://classical-scene.com/2026/12/19/scary-moments-in-music/"
+        },
+        {
+          "headline": "Why the Yamaha Electone Organ Is the Best Instrument for Christmas Music",
+          "source": "CDM",
+          "byline": "Peter Kirn",
+          "date": "Dec 24",
+          "url": "https://cdm.link/a-very-electone-xmas/",
+          "image": "https://cdm.link/app/uploads/2026/12/electone-cover.jpg"
+        },
+        {
+          "headline": "How a 1951 Computer Played Jingle Bells, and How Museums Recovered the Program From Paper Tape",
+          "source": "Computer History Museum",
+          "byline": "Guy Fedorkow and David C. Brock",
+          "evergreen": true,
+          "url": "https://computerhistory.org/blog/jingle-bits-auditory-maintenance-whirlwind-holiday-songs-the-dawn-of-computer-music/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Readers Pool What They Know to Count the Surviving Silver Siege of Fort Erie Medals",
+          "source": "The E-Sylum",
+          "date": "Dec 20",
+          "url": "https://www.coinbooks.org/v29/esylum_v29n51.html#article7"
+        },
+        {
+          "headline": "A Collector of Fifty Years Finds His Two Matching Galba Coins Are Not the Same Coin After All",
+          "source": "CoinWeek",
+          "byline": "Steve Benner",
+          "date": "Dec 22",
+          "url": "https://coinweek.com/after-50-years-of-collecting-two-roman-coins-made-me-look-again/",
+          "image": "https://coinweek.com/wp-content/uploads/2026/12/Benner-x.webp"
+        },
+        {
+          "headline": "One of About 80 Surviving 1960 Chrysler 300-F Convertibles, and the Collector Who Has Kept It Since 2010",
+          "source": "Old Cars Weekly",
+          "byline": "Al Rogers",
+          "date": "Dec 21",
+          "url": "https://www.oldcarsweekly.com/1960-chrysler-300f-convertible-ken-nagle-letter-series"
+        },
+        {
+          "headline": "A Collector Rescues Battered Prewar Lionel Stations and Rebuilds One as Santa's Workshop",
+          "source": "Train Collectors Association",
+          "byline": "Frank Termini",
+          "evergreen": true,
+          "url": "https://www.tcatrains.org/etrain/lionel-124-city-stations-santas-workshop/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Two County Police Forces and One Missing Novelist: Berkshire's Records on Agatha Christie's 1926 Disappearance",
+          "source": "Royal Berkshire Archives",
+          "byline": "Hannah Pomeroy",
+          "date": "Dec 1",
+          "url": "https://www.royalberkshirearchives.org.uk/blog/missing",
+          "image": "https://www.royalberkshirearchives.org.uk/wp-content/uploads/2026/12/Berkshire-Surrey-border-720x487.jpg"
+        },
+        {
+          "headline": "How New York Sent Its Mail Through Underground Pneumatic Tubes, and Why the System Shut in 1953",
+          "source": "NYC Department of Records",
+          "byline": "Lauren Gilbert",
+          "date": "Dec 22",
+          "url": "https://www.archives.nyc/blog/2026/12/22/underground-mail-delivery-the-rise-and-fall-of-nycs-pneumatic-tubes"
+        },
+        {
+          "headline": "Sussex Mummers and the Tipteerers Who Toured Pubs at Christmas, Told Through the County Record Office",
+          "source": "West Sussex Record Office",
+          "byline": "Victoria Evans",
+          "date": "Dec 17",
+          "url": "https://westsussexrecordofficeblog.com/2026/12/17/a-sussex-christmas-tradition-mummers-plays-and-tipteerers/"
+        },
+        {
+          "headline": "Worcestershire's Archive Opens Its Christmas Holdings, From 1865 Cards to a 1916 Infirmary Ward Party",
+          "source": "Worcestershire Archive and Archaeology Service",
+          "byline": "Carol Wood",
+          "date": "Dec 21",
+          "url": "https://www.explorethepast.co.uk/2026/12/discovering-christmas-in-the-archives/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "A Dutch Critic Argues Clint Eastwood's Tough-Guy Image Was Always Undercut by Its Contradictions",
+          "source": "Filmkrant",
+          "byline": "Ronald Rovers",
+          "date": "Dec 23",
+          "url": "https://filmkrant.nl/necrologie/clint-eastwood-1930-2026/"
+        },
+        {
+          "headline": "UCLA's Film Archive Finds Moviegoing Worldwide in the Hearst Newsreels, From Rome's First Drive-In to Cinerama in Bangkok",
+          "source": "UCLA Film & Television Archive",
+          "byline": "Gillian Gee",
+          "date": "Dec 22",
+          "url": "https://cinema.ucla.edu/blog/lets-all-go-to-the-movies-theatergoing-in-the-hearst-newsreels/"
+        },
+        {
+          "headline": "Anthony Chen's We Are All Strangers Closes His Singapore Trilogy With Family as a Means of Survival",
+          "source": "taz",
+          "byline": "Tobias Obermeier",
+          "date": "Dec 22",
+          "url": "https://taz.de/Spielfilm-We-Are-All-Strangers/!6240232/"
+        },
+        {
+          "headline": "Arrow's 4K Disc of Logan's Run Earns a Perfect Picture Score",
+          "source": "DoBlu",
+          "byline": "Matt Paprocki",
+          "date": "Dec 22",
+          "url": "https://www.doblu.com/2026/12/22/logans-run-4k-uhd-review/",
+          "image": "https://www.doblu.com/wp-content/uploads/2026/12/C-Users-barry-Desktop-4K-Screens-Logans-Run-.mkv_snapshot_01.52.32.080-1920x1080.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 24, 2026",
     "hero": {
       "headline": "A Charlie Brown Christmas Set a Child's Seasonal Sadness Against West Coast Cool",
