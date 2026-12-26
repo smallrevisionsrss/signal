@@ -1,5 +1,198 @@
 [
   {
+    "dateLabel": "December 26, 2026",
+    "hero": {
+      "headline": "Walking the Route of Brooklyn's Planned Interborough Express With a Planner",
+      "dek": "Jasmine Liu walks the planned route of the Interborough Express, the MTA's proposed Brooklyn and Queens rail line, with urban planner Moses Gates, starting a few blocks from a future station site. Gates reads the mixed-use streetscape of shops, clinics and walk-up apartments and talks through how zoning might change around the line. Liu sets the MTA's official forecasts for the project against the litter, barriers and broken pavement she meets on the sidewalk, and asks what would keep the neighbourhood's character once the trains arrive.",
+      "byline": "By Jasmine Liu · Urban Omnibus",
+      "category": "design-arch",
+      "image": "https://urbanomnibus.net/wp-content/uploads/sites/2/2026/12/Hero.jpg",
+      "url": "https://urbanomnibus.net/2026/12/sidestepping-into-the-future/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "A Lisbon Architect Argues the Housing Crisis Is About How People Live, Not Just How Many Homes",
+          "source": "Il Giornale dell'Architettura",
+          "byline": "Pedro Campos Costa",
+          "date": "Dec 23",
+          "url": "https://ilgiornaledellarchitettura.com/2026/12/23/in-crisi-non-e-la-casa-ma-lidea-dellabitare/",
+          "image": "https://ilgiornaledellarchitettura.com/wp-content/uploads/2026/12/lisbona-tende.jpg"
+        },
+        {
+          "headline": "How Blackpool's Illuminations Are Designed, Moulded and Lit",
+          "source": "MoDiP",
+          "byline": "Joy Fountain",
+          "date": "Dec 16",
+          "url": "https://www.modip.ac.uk/blog/2026/12/its-blackpool-illuminations-ere"
+        },
+        {
+          "headline": "Bremen's 1965 Chapel at St. Petri Cathedral Has Been Demolished",
+          "source": "moderneREGIONAL",
+          "byline": "Karin Berkemann",
+          "date": "Dec 24",
+          "url": "https://www.moderne-regional.de/bremen-st-petri-domkapelle-abgerissen/"
+        },
+        {
+          "headline": "Gothenburg's Jubileumsparken Was Designed by Trial and Error",
+          "source": "Bauwelt",
+          "byline": "Anders Kling",
+          "evergreen": true,
+          "url": "https://www.bauwelt.de/rubriken/bauten/der-widerspenstige-cousin-4466723.html"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "A Group Show at CCA Andratx Takes Its Title From a House Full of Birds",
+          "source": "Artishock Revista",
+          "byline": "Susana Cabrera",
+          "date": "Dec 22",
+          "url": "https://artishockrevista.com/2026/12/22/la-casa-llena-de-pajaros-y-la-cabeza-sin-barrer/"
+        },
+        {
+          "headline": "Conserving the Community Needlepoint That Has Hung in Chesham Since 1974",
+          "source": "Zenzie Tinker Conservation",
+          "date": "Dec 9",
+          "url": "https://www.zenzietinker.co.uk/chesham-town-tapestry/",
+          "image": "https://www.zenzietinker.co.uk/wp-content/uploads/2026/11/20_Insitu.webp"
+        },
+        {
+          "headline": "Thero Makepe on Tracing His Family's Exile and Resistance Across Botswana and South Africa",
+          "source": "PhMuseum",
+          "date": "Dec 22",
+          "url": "https://phmuseum.com/news/a-radical-history-of-repair-and-liberation-thero-makepe-on-we-didnt-choose-to-be-born-here"
+        },
+        {
+          "headline": "Kalel Koven Argues Photography Should Not Have to Justify Itself Through Its Subject",
+          "source": "IN FRAME",
+          "byline": "Kalel Koven",
+          "date": "Dec 1",
+          "url": "https://inframe.fr/does-photography-need-to-justify-its-existence/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Tony Fletcher Revisits the Years UK Punk Turned Pop, From the Fanzine He Started at Thirteen",
+          "source": "Chronogram",
+          "byline": "Peter Aaron",
+          "date": "Dec 1",
+          "url": "https://www.chronogram.com/arts/music/tony-fletcher-pow-uk-punk/"
+        },
+        {
+          "headline": "Uruguay Made Candombe a National Symbol While Its Afro-Uruguayan Keepers Stayed Poor",
+          "source": "Afropop Worldwide",
+          "byline": "Mariana Giacobbe",
+          "date": "Dec 23",
+          "url": "https://www.afropop.org/articles/the-politics-of-candombe"
+        },
+        {
+          "headline": "Clint Eastwood's Other Career Runs From Oakland Jazz Piano to the Unforgiven Score",
+          "source": "Limelight",
+          "byline": "Jason Blake",
+          "date": "Dec 24",
+          "url": "https://limelight-arts.com.au/features/clint-eastwood-the-music-behind-the-man/",
+          "image": "https://limelight-arts.com.au/wp-content/uploads/2026/12/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg"
+        },
+        {
+          "headline": "A Denver Hi-Fi Shop Turned Itself Into a Japanese Listening Cafe for Two Nights",
+          "source": "Stereophile",
+          "byline": "Bill Leebens",
+          "date": "Dec 23",
+          "url": "https://www.stereophile.com/content/re-tales-72-kissa-denvers-aural-hifi"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Flag-Holding Country Store Santa Opens a Short History of the American Santa Claus",
+          "source": "Kovels Antique Trader",
+          "byline": "Elizabeth Heineman",
+          "date": "Dec 22",
+          "url": "https://www.antiquetrader.com/collectors-notebook-all-american-santa",
+          "image": "https://www.antiquetrader.com/uploads/2026/12/Untitled-2-1.jpg"
+        },
+        {
+          "headline": "Revs Institute Fires Up Its 1939 Mercedes-Benz W154 for the First Time in Over a Decade",
+          "source": "Revs Institute",
+          "date": "Dec 17",
+          "url": "https://revsinstitute.org/blog/starting-a-grand-prix-titan"
+        },
+        {
+          "headline": "Restoring the Hazeltine Terminal From the Cover of Kraftwerk's Computer World",
+          "source": "The Byte Attic",
+          "date": "Nov 1",
+          "url": "https://www.thebyteattic.com/2026/11/kraftwerks-seminal-terminal-photo-essay.html"
+        },
+        {
+          "headline": "Fixing a Homebrew Sord M5 Cartridge Board So It Can Run 16K ROMs",
+          "source": "Leaded Solder",
+          "evergreen": true,
+          "url": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "The Pictorial Dictionary a Deaf Welsh Girl Drew in 1843",
+          "source": "The National Library of Wales",
+          "byline": "Emma Towner",
+          "date": "Dec 18",
+          "url": "https://www.library.wales/news/article/eliza-pughe"
+        },
+        {
+          "headline": "Caxton's Golden Legend and the Medieval Tale That Sodomites Died the Night Christ Was Born",
+          "source": "The Collation",
+          "byline": "Lee Cotman",
+          "date": "Dec 22",
+          "url": "https://www.folger.edu/blogs/collation/dede-extynte-caxtons-queer-christmas-legend/"
+        },
+        {
+          "headline": "A British Suffragette Sash Turns Up at an Ocean Grove Op Shop",
+          "source": "State Library Victoria",
+          "date": "Dec 17",
+          "url": "https://www.slv.vic.gov.au/stories/suffragette-sash-state-collection"
+        },
+        {
+          "headline": "A Fourteen Year Old Diarist Spends December 1889 in Paris Through the Russian Flu",
+          "source": "Massachusetts Historical Society",
+          "byline": "Susan Martin",
+          "date": "Dec 22",
+          "url": "https://www.masshist.org/beehiveblog/2026/12/the-diaries-of-henrietta-maria-schroeder-stout-part-ix/",
+          "image": "https://www.masshist.org/beehiveblog/wp-content/uploads/2026/12/henrietta19-1024x759.jpg"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Robert Eggers' Werwulf Finds Its Horror in Honest Peasant Misery",
+          "source": "FANGORIA",
+          "byline": "Harmony Colangelo",
+          "date": "Dec 23",
+          "url": "https://www.fangoria.com/werwulf-review/"
+        },
+        {
+          "headline": "How Spielberg's Disclosure Day Borrows From Decades of UFO Documentaries",
+          "source": "POV Magazine",
+          "byline": "Victor Stiff",
+          "date": "Dec 21",
+          "url": "https://povmagazine.com/disclosure-day-and-documentaries/",
+          "image": "https://povmagazine.com/wp-content/uploads/2026/12/Disclosure_Day1.jpg"
+        },
+        {
+          "headline": "Dolores Rice's Irish Short Fat Traces an Eating Disorder Back to Childhood Trauma",
+          "source": "High on Films",
+          "byline": "Monish Upadhyay",
+          "date": "Dec 23",
+          "url": "https://www.highonfilms.com/fat-2026-short-film-review/"
+        },
+        {
+          "headline": "A Retrospective Revisits the Six Features of Argentine Director María Luisa Bemberg",
+          "source": "FILMDIENST",
+          "byline": "Annette Brauerhoch",
+          "evergreen": true,
+          "url": "https://www.filmdienst.de/artikel/83613/maria-luisa-bemberg-retrospektive"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 25, 2026",
     "hero": {
       "headline": "Nina Katchadourian Spent Eleven Years Making Art From Her Airplane Seat With Only a Phone",
