@@ -1,5 +1,202 @@
 [
   {
+    "dateLabel": "December 27, 2026",
+    "hero": {
+      "headline": "The Rita Zimmerer Papers Show Why Sunsoft Dropped Ufouria and Mr. Gimmick in America",
+      "dek": "The Video Game History Foundation's largest collection is nearly 10,000 pages from Rita Zimmerer, who joined Sunsoft of America in 1989 and became its general manager. Running from roughly 1989 to 1999, it holds memos, design documents and about 900 pages of Academy of Interactive Arts & Sciences board minutes. Phil Salvador reads them to show how a 1989 overstock of Fester's Quest and Blaster Master pushed Sunsoft toward cost controls and licences such as Looney Tunes, and why Ufouria and Mr. Gimmick were dropped for business reasons.",
+      "byline": "By Phil Salvador · Video Game History Foundation",
+      "category": "collecting",
+      "image": "https://gamehistory.org/wp-content/uploads/2026/12/Rita-Zimmerer-at-unidentified-event-e1797491728781.jpg",
+      "url": "https://gamehistory.org/introducing-the-rita-zimmerer-papers/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "A Sao Paulo Kitchen Laid in Broken-Tile Caquinho Mosaic and Cobogo Blocks",
+          "source": "Azure",
+          "byline": "Bianca Weeko Martin",
+          "date": "Dec 25",
+          "url": "https://www.azuremagazine.com/article/in-sao-paulo-a-kitchen-revives-ceramic-traditions/",
+          "image": "https://www.azuremagazine.com/wp-content/uploads/2026/12/Azure-Cota760-Caquinho-hero.jpg"
+        },
+        {
+          "headline": "Color-Tone Originals, a Black-Owned Christmas Card Maker of the 1950s",
+          "source": "The Henry Ford",
+          "byline": "Andy Stupperich",
+          "date": "Dec 2",
+          "url": "https://www.thehenryford.org/collections/explore/articles/color-tone-christmas"
+        },
+        {
+          "headline": "Restoring a 1911 Frank Delos Wolfe Craftsman House in Palo Alto",
+          "source": "Fine Homebuilding",
+          "byline": "Brian D. Coleman",
+          "evergreen": true,
+          "url": "https://www.finehomebuilding.com/2026/12/23/arts-crafts-in-palo-alto"
+        },
+        {
+          "headline": "Duke Engineering Students Rebuild a Consumer Reports Lipstick Tester From the Archive",
+          "source": "The Devil's Tale",
+          "byline": "Joshua Larkin Rowley",
+          "date": "Dec 21",
+          "url": "https://blogs.library.duke.edu/rubenstein/2026/12/21/rare-books-to-rigorous-rouge/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Visiting the Quiltmakers of Gee's Bend and Asking Who Will Carry It On",
+          "source": "Huck",
+          "byline": "Jack Burke",
+          "date": "Dec 22",
+          "url": "https://www.huckmag.com/article/quilting-past-present-women-gees-bend-alabama"
+        },
+        {
+          "headline": "Lina Lapelyte on Her Singing Installation of 400,000 Wooden Cubes at Hamburger Bahnhof",
+          "source": "Sculpture",
+          "byline": "Robert Preece",
+          "date": "Dec 22",
+          "url": "https://sculpturemagazine.art/the-power-of-small-moments-a-conversation-with-lina-lapelyte/",
+          "image": "https://sculpturemagazine.art/wp-content/uploads/2026/12/1-LL-install-scaled.jpg"
+        },
+        {
+          "headline": "Mayumi Suzuki Completes Her Photographic Work on the Tsunami That Took Her Parents",
+          "source": "Conscientious Photography Magazine",
+          "byline": "Jörg Colberg",
+          "date": "Dec 20",
+          "url": "https://cphmag.com/the-tides-gift/"
+        },
+        {
+          "headline": "Valentina Karga Stitches Cars, Climate and Fascism Together at the Klocker Museum",
+          "source": "Berlin Art Link",
+          "byline": "Carolin Kralapp",
+          "date": "Dec 22",
+          "url": "https://www.berlinartlink.com/2026/12/22/valentina-karga-klocker-museum-exhibition-review/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Book of Flyers and Clippings Traces How Cleveland's Speak in Tongues Was Closed Down",
+          "source": "The Big Takeover",
+          "byline": "James Broscheid",
+          "date": "Dec 26",
+          "url": "https://bigtakeover.com/books/where-shit-happened-the-paper-trail-to-speak-in-tongues-by-john-delzoppo-pave-the-ocean"
+        },
+        {
+          "headline": "Composer Daron Hagen Argues That Memory Works Like a Score, Not a Recording",
+          "source": "Daron Hagen",
+          "byline": "Daron Hagen",
+          "date": "Dec 23",
+          "url": "https://www.daronhagen.com/essays/2026/12/23/on-lots-wifes-lot"
+        },
+        {
+          "headline": "SUSS Guitarist Bob Holmes Records His Dobro Through an Earbud Taped to Its Body",
+          "source": "In Sheep's Clothing",
+          "byline": "Randall Roberts",
+          "date": "Dec 21",
+          "url": "https://insheepsclothinghifi.com/secret-weapon-suss-bob-holmes-tapes-an-earbud-to-a-dobro/",
+          "image": "https://insheepsclothinghifi.com/wordpress/wp-content/uploads/2026/12/SUSS1-copy-1200x630.jpg"
+        },
+        {
+          "headline": "MONO's Fifth Christmas Day EP Turns to Winter and Comfort",
+          "source": "A Closer Listen",
+          "byline": "Richard Allen",
+          "date": "Dec 26",
+          "url": "https://acloserlisten.com/2026/12/26/mono-heaven-vol-5/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Paul d'Orleans Recalls Owning a 1937 DKW SB500A Two-Stroke Twin",
+          "source": "The Vintagent",
+          "byline": "Paul d'Orléans",
+          "date": "Dec 24",
+          "url": "https://thevintagent.com/2026/12/24/ancient-two-smoke-my-1937-dkw-sb500a/"
+        },
+        {
+          "headline": "Beamish Engineers Weld Cracked Tram Pendulums and Rebuild a Morris Commercial Differential",
+          "source": "Beamish Transport Online",
+          "byline": "Paul Jarman",
+          "date": "Dec 24",
+          "url": "https://beamishtransportonline.co.uk/2026/12/transport-engineering-diary-december-2026/",
+          "image": "https://beamishtransportonline.co.uk/wp-content/uploads/2026/12/IMG_1695-scaled.jpeg"
+        },
+        {
+          "headline": "Refilling Vintage Esterbrook, Conway Stewart and Victorian Pencils Takes Four Lead Sizes",
+          "source": "Fountain Pen Chronicles",
+          "byline": "Danny Watts",
+          "date": "Dec 21",
+          "url": "https://fountainpenchronicles.blog/2026/12/21/finding-the-right-size/"
+        },
+        {
+          "headline": "An Intern Rehouses The Strong's Barbie Collection, From the 1959 Original Onward",
+          "source": "The Strong National Museum of Play",
+          "byline": "Zoe Litt",
+          "date": "Dec 18",
+          "url": "https://www.museumofplay.org/blog/working-on-the-strongs-glamorous-barbie-collection/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "A Whaling Port Sketchbook, Illinois Ledger Diaries and a 1795 Dye Recipe Book Open at the Clements Library",
+          "source": "Clements Library",
+          "date": "Dec 14",
+          "url": "https://clements.umich.edu/mss-dec-2026/"
+        },
+        {
+          "headline": "Two Historians Revisit the Medieval Myth of Silent Trade and Barter",
+          "source": "Historical Transactions",
+          "byline": "Rebecca Darley and Nick Evans",
+          "date": "Dec 15",
+          "url": "https://blog.royalhistsoc.org/2026/12/15/socially-distanced-trade-and-economies-of-affect-in-the-global-middle-ages/"
+        },
+        {
+          "headline": "A 1699 Estate Map Book of Folkestone, Kept in a Wiltshire Archive",
+          "source": "Wiltshire and Swindon History Centre",
+          "evergreen": true,
+          "url": "https://wshc.org.uk/folkestone-maps-a-tale-of-curiosity/",
+          "image": "https://wshc.org.uk/wp-content/uploads/2026/08/1946-2-3E-1-image-montage.png"
+        },
+        {
+          "headline": "How Los Angeles Newspapers Marked Christmas 1875, the Year of a Bank Run",
+          "source": "The Homestead Blog",
+          "byline": "Paul R. Spitzzeri",
+          "date": "Dec 23",
+          "url": "https://homesteadmuseum.blog/2026/12/23/the-evolution-of-christmas-holiday-observations-in-los-angeles-newspapers-1875-part-three/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "A Thai Film Follows a Dog Through Loss, Migrant Labour and Old Age",
+          "source": "critic.de",
+          "byline": "Martin Gobbin",
+          "date": "Dec 27",
+          "url": "https://www.critic.de/film/gohan-drei-leben-auf-vier-pfoten-20555/",
+          "image": "https://www.critic.de/fileadmin/Images/2024/Gohan_-_Drei_Leben_auf_vier_Pfoten_2.jpg"
+        },
+        {
+          "headline": "Douglas Sirk's Written on the Wind Turns Oil Money Into Camp Melodrama",
+          "source": "Crooked Marquee",
+          "byline": "Julia Sirmons",
+          "date": "Dec 21",
+          "url": "https://crookedmarquee.com/crude-behavior-the-camp-capitalism-of-written-on-the-wind/"
+        },
+        {
+          "headline": "Why White Christmas Drags Where Holiday Inn Did Not",
+          "source": "Greenbriar Picture Shows",
+          "byline": "John McElwee",
+          "date": "Dec 24",
+          "url": "http://greenbriarpictureshows.blogspot.com/2026/12/christmas-in-revues.html"
+        },
+        {
+          "headline": "The Unreleased Ultra-Widescreen Cut of Terrence Malick's Voyage of Time",
+          "source": "Bright Lights Film Journal",
+          "byline": "Ben Schwartz",
+          "date": "Dec 20",
+          "url": "https://brightlightsfilm.com/the-widest-possible-world-on-the-10th-anniversary-of-terrence-malicks-voyage-of-time-the-imax-experience-in-ultra-widescreen-3-6/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 26, 2026",
     "hero": {
       "headline": "Walking the Route of Brooklyn's Planned Interborough Express With a Planner",
