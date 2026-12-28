@@ -1,5 +1,203 @@
 [
   {
+    "dateLabel": "December 28, 2026",
+    "hero": {
+      "headline": "Met Curator Wolfram Koeppe Traces the Museum's Christmas Tree and Neapolitan Creche",
+      "dek": "Each winter the Met stands a twenty foot artificial blue spruce among more than 140 Neapolitan crib figures that Loretta Hines Howard gave in 1964. Wolfram Koeppe, the museum's Marina Kellen French Senior Curator, traces the figures back to medieval Nativity plays and the Neapolitan presepio, quotes Samuel Sharp's 1766 account of Naples, and credits Baroness Franziska von Arnstein with bringing the Christmas tree to Vienna during the Congress of Vienna, where secret police reports first mention one on December 26, 1814.",
+      "byline": "By Wolfram Koeppe · The Metropolitan Museum of Art",
+      "category": "craft",
+      "image": "https://cdn.sanity.io/images/cctd4ker/production/1dee18939b5b0b5fe7354fa7defce7b3795fd19b-5120x2880.jpg",
+      "url": "https://www.metmuseum.org/en/perspectives/neopolitan-nativity-christmas-tree"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Robin Petravic on Running Heath Ceramics Under a Trust That Bars Its Sale",
+          "source": "Eames Institute",
+          "byline": "Shonquis Moreno",
+          "evergreen": true,
+          "url": "https://www.eamesinstitute.org/stories/heath-ceramics-robin-petravic/",
+          "image": "https://cdn.sanity.io/images/s3c870je/production/8fb188ef05450b96883b2a0d15cccec0b61489d9-3000x1688.jpg"
+        },
+        {
+          "headline": "How Michelangelo Faked a Continuous Moulding in the Laurentian Library Vestibule",
+          "source": "Drawing Matter",
+          "byline": "David Teeters",
+          "date": "Dec 14",
+          "url": "https://drawingmatter.org/michelangelos-persuasive-illusion-of-coherent-continuity/"
+        },
+        {
+          "headline": "Type Designer Daria Cohen on Gravestone Lettering and Planning a Funeral Home",
+          "source": "type.today",
+          "byline": "Adelina Shaidullina",
+          "date": "Dec 16",
+          "url": "https://type.today/en/journal/daria-cohen"
+        },
+        {
+          "headline": "Five Interwar Posters That Sold Books as the Best Christmas Gift",
+          "source": "Library of Congress",
+          "byline": "Kristi Finefield",
+          "date": "Dec 18",
+          "url": "https://blogs.loc.gov/picturethis/2026/12/books-the-best-gifts/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "How Harold Cazneaux's 1937 Photograph of a Flinders Ranges Gum Became the Cazneaux Tree",
+          "source": "National Library of Australia",
+          "byline": "Rosalind Clarke",
+          "date": "Dec 17",
+          "url": "https://www.library.gov.au/news-media/cazneaux-tree"
+        },
+        {
+          "headline": "Arturo Kameya Mixes Clay Into His Paint for the Dusty Interiors of His GRIMM Show",
+          "source": "Ocula",
+          "byline": "Lucy Mercer",
+          "date": "Dec 20",
+          "url": "https://ocula.com/magazine/conversations/arturo-kameya-a-bent-nail-fears-no-hammer/",
+          "image": "https://files.ocula.com/ri/cd/cd602da6-0c0b-47aa-9339-473d171e4658/1200/799/arturo-kameya-the-boundaries-between-one-thing-and-another-are-very-blurry.jpg"
+        },
+        {
+          "headline": "Violette Cornelius, a Dutch Resistance Photographer Largely Unknown Until Her Suitcases of Negatives Reached Rotterdam",
+          "source": "Studio International",
+          "byline": "Beth Williamson",
+          "date": "Dec 24",
+          "url": "https://www.studiointernational.com/violette-cornelius-rediscovered-review-nederlands-fotomuseum-rotterdam/"
+        },
+        {
+          "headline": "Nadar Took Battery Lights and Mannequins Into the Paris Catacombs",
+          "source": "The Public Domain Review",
+          "byline": "Allison C. Meier",
+          "date": "Oct 25, 2019",
+          "evergreen": true,
+          "url": "https://publicdomainreview.org/essay/photographing-the-dark-nadars-descent-into-the-paris-catacombs/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Mustard Plug Plays Its 23rd Holiday Bash in Grand Rapids",
+          "source": "Local Spins",
+          "date": "Dec 27",
+          "url": "https://localspins.com/post-christmas-parties-mustard-plug-romps-in-gr-daja-excel-ntl-lucid-rap-in-kazoo/"
+        },
+        {
+          "headline": "American Organ Reform Was Its Own Movement, Not a Copy of Germany's",
+          "source": "The Diapason",
+          "byline": "Christoph Hintermüller",
+          "evergreen": true,
+          "url": "https://www.thediapason.com/content/german-organ-reform-movement-and-its-american-adaptation"
+        },
+        {
+          "headline": "Robert Webb on How England's Garden Shed Became a Cult Record in Japan",
+          "source": "It's Psychedelic Baby Magazine",
+          "byline": "Klemen Breznikar",
+          "date": "Dec 21",
+          "url": "https://www.psychedelicbabymag.com/2026/12/england-garden-shed-interview.html",
+          "image": "https://www.psychedelicbabymag.com/wp-content/uploads/2026/12/England-1976-on-Rolling-Stones-Mobile-bumper.jpg"
+        },
+        {
+          "headline": "A Vermont DJ Turns His Three Songs Podcast Into a Card Game",
+          "source": "Seven Days",
+          "byline": "Chris Farnsworth",
+          "date": "Dec 16",
+          "url": "https://www.sevendaysvt.com/music/musicnews/soundbites-playing-fattie-bs-musical-memory-game/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Mark Builds an Atari Joystick Adapter for the Commodore 16 and Plus/4",
+          "source": "Mark Fixes Stuff",
+          "byline": "Mark",
+          "date": "Dec 26",
+          "url": "https://markfixesstuff.com/commodore-16-plus4-atari-joystick-adapter/",
+          "image": "https://markfixesstuff.com/wp-content/uploads/2026/12/commodore-plus4-atari-joystick-adapter-wrong-port.avif"
+        },
+        {
+          "headline": "A Toy Collector Compares Two 120mm Vinyl Nativity Sets, Their Shepherds Likely Ex-Fontanini",
+          "source": "Small Scale World",
+          "byline": "Hugh Walter",
+          "date": "Dec 25",
+          "url": "https://smallscaleworld.blogspot.com/2026/12/n-is-for-noel-nativity-nursery.html"
+        },
+        {
+          "headline": "A Doll Collector Rebuilds Sadie's Christmas Dress and Mends a Krampus Hood",
+          "source": "Teatime Tangents and Toys",
+          "date": "Dec 18",
+          "url": "https://teatimetangentsandtoys.blogspot.com/2026/12/dolliday-fear.html"
+        },
+        {
+          "headline": "The Collectors Who Keep Antique Electric Christmas Lights Burning",
+          "source": "Back Market",
+          "byline": "Courtney Davison",
+          "date": "Dec 17",
+          "url": "https://www.backmarket.com/en-us/c/tech-education/the-collectors-meet-the-christmas-light-zealots"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "How a 1593 Court Roll Naming Shakespeare Beside Burbage Was Found",
+          "source": "Folger Shakespeare Library",
+          "byline": "Heather Wolfe",
+          "date": "Dec 22",
+          "url": "https://www.folger.edu/blogs/shakespeare-and-beyond/anatomy-of-a-shakespeare-discovery/"
+        },
+        {
+          "headline": "Richard Owen's On the Nature of Limbs and Its Unexplained Frontispiece",
+          "source": "Linda Hall Library",
+          "byline": "William B. Ashworth Jr.",
+          "date": "Dec 18",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/richard-owen-3"
+        },
+        {
+          "headline": "The Hyde Murray Papers Hold Three Decades of Capitol Hill Work and Doodles",
+          "source": "Baylor University Libraries",
+          "byline": "Yeshi Lhamo",
+          "date": "Dec 10",
+          "url": "https://blogs.baylor.edu/baylorlibraries/2026/12/10/bcpm-where-every-page-glows-the-hyde-murray-papers/",
+          "image": "https://blogs.baylor.edu/baylorlibraries/files/2026/12/Murray-5-1024x707.png"
+        },
+        {
+          "headline": "A Marsh's Library Fellow Reads Its Books on Jan Hus for What Readers Marked",
+          "source": "Marsh's Library",
+          "byline": "Alexandra Ballová",
+          "evergreen": true,
+          "url": "https://marshlibrary.ie/?p=51025"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Odette Casamayor-Cisneros on Sara Gómez, the Cuban Filmmaker Who Died Before Finishing One Way or Another",
+          "source": "Criterion",
+          "byline": "Odette Casamayor-Cisneros",
+          "date": "Dec 15",
+          "url": "https://www.criterion.com/current/posts/9374-sara-gomez-the-inquisitive-eye-of-the-cuban-revolution"
+        },
+        {
+          "headline": "Lukas Dhont on Coward, Its Two Cannes-Winning Leads and the Belgian Soldiers Who Deserted",
+          "source": "The Film Stage",
+          "byline": "Zhuo-Ning Su",
+          "date": "Dec 21",
+          "url": "https://thefilmstage.com/lukas-dhont-on-coward-chantal-akerman-and-taking-a-different-view-of-war/",
+          "image": "https://thefilmstage.com/wp-content/uploads/2026/12/COWARD_Still_5_%C2%A9theReunion-1-1200x722.jpg"
+        },
+        {
+          "headline": "Ulrich Seidl's Bleak Films Fill a Retrospective at Amsterdam's Eye Filmmuseum",
+          "source": "MUBI Notebook",
+          "byline": "Vadim Rizov",
+          "date": "Dec 21",
+          "url": "https://mubi.com/en/notebook/posts/hell-without-limits"
+        },
+        {
+          "headline": "A BFI Curator Works to Save Sophie Bramly's Fragile VHS Tapes of Yo! MTV Raps Europe",
+          "source": "BFI",
+          "byline": "Chantelle Lavel Boyea",
+          "date": "Dec 17",
+          "url": "https://www.bfi.org.uk/inside-the-archive/news/inside-archive-80-exploring-yo-mtv-raps"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 27, 2026",
     "hero": {
       "headline": "The Rita Zimmerer Papers Show Why Sunsoft Dropped Ufouria and Mr. Gimmick in America",
