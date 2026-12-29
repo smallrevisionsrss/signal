@@ -1,5 +1,198 @@
 [
   {
+    "dateLabel": "December 29, 2026",
+    "hero": {
+      "headline": "Mila Turajlić Mines the Labudović Reels From Tito's Non-Aligned Years",
+      "dek": "Writing for Ekran, Žiga Brdnik reads Mila Turajlić's two Labudović documentaries, Non-Aligned and Ciné-Guerillas, built from footage she found in the Filmske novosti archive. Stevan Labudović filmed Tito's non-aligned travels, then spent three years with a 35mm camera inside Algeria's war of independence, footage the Algerian side used as its own propaganda. Brdnik argues the films show the political force of the image, notes their cool reception at French festivals, and says Turajlić has used only about a fifth of what she found.",
+      "byline": "By Žiga Brdnik · Slovenian Cinematheque",
+      "category": "photo-film",
+      "image": "https://kinoteka.si/wp-content/uploads/2026/12/Non-Aligned-Scenes-from-the-Labudovic-Reels-1.jpg",
+      "url": "https://kinoteka.si/preberi-vec/neuvrscene-filmske-podobe-in-gverilsko-poslanstvo-filmarja/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Sherry Petersik Tours a Florida House Remade by a Year of Renovation and Loss",
+          "source": "Young House Love",
+          "byline": "Sherry Petersik",
+          "date": "Dec 11",
+          "url": "https://www.younghouselove.com/holiday-house-tour-2026/",
+          "image": "https://www.younghouselove.com/wp-content/uploads/2026/12/Holiday-House-Tour-Lounge-Straight.jpg"
+        },
+        {
+          "headline": "McMansion Hell Finds Rare Whimsy in an 8,000 Square Foot 1979 House in Inverness, Illinois",
+          "source": "McMansion Hell",
+          "date": "Dec 11",
+          "url": "https://mcmansionhell.com/post/835716485433491456/the-great-baron-of-inverness"
+        },
+        {
+          "headline": "The Posters for Hollywood Films Dubbed Into Navajo, Cherokee, Blackfoot and Sami",
+          "source": "Poster House",
+          "byline": "B.A. Van Sise",
+          "date": "Dec 17",
+          "url": "https://posterhouse.org/blog/indigenous-movies/"
+        },
+        {
+          "headline": "Leopold Banchini Runs His Architecture Practice Alone From a Timber Studio in His Garden",
+          "source": "Kinfolk",
+          "byline": "Emma Moore",
+          "evergreen": true,
+          "url": "https://www.kinfolk.com/stories/at-work-with-leopold-banchini/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "An Iranian Photographer Reads Alec Soth's Ron, San Antonio, as a Landscape With a Toy Rocket",
+          "source": "On Landscape",
+          "byline": "Hossein Nikzad Amoli",
+          "date": "Dec 21",
+          "url": "https://www.onlandscape.co.uk/2026/12/ron-san-antonio-tx-alec-soth/"
+        },
+        {
+          "headline": "A Swedish Photographer Returns to Infrared Film Fifty Years After His First Nikkormat",
+          "source": "35mmc",
+          "byline": "Johan Stiernspetz",
+          "date": "Dec 29",
+          "url": "https://www.35mmc.com/29/12/2026/moonlight-on-film/",
+          "image": "https://www.35mmc.com/wp-content/uploads/2026/11/snedtallar.jpg"
+        },
+        {
+          "headline": "Tongan Tattooist Aisea Toetu'u Recalls Rebuilding the Full Tatatau Without a Template",
+          "source": "Te Papa",
+          "byline": "Sean Mallon",
+          "date": "Dec 21",
+          "url": "https://blog.tepapa.govt.nz/2026/12/21/tongan-tattooing-beginning-a-revival/"
+        },
+        {
+          "headline": "Cincinnati Conservators Build a Trophy Box to House a Carved Wooden Figure",
+          "source": "The Preservation Lab",
+          "byline": "Holly Prochaska",
+          "date": "Dec 21",
+          "url": "https://libapps.libraries.uc.edu/thepreservationlab/2026/12/enclosure-refresher"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Ben Holder's Quartet Plays a Fifteen-Tune Christmas Set to an 83-Seat Room in Davenham",
+          "source": "UK Jazz News",
+          "byline": "Mark Lear",
+          "date": "Dec 29",
+          "url": "https://ukjazznews.com/bhq-ben-holder-quartet-christmas-show-at-jazz-davenham-cheshire/"
+        },
+        {
+          "headline": "Stephen Mallinder on Building Cabaret Voltaire's Western Works From Tape Collage and a ReVox",
+          "source": "Tape Op",
+          "byline": "Alex Maiolo",
+          "evergreen": true,
+          "url": "https://tapeop.com/interviews/176/cabaret-voltaire"
+        },
+        {
+          "headline": "How Phase Tricks From Abbey Road to Bob Carver Pull Sound Outside the Speakers",
+          "source": "Copper",
+          "byline": "Mark Block",
+          "date": "Dec 7",
+          "url": "https://www.psaudio.com/blogs/copper/beyond-the-baffle-how-phase-bamboozles-the-brain",
+          "image": "https://www.psaudio.com/cdn/shop/articles/mark_block_header_237.jpg"
+        },
+        {
+          "headline": "Mattie Barbier on Why Low-Brass Drones Need Slowness",
+          "source": "I CARE IF YOU LISTEN",
+          "byline": "Yaz Lancaster",
+          "date": "Dec 15",
+          "url": "https://icareifyoulisten.com/2026/12/mattie-barbier-on-slowness-and-possibility"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "A Tinsel Tree From the Attic Rebuilds the Jackson Family's 1965 Christmas in Selma",
+          "source": "The Henry Ford",
+          "byline": "Jim Johnson and Sage Sampson",
+          "date": "Dec 15",
+          "url": "https://www.thehenryford.org/collections/explore/articles/the-holiday-season-of-1965-in-the-jackson-home"
+        },
+        {
+          "headline": "Glass Radiolarians and Resin Wolves Test What Museums Count as a Real Animal",
+          "source": "NatSCA",
+          "byline": "Verity Burke",
+          "date": "Dec 17",
+          "url": "https://natsca.blog/2026/12/17/beyond-the-specimen-telling-stories-about-animals-without-organic-remains/",
+          "image": "https://natsca.blog/wp-content/uploads/2026/12/f-i-30_blaschka-radiolarium.jpg"
+        },
+        {
+          "headline": "A Clock Collector Counts the Christmases His 200-Year-Old Banjo Clock Has Kept",
+          "source": "Antique and Vintage Mechanical Clocks",
+          "date": "Dec 21",
+          "url": "https://antiquevintageclock.com/2026/12/21/old-clocks-christmas-memories-and-a-year-of-thanks/"
+        },
+        {
+          "headline": "STEAM Takes In More Than 100 Railway Cartoons Drawn by Ward for RailNews",
+          "source": "STEAM Museum of the Great Western Railway",
+          "evergreen": true,
+          "url": "https://www.steam-museum.org.uk/object-of-the-month/december-2026-christmas-cartoon-by-ward/"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Essex Record Office Shows a 1938 D. H. Evans Christmas Gift Catalogue",
+          "source": "Essex Record Office",
+          "date": "Dec 11",
+          "url": "https://www.essexrecordofficeblog.co.uk/curiosity-cabinet/",
+          "image": "https://www.essexrecordofficeblog.co.uk/wp-content/uploads/2026/12/D.DU-3711.22-cover-1024x576.jpg"
+        },
+        {
+          "headline": "How News of Washington's Victory at Trenton First Reached Print",
+          "source": "Library of Congress",
+          "byline": "Patrick Hastings",
+          "date": "Dec 23",
+          "url": "https://blogs.loc.gov/bibliomania/2026/12/23/early-records-of-washington-crossing-the-delaware/"
+        },
+        {
+          "headline": "A Soviet Mineral Set Given to the Royal Society in 1965 Still Sits in Its Numbered Box",
+          "source": "The Royal Society",
+          "byline": "Ainsley Vinall",
+          "date": "Dec 17",
+          "url": "https://royalsociety.org/blog/2026/12/jingle-bell-rocks/"
+        },
+        {
+          "headline": "A Christmas Eve Call From Luigi Chinetti Set Ferrari on the Road to America",
+          "source": "Revs Institute",
+          "date": "Dec 23",
+          "url": "https://revsinstitute.org/blog/luigi-chinettis-christmas-blessing-that-saved-ferrari"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Ehsan Khoshbakht on How Leave Her to Heaven Turned John M. Stahl's Restraint Into Technicolor Fever",
+          "source": "Notes on Cinematograph",
+          "byline": "Ehsan Khoshbakht",
+          "date": "Dec 20",
+          "url": "https://notesoncinematograph.blogspot.com/2026/12/heaven.html"
+        },
+        {
+          "headline": "Mike Leigh's Tender Loving Care Is His Most Hopeful Film",
+          "source": "Film Comment",
+          "byline": "Andrew Chan",
+          "evergreen": true,
+          "url": "https://www.filmcomment.com/article/two-of-hearts-mike-leigh-tender-loving-care/"
+        },
+        {
+          "headline": "Andrey Zvyagintsev Traces Minotaur Back to Chabrol's The Unfaithful Wife",
+          "source": "Film at Lincoln Center",
+          "date": "Dec 24",
+          "url": "https://www.filmlinc.org/daily/minotaur-director-andrey-zvyagintsev-on-the-intricacies-of-his-new-elaborate-thriller/"
+        },
+        {
+          "headline": "Caleb Deschanel on Lighting LAIKA's Stop-Motion Wildwood",
+          "source": "FILMHOUNDS",
+          "byline": "Freddie Deighton",
+          "date": "Dec 29",
+          "url": "https://filmhounds.co.uk/2026/12/29/caleb-deschanel-on-the-cinematic-magic-of-wildwood/",
+          "image": "https://filmhounds.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-22-121111.png"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 28, 2026",
     "hero": {
       "headline": "Met Curator Wolfram Koeppe Traces the Museum's Christmas Tree and Neapolitan Creche",
