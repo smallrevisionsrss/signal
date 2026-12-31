@@ -1,5 +1,200 @@
 [
   {
+    "dateLabel": "December 31, 2026",
+    "hero": {
+      "headline": "Besson's Le Dernier Combat on 4K, a Post-Apocalyptic Debut That Plays Almost Like a Silent Film",
+      "dek": "Glenn Erickson reviews Sony Pictures Classics' 4K UHD of Luc Besson's 1983 first feature, a black-and-white post-apocalyptic film with almost no dialogue that he says works like a silent movie. He finds the new image far better than the pan-and-scan cable prints he remembers, and goes through the extras: a Besson career talk, an interview with the editor Sophie Schmit and two Besson shorts.",
+      "byline": "By Glenn Erickson · Trailers From Hell",
+      "category": "photo-film",
+      "image": "https://trailersfromhell.com/wp-content/uploads/2026/12/7643topComb.webp",
+      "url": "https://trailersfromhell.com/cinesavant/le-dernier-combat/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Leonardo Fioravanti on the ZAZ, a Secret Ferrari-Backed Ground-Effect Formula One Study",
+          "source": "Magneto",
+          "byline": "David Rodríguez Sánchez",
+          "date": "Dec 30",
+          "url": "https://www.magnetomagazine.com/articles/ferrari-zaz-leonardo-fioravanti-ground-effect-f1/",
+          "image": "https://media.magnetomagazine.com/app/uploads/2026/12/18102250/J-2.jpg"
+        },
+        {
+          "headline": "National Building Museum Staff Pick Their Favourite Objects as House & Home Closes After 15 Years",
+          "source": "National Building Museum",
+          "date": "Dec 29",
+          "url": "https://nbm.org/house-home-an-exploration-of-american-residences/"
+        },
+        {
+          "headline": "Alvaro Siza's Plan to Rebuild Lisbon's Chiado After the 1988 Fire, From the CCA's Siza Archive",
+          "source": "Canadian Centre for Architecture",
+          "evergreen": true,
+          "url": "https://www.cca.qc.ca/en/articles/106779/a-preservation-of-character"
+        },
+        {
+          "headline": "Daniel Reeve on Writing The Lord of the Rings' Elvish Script With Quills and Drawing Its Maps",
+          "source": "It's Nice That",
+          "byline": "Olivia Hingley",
+          "date": "Dec 7",
+          "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Poulomi Basu's Ecdysis, on Menstrual Stigma, With Translucent Pages and Metallic Inks",
+          "source": "British Journal of Photography",
+          "byline": "Diane Smyth",
+          "date": "Dec 30",
+          "url": "https://www.1854.photography/2026/12/beauty-and-resistance-fuse-in-poulomi-basus-book-ecdysis/"
+        },
+        {
+          "headline": "Jeroen Van Nieuwenhove Photographed Iceland's Geldingadalir Eruption From Close Enough to Damage His Drone",
+          "source": "PhotoBook Journal",
+          "byline": "Lee Halvorsen",
+          "date": "Dec 26",
+          "url": "https://photobookjournal.com/2026/12/26/jeroen-van-nieuwenhove-new-earth-a-photographic-journey-of-the-geldingadalir-eruption/",
+          "image": "https://photobookjournal.com/wp-content/uploads/2026/12/vannieuwenhove-101.jpg"
+        },
+        {
+          "headline": "Straw Plaiting for Luton's Hat Makers, Told Through the MERL's Rollers, Splitters and Plait Bundles",
+          "source": "The MERL",
+          "byline": "Mary Chambers",
+          "date": "Dec 28",
+          "url": "https://merl.reading.ac.uk/news-and-views/straw-plait-fleas-and-independent-women/"
+        },
+        {
+          "headline": "Ethan Shoshan's Rag Rugs Remember a Greenwich Street Home and a Chosen Family",
+          "source": "Textile Curator",
+          "byline": "Helen Adams",
+          "date": "Dec 14",
+          "url": "https://textilecurator.com/ethan-shoshan-for-those-without-a-tribe/"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "A Turners Falls Musician Built a Site That Matches Your Singing Voice to an Acoustic Guitar",
+          "source": "Greenfield Recorder",
+          "byline": "Julian Mendoza",
+          "date": "Dec 31",
+          "url": "https://recorder.com/2026/12/31/voice-wood-guitar-matching-ai/"
+        },
+        {
+          "headline": "Sei Miguel's Last Album, and Clean Feed's Last Release, Heard as a Slow Funeral Procession",
+          "source": "The Free Jazz Collective",
+          "byline": "Stef Gijssels",
+          "date": "Dec 30",
+          "url": "https://www.freejazzblog.org/2026/12/sei-miguel-viva-o-carro-de-fogo-de-sei.html"
+        },
+        {
+          "headline": "Thomas Price Turner, JMW Turner's Cousin, From Saddler to Exeter Cathedral Musician and Quadrille Bandleader",
+          "source": "British Library",
+          "byline": "David Meaden",
+          "date": "Dec 30",
+          "url": "https://www.bl.uk/stories/blogs/posts/thomas-price-turner-jmw-turners-musical-cousin",
+          "image": "https://www.bl.uk/images/v5dwkion/production/20676d0d8a459b282425a10536860eafbd73b8cb-2000x1605.jpg/cathedral-church-of-exeter.jpg"
+        },
+        {
+          "headline": "Theater Münster Sets Les Contes d'Hoffmann in a Berlin Underground Station",
+          "source": "Seen and Heard International",
+          "byline": "Daniel Meyer-Dinkgräfe",
+          "date": "Dec 29",
+          "url": "https://seenandheard-international.com/2026/12/fine-musical-performances-strengthen-les-contes-dhoffmann-in-munster/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Nathaniel Seymour's Redware and the Potters Who Worked Clay in West Hartford for Half a Century",
+          "source": "Antiques and The Arts Weekly",
+          "byline": "Justin W. Thomas",
+          "date": "Dec 30",
+          "url": "https://antiquesandthearts.com/a-redware-legacy-unearthed-in-west-hartford-conn/",
+          "image": "https://antiquesandthearts.com/wp-content/uploads/2026/12/Seymour1.jpg"
+        },
+        {
+          "headline": "Henry Austin Clark Jr.'s Duesenberg Postcards, From the Vanderbilt Cup Races Archive",
+          "source": "VanderbiltCupRaces.com",
+          "byline": "Gram Spina",
+          "date": "Dec 26",
+          "url": "https://www.vanderbiltcupraces.com/blog/article/instagram_report_a_closer_look_at_the_vcr_archives_duesenberg_postcards_produced_by_henry_austin_clark_jr"
+        },
+        {
+          "headline": "Fixing a 1940 Hamilton Sentinel With an Off-Centre Hairspring by Fitting a New Balance",
+          "source": "Hamilton Chronicles",
+          "date": "Dec 18",
+          "url": "https://www.hamiltonchronicles.com/2026/12/1940-sentinel.html"
+        },
+        {
+          "headline": "A Silver Stater of Maroneia, Its Vine, Grapes and Tortoise, and Dating It by Its Magistrate",
+          "source": "Corpus Nummorum",
+          "byline": "Elena Borella",
+          "evergreen": true,
+          "url": "https://www.corpus-nummorum.eu/coin-of-the-month/2026/12"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "How a Secretary's 1968 Letter Led Medical Journals to the 1970 Citation Style Accord",
+          "source": "Circulating Now",
+          "byline": "Andrew S. Lea",
+          "date": "Dec 17",
+          "url": "https://circulatingnow.nlm.nih.gov/2026/12/17/formatting-matters-the-1970-style-accord-and-the-politics-of-biomedical-citation/"
+        },
+        {
+          "headline": "An Arabic Talisman in Leicester's MS 289 That Claims to End Marriages and Topple Sultans",
+          "source": "University of Leicester Library",
+          "byline": "Sheida Heydarishovir",
+          "date": "Dec 21",
+          "url": "https://staffblogs.le.ac.uk/library/2026/12/21/obeying-women-brings-regret-a-talisman-to-topple-a-sultan/"
+        },
+        {
+          "headline": "South Australia's Police Mugshot Books, 1895 to 1965, an Archivist's Favourite Record",
+          "source": "State Records of South Australia",
+          "byline": "Nick Miller",
+          "evergreen": true,
+          "url": "https://archives.sa.gov.au/finding-information/discover-our-collection/stories-from-the-archive/nicks-favourite-record",
+          "image": "https://archives.sa.gov.au/__data/assets/image/0019/1105390/GRG5_58_0_102_12422-tattoo-1.jpg"
+        },
+        {
+          "headline": "Snap-Dragon, the Victorian Christmas Game of Snatching Raisins From Burning Brandy",
+          "source": "Cardiff University Special Collections and Archives",
+          "byline": "Ken Gibb",
+          "date": "Dec 14",
+          "url": "https://scolarcardiff.wordpress.com/2026/12/14/playing-with-fire-on-christmas-eve-the-daring-victorian-game-of-snap-dragon/"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Sjöström's Banned 1912 Debut The Gardener, Surviving Only in a Shortened American Print",
+          "source": "Movies Silently",
+          "date": "Dec 28",
+          "url": "https://moviessilently.com/2026/12/28/the-gardener-1912-a-silent-film-review/"
+        },
+        {
+          "headline": "Pamela Hutchinson on Ida Lupino, From Polio to Directing The Hitch-Hiker",
+          "source": "Metrograph Journal",
+          "byline": "Pamela Hutchinson",
+          "date": "Dec 22",
+          "url": "https://metrograph.com/cracked-actor-ida-lupino/"
+        },
+        {
+          "headline": "Pierre Eugène on Renoir's Remark That a Film Proves Nothing and Still Proves Something",
+          "source": "Sabzian",
+          "byline": "Pierre Eugène, translated by George Anders",
+          "date": "Dec 16",
+          "url": "https://www.sabzian.be/text/passage-pierre-eug%C3%A8ne-1"
+        },
+        {
+          "headline": "Richard Kelly's The Box Read as a Bicentennial Parable of Surveillance and Selfishness",
+          "source": "Film Obsessive",
+          "byline": "Andrew Cook",
+          "date": "Dec 28",
+          "url": "https://filmobsessive.com/film/film-analysis/cult_film/richard-kellys-the-box-somebodys-pushing-your-buttons/",
+          "image": "https://filmobsessive.com/wp-content/uploads/2026/12/TheBox_Featured.jpg"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 30, 2026",
     "hero": {
       "headline": "Signal Flags and Shipping Reports Name the Ships in Hankey's 1855 Panorama of Port Adelaide",
