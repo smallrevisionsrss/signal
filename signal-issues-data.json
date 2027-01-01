@@ -1,5 +1,200 @@
 [
   {
+    "dateLabel": "January 1, 2027",
+    "hero": {
+      "headline": "Adolf Rading's Rabe House Near Leipzig, With Oskar Schlemmer's Wall Designs and Every Fitting Conceived as One Whole",
+      "dek": "A visit to the Rabe House in Zwenkau, built 1929 to 1931 to designs by the Neues Bauen architect Adolf Rading, with wall designs by the Bauhaus artist Oskar Schlemmer, its colours, furniture and fittings conceived together. Restored in 1995 and 1996, it passed to the Leipzig District Cultural Foundation in 2020 and opened to the public in 2021.",
+      "byline": "smow Journal",
+      "category": "design-arch",
+      "image": "https://www.smow.com/blog/wp-content/uploads/2026/12/1-header-haus-rabe-1.jpg",
+      "url": "https://www.smow.com/blog/2026/12/the-rabe-house-in-zwenkau-a-building-as-a-total-work-of-art/"
+    },
+    "categories": {
+      "design-arch": [
+        {
+          "headline": "Rastrelli's Winter Palace, From Its Closed Quadrangle Plan to the 1837 Fire and Rebuilding",
+          "source": "ArchEyes",
+          "byline": "ArchEyes Team",
+          "date": "Dec 31",
+          "url": "https://archeyes.com/winter-palace-rastrelli/",
+          "image": "https://archeyes.com/wp-content/uploads/2026/12/winter-palace-rastrelli-neva-panorama-featured-florstein-archeyes.jpg"
+        },
+        {
+          "headline": "The 1926 Willys-Knight Great Six, Its Sleeve-Valve Engine, Gothic Headlights and Ditch Light",
+          "source": "The Autopian",
+          "byline": "Jason Torchinsky",
+          "date": "Dec 31",
+          "url": "https://www.theautopian.com/its-the-last-day-of-2026-so-lets-look-at-a-car-from-1926/"
+        },
+        {
+          "headline": "Fabio Filippini's Curves, a Former Pininfarina Design Director on What Makes a Car Beautiful",
+          "source": "Car Design News",
+          "byline": "Freddie Holmes",
+          "date": "Dec 23",
+          "url": "https://www.cardesignnews.com/exteriors/book-review-curves-15-perspectives-on-car-design/2786395"
+        },
+        {
+          "headline": "The Models for Ahrends, Burton and Koralek's National Gallery Extension, the Scheme Called a Carbuncle",
+          "source": "RIBA",
+          "evergreen": true,
+          "url": "https://www.riba.org/explore/riba-collections/inside-our-collections/national-gallery-models/"
+        }
+      ],
+      "craft": [
+        {
+          "headline": "Who Made Paisley Shawls: the Designers, Draw-Boys, Clippers and Weavers Behind an Unsigned Trade",
+          "source": "Antique Collecting",
+          "byline": "Mark Littler",
+          "date": "Dec 31",
+          "url": "https://antique-collecting.co.uk/2026/12/31/who-made-the-paisley-shawl-draw-boys-clippers-and-the-weavers-who-struck-over-a-hidden-thread/"
+        },
+        {
+          "headline": "Simone Fattal on Coming to Clay From Archaeology, and Why Paris Kiln Rules Sent Her South",
+          "source": "Apollo Magazine",
+          "byline": "Lucy Davies",
+          "date": "Dec 25",
+          "url": "https://apollo-magazine.com/simone-fattal-interview-paris-musee-dart-moderne/",
+          "image": "https://apollo-magazine.com/wp-content/uploads/2026/12/LEAD-15.-Portrait-Simone-Fattal-by-Christophe-Beauregard.jpg"
+        },
+        {
+          "headline": "Eileen Cowin's Family Docudrama, Photographs of Her Own Family Staged Like a Soap Opera",
+          "source": "Unframed",
+          "byline": "Kael Johnston",
+          "date": "Dec 31",
+          "url": "https://unframed.lacma.org/2026/12/31/behind-closed-doors-eileen-cowin"
+        },
+        {
+          "headline": "Alberta Whittle and Her Printer on Snail Trails, Saliva Marks and Reworked de Bry Engravings",
+          "source": "Burlington Contemporary",
+          "byline": "Sandra De Rycker, Annis Fitzhugh and Alberta Whittle",
+          "evergreen": true,
+          "url": "https://contemporary.burlington.org.uk/journal/journal/a-matrix-of-care-conversations-from-the-print-workshop"
+        }
+      ],
+      "sound-vinyl": [
+        {
+          "headline": "Brigitte Fontaine and Areski Belkacem's Vous et Nous at 50, a Double Album That Waited Two Decades for Listeners",
+          "source": "The Quietus",
+          "byline": "Jeremy Allen",
+          "date": "Jan 1",
+          "url": "https://thequietus.com/opinion-and-essays/anniversary/brigitte-fontaine-areski-vous-et-nous-review/"
+        },
+        {
+          "headline": "Tuba Skinny's Robin Rapuzzi on Learning the Washboard From Records, Work Songs and a Metronome",
+          "source": "The Syncopated Times",
+          "byline": "Gavin Milnthorpe",
+          "date": "Dec 31",
+          "url": "https://syncopatedtimes.com/the-art-of-the-washboard-robin-rapuzzi-of-tuba-skinny/"
+        },
+        {
+          "headline": "Horse Lords on Political Music Without Language and a Record Titled After Mayakovsky",
+          "source": "Aquarium Drunkard",
+          "byline": "Jason Woodbury",
+          "date": "Dec 30",
+          "url": "https://aquariumdrunkard.com/2026/12/30/political-music-without-language-catching-up-with-horse-lords/",
+          "image": "https://aquariumdrunkard.com/_newness/wp-content/uploads/2026/12/HL.jpg"
+        },
+        {
+          "headline": "How Pathé, Gennett, Edison and the Smaller American Labels Made the Switch to Electrical Recording",
+          "source": "Mainspring Press",
+          "byline": "Allan Sutton",
+          "date": "Jan 1",
+          "url": "https://mainspringpress.org/2027/01/01/the-beginning-of-electrical-recording-in-america-part-4-completing-the-electrical-conversion/"
+        }
+      ],
+      "collecting": [
+        {
+          "headline": "Whitman's 1974 Money Game of Junior Executive, and What to Check Before Buying One",
+          "source": "Toy Tales",
+          "byline": "Joanna Hauser",
+          "date": "Dec 29",
+          "url": "https://toytales.ca/the-money-game-of-junior-executive-from-whitman-1974/",
+          "image": "https://toytales.ca/wp-content/uploads/2026/11/jr-executive-1.jpg"
+        },
+        {
+          "headline": "A Serial Port for the Tomy Tutor in TMS9995 Assembly, and the Schematic That Revealed a Hidden Voice Line",
+          "source": "Old Vintage Computing Research",
+          "byline": "Cameron Kaiser",
+          "date": "Dec 19",
+          "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html"
+        },
+        {
+          "headline": "A Year With the Slow Journal Notebook: Sewn Binding, a Dated Grid and Some Fountain Pen Bleed",
+          "source": "Notebook Stories",
+          "byline": "Nifty Notebook",
+          "date": "Dec 15",
+          "url": "https://www.notebookstories.com/2026/12/15/slow-journal-notebook-review/"
+        },
+        {
+          "headline": "A Late 15th-Century Persian Shirt of Mail and Plate From Prince Carl of Prussia's Collection, in the DHM Storeroom",
+          "source": "Deutsches Historisches Museum",
+          "byline": "Julia Garve",
+          "date": "Dec 2",
+          "url": "https://www.dhm.de/journal/en/post/inside-the-conservation-workshop-restoring-a-piece-of-persian-armour"
+        }
+      ],
+      "archives": [
+        {
+          "headline": "Cataloguing the Hull Truck Theatre Archive, From Stage Plans to Rolled Posters and Christmas Flyers",
+          "source": "Hull History Centre",
+          "byline": "Verity Minniti",
+          "date": "Dec 17",
+          "url": "https://hullhistorycentre.blogspot.com/2026/12/hull-truck-theatre-archive-project-act.html"
+        },
+        {
+          "headline": "Photographs and Films of the 1985 Maiden Castle Excavation, Cricket Match Included, Donated to the Record Office",
+          "source": "Dorset History Centre",
+          "date": "Dec 18",
+          "url": "https://news.dorsetcouncil.gov.uk/dorset-history-centre-blog/2026/12/18/maiden-castle-excavations-40-years-on/"
+        },
+        {
+          "headline": "A Card From the Macmillans at 10 Downing Street, With 'Christmas and' Crossed Out for New Year",
+          "source": "Carmarthenshire Archives",
+          "evergreen": true,
+          "url": "https://www.carmarthenshire.gov.wales/council-services/libraries-archives/carmarthenshire-archives/document-of-the-month/"
+        },
+        {
+          "headline": "John Hencken's 1927 Plan for a 16-Mile Highway Across Manhattan's Rooftops",
+          "source": "Ephemeral New York",
+          "date": "Dec 27",
+          "url": "https://ephemeralnewyork.wordpress.com/2026/12/27/the-wild-plan-to-build-a-16-mile-highway-that-would-run-uninterrupted-on-manhattan-roofs/",
+          "image": "https://ephemeralnewyork.wordpress.com/wp-content/uploads/2026/12/rooftophighwayheadlineeagle.png"
+        }
+      ],
+      "photo-film": [
+        {
+          "headline": "Kim Newman on Godzilla Minus Zero, Spectacular in Its Monster Fights and Overwrought in Its Melodrama",
+          "source": "The Kim Newman Web Site",
+          "byline": "Kim Newman",
+          "date": "Jan 1",
+          "url": "https://johnnyalucard.com/2027/01/01/my-notes-on-gojira-0-0-godzilla-minus-zero/"
+        },
+        {
+          "headline": "How Whalefall's Effects Team Built the Inside of a Whale, With Robotic Cameras Lit in Infrared",
+          "source": "befores & afters",
+          "byline": "Ian Failes",
+          "date": "Dec 30",
+          "url": "https://beforesandafters.com/2026/12/30/visual-effects-considerations-for-inside-a-whale/",
+          "image": "https://beforesandafters.com/wp-content/uploads/2026/12/sre0385.comp_.PRstill_comp.v01.1030.jpg"
+        },
+        {
+          "headline": "Marine Atlan on Building La Gradiva From Real School Trips and Her Young Cast's Improvisations",
+          "source": "The Moveable Fest",
+          "byline": "Stephen Saito",
+          "date": "Dec 24",
+          "url": "https://moveablefest.com/marine-atlan-la-gradiva-interview/"
+        },
+        {
+          "headline": "Mark Heyman's Pendulum, a Grief-and-Cult Horror Film That Borrows From Midsommar Without Its Force",
+          "source": "Slant Magazine",
+          "byline": "Justin Clark",
+          "date": "Dec 30",
+          "url": "https://www.slantmagazine.com/film/pendulum-review-joseph-gordon-levitt/"
+        }
+      ]
+    }
+  },
+  {
     "dateLabel": "December 31, 2026",
     "hero": {
       "headline": "Besson's Le Dernier Combat on 4K, a Post-Apocalyptic Debut That Plays Almost Like a Silent Film",
